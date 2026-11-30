@@ -32,6 +32,6 @@ A room-entry movement failure can send a resident to a recovery state. A failed 
 
 **Inferred rationale.** Small, local state machines work well when a settlement is bounded and work is mostly ambient. A policy on each state makes it clear what can be interrupted. The cost rises when many residents compete for the same scarce job, or when save and edit behavior must preserve commitments. Leases, stronger handles and a shared job board then buy explicit ownership and recovery. [Larger-settlement options](../../potential-improvements/npc-lifecycle/README.md)
 
-The inspected update loop visits enrolled controllers without a distance cutoff at that point. Whether a distant actor is still enrolled, has collision available or can work in unloaded space is **Unresolved**.
+The inspected update loop visits enrolled controllers without a distance cutoff at that point. The reference can restore residents at stage load and recruit them through progression and usable spawn checks. Moving a mapped workshop out of view does not by itself unenroll its residents. The examined daily callback also goes through active actors. Other activation events and exact behavior in genuinely unavailable world data are **Unresolved**. [World residency case study](../world-residency/README.md)
 
 [Research method and evidence labels](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)

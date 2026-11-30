@@ -4,7 +4,7 @@
 
 ## Inputs, record and lookups
 
-World queries provide loaded parts and occupied cells. Each door candidate has an anchor, horizontal orientation, width and a selectable side. A footprint records the door and side, search height, minimum X/Z corner, dimensions and occupied interior offsets. A compact bit mask maps local X/Z to membership by row and column. The rectangle is a quick rejection test. The mask preserves irregular outlines and holes. Offsets reconstruct the mask on load.
+World queries provide parts and occupied cells from logically mapped grids, including grids without render handles. Each door candidate has an anchor, horizontal orientation, width and a selectable side. A footprint records the door and side, search height, minimum X/Z corner, dimensions and occupied interior offsets. A compact bit mask maps local X/Z to membership by row and column. The rectangle is a quick rejection test. The mask preserves irregular outlines and holes. Offsets reconstruct the mask on load.
 
 Strict membership checks an occupied live slot with a recognized type, the X/Z rectangle and mask, and height from one block below the search plane through one above it. Settlement position lookup adds an eligibility requirement and can probe the point plus its four horizontal cardinal neighbors. It can therefore succeed outside the strict footprint. That query padding does not alter the room or how it was flooded. Slot lookup and position lookup are separate interfaces.
 
@@ -26,7 +26,7 @@ Strict membership checks an occupied live slot with a recognized type, the X/Z r
 | ±32 cells on each horizontal axis from the seed | Shipped insertion bound, using the same width setting. It constrains coordinates, independent of the length of the flood path. |
 | ±50 temporary addressing extent and 200 FIFO entries | Fixed scratch bounds. The tighter shipped insertion setting normally applies first. The saved footprint also has room for up to 200 offset pairs. |
 
-A shared door can serve two disjoint rooms if both sides qualify. Two doors into the same component do not need two room records. The stored anchor can disappear and another can rediscover the component on a later pass, depending on loaded coverage, space in the registry and identity reconciliation. Rectangles can overlap without their masks overlapping. Overlap rejection for recognition considers nearby planes, while identity comparison uses equal room planes. Exact in-play open/closed-door outcomes and every multi-cell door encoding are **Unresolved**.
+A shared door can serve two disjoint rooms if both sides qualify. Two doors into the same component do not need two room records. The stored anchor can disappear and another can rediscover the component on a later pass, depending on loaded coverage, space in the registry and identity reconciliation. Rectangles can overlap without their masks overlapping. Overlap rejection for recognition considers nearby planes, while identity comparison uses equal room planes. A missing grid produces no door and its checked block samples do not qualify as walls. These can enter ordinary recognition failure when a check is selected. [Residency and missing data](../world-residency/gameplay-integration.md) explains the failure and retained-mask cases. Exact in-play open/closed-door outcomes and every multi-cell door encoding are **Unresolved**.
 
 ## Verification scenarios for a comparable implementation
 

@@ -4,7 +4,7 @@
 
 ## Service contract
 
-The room manager turns editable voxel space and placed objects into committed room records. Its inputs are collision and placed-object queries, door geometry, bounded world edit notifications, player location, elapsed time and authored room rules. It provides geometry membership, settlement-eligible lookup, an entrance for movement, a classification, a score and capabilities. Simulation and presentation consume the committed results independently.
+The room manager turns editable voxel space and placed objects into committed room records. Its inputs are collision and placed-object queries, door geometry, bounded world edit notifications, player location, elapsed time and authored room rules. It provides geometry membership, settlement-eligible lookup, an entrance for movement, a classification, a score and capabilities. Simulation and presentation consume the committed results independently. [World residency](../world-residency/gameplay-integration.md) clarifies why a render eviction leaves logical room samples available, whereas genuine mapping gaps can affect a selected recheck.
 
 | Topic | Responsibility |
 | --- | --- |

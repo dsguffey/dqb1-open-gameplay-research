@@ -8,6 +8,7 @@ Use the [handbook index](README.md) to navigate by system. [Research method and 
 | NPCs | [Resident behavior](ai/current-functionality/npc-lifecycle/README.md) | [Independent resident design](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement and collision queries](ai/current-functionality/navigation/README.md) | [Independent navigation design](ai/potential-improvements/navigation/README.md) |
 | Production | [Room-bonus delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Independent production designs](ai/potential-improvements/autonomous-production/README.md) |
+| World residency | [Logical data, collision and consumer readiness](ai/current-functionality/world-residency/README.md) | [Independent world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) |
 
 - For a new implementation that combines the systems, start with the [integration and verification walkthrough](ai/potential-improvements/integration.md).
 - Use the Human chapters to understand the behavior, diagram and design tradeoffs. Use the AI handoffs for component ownership, inputs and outputs, state transitions, initialization, failure handling, persistence and acceptance scenarios.

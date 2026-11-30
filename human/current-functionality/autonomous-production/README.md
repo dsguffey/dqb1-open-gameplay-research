@@ -30,6 +30,6 @@ A successful roll reserves the room's one pending output. A second resident cann
 
 **Inferred rationale.** This design gives ambient work a visible reward with little state. Late-bound storage decouples activity selection from cabinet placement. The tradeoff is that the pending output can disappear if storage is full or the room is retired. A crafting order that consumed a player's resources would need a more durable completion and delivery policy.
 
-This path has no ingredient debit. It establishes one abstract production mechanism within the build. Exact payout timing and delivery with unavailable world data are **Unresolved**. [Compare ambient rewards and durable orders](../../potential-improvements/autonomous-production/README.md)
+This path has no ingredient debit. It establishes one abstract production mechanism within the build. Payout can run without an active resident or render handle. A genuinely missing grid contributes no cabinet, and the traced payout keeps no retry for an unavailable destination. Exact payout timing during special transitions remains **Unresolved**. [World residency case study](../world-residency/README.md) [Compare ambient rewards and durable orders](../../potential-improvements/autonomous-production/README.md)
 
 [Resident behavior](../npc-lifecycle/README.md) · [Research method and evidence labels](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)

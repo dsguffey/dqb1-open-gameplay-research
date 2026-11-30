@@ -19,9 +19,9 @@ The planner uses integer XYZ keys, an open and closed collection, a goal-distanc
 
 ## Mutable-world boundary
 
-Search expansions read currently available world collision. Traversal can discover a new obstruction before arrival. The inspected edit path showed changes to world/grid data and room invalidation. No direct fanout to all NPC paths, revision stamp or precomputed navigation mesh was identified in that path. A terrain change can produce a mixture of old and new search observations across slices. Exact stale-route abandonment latency and precise stall thresholds are **Unresolved** in the documented trace. The recovery pattern does not require exact thresholds to implement independently.
+Search expansions read logical world collision even when a grid has no render handle. A genuinely missing grid can produce a false coarse collision result. Ordinary neighbor expansion still requires ground support, so an entirely unmapped candidate column supplies no valid ground neighbor through that path. Traversal can discover a new obstruction before arrival. [World query and availability details](../world-residency/collision-queries.md) The inspected edit path showed changes to world/grid data and room invalidation. No direct fanout to all NPC paths, revision stamp or precomputed navigation mesh was identified in that path. A terrain change can produce a mixture of old and new search observations across slices. Exact stale-route abandonment latency and precise stall thresholds are **Unresolved** in the documented trace. The recovery pattern does not require exact thresholds to implement independently.
 
-The active controller loop supplies per-resident ticks. Local search caps are useful for bounded actor populations. A global path budget, global crowd planner and fully unloaded movement behavior remain **Unresolved** for the reference.
+The active controller loop supplies per-resident ticks. Local search caps are useful for bounded actor populations. A global path budget, global crowd planner and exact in-flight movement behavior at genuine mapping changes remain **Unresolved** for the reference.
 
 ## Verification scenarios
 

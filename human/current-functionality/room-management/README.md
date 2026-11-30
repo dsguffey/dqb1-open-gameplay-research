@@ -35,7 +35,7 @@ flowchart TD
     class Live committed
 ```
 
-The manager batches world edits and combines them with recurring checks near the player. It can resume search and review over several updates. The work limits are weighted operation counts. A dense room or a busy edit pass can still cost more than a quiet one. Most distant untouched rooms avoid flood search but still occupy registry slots and take some bookkeeping. The HUD has its own sampling and refresh step after room processing.
+The manager batches world edits and combines them with recurring checks near the player. It can resume search and review over several updates. The work limits are weighted operation counts. A dense room or a busy edit pass can still cost more than a quiet one. Most distant untouched rooms avoid flood search but still occupy registry slots and take some bookkeeping. The HUD has its own sampling and refresh step after room processing. Walking away can retire a visual handle while the room's mapped world data stays available. A genuine gap in the logical map can instead change what a door or wall check sees. [World residency case study](../world-residency/README.md)
 
 **Owner-reported, qualitative.** Furnishing changes can visibly change the room classification after a delay. **Unresolved.** No timed gameplay experiment isolated geometry, result waits or HUD refresh as the dominant cause. [Scheduling and latency details](../../../ai/current-functionality/room-management/lifecycle.md)
 
