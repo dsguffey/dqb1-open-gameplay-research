@@ -10,15 +10,15 @@ How does a voxel game decide that walls and a door form a room? What happens whe
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-**Construction case study.** Trace how a workshop plan earns lasting quest evidence, how a room objective checks current conditions, and why the same edit can change settlement capabilities separately. [Human case study](human/current-functionality/construction-objectives/README.md) · [Independent implementation handoff](ai/potential-improvements/construction-objectives/README.md)
+## New in v0.5 · Blueprint Recognition and Construction-Aware Quests
 
-## New in v0.4 · Area Transitions and Simulation Restoration
+A workshop can satisfy a blueprint while its quest is active. The resulting milestone can outlast the build. A first-room objective checks committed rooms and can lose eligibility before report-back. Follow how edits trigger a fresh validation pass, which facts the quest saves, and how the completion conversation, settlement benefits and reward delivery proceed on separate paths.
 
-What happens when the player resets an area while a resident is walking to a fixture and a room has a bonus pending? The new case study traces a confirmed reset from suspension through targeted reconstruction, collision changes, resident relocation and the release of the event's pause. The game manager re-enables render-grid work while the event can still hold ordinary simulation. The independent handoff specifies a staged replacement that can restore actors, reconcile rooms and preserve paid-for output at a coherent cutover.
+The independent handoff shows how to validate structures under a work budget, compose live conditions with historical accomplishments, and make reward delivery safe to retry. The Human chapters include a recognition diagram and an original signal kiosk to explain the design.
 
-The illustrated highlights follow the connections among construction, room classification, resident behavior, navigation, production and world residency. The transition diagram shows where rendering and ordinary simulation resume on separate paths. Select an illustration to open it at full size where a link is provided.
+[What's new in v0.5](human/current-functionality/construction-objectives-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
 
-[What's new in v0.4](human/current-functionality/area-transitions-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [World residency case study](human/current-functionality/world-residency/README.md) · [v0.3 release notes](human/current-functionality/world-residency-release.md) · [What changed in v0.2](human/current-functionality/handbook-expansion.md) · [Research method](human/current-functionality/research-method.md)
+Earlier releases cover [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
 
 ## Human handbook
 

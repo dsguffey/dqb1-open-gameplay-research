@@ -1,8 +1,8 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.4**
+**Illustrated research highlights · Updated in v0.5**
 
-A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation.
+A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation. A finished blueprint adds another question. Which accomplishment should the game remember after the player takes the build apart?
 
 **Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** The findings below describe inspected paths. The chapter illustrations use conceptual examples. [Research method](research-method.md)
 
@@ -27,6 +27,12 @@ flowchart TD
 
 The inspected manager searches from the door at a fixed height, stores a compact footprint, and breaks room work into bounded phases. A furniture change can trigger both a geometry check and content review. A working room record can change while residents read the previously committed room. A separate HUD refresh can make the on-screen title lag the edit. [Room case study](room-management/README.md)
 
+## When construction advances a quest
+
+The early workshop plan checks sparse block and part requirements at a placed origin and orientation. Edits can mark it dirty for a fresh, fail-fast scan. A match gives the active quest a saved milestone. The first-room objective reads the current committed room registry and can regress when a qualifying room is lost. The report-back conversation closes the quest before its separate reward event. Room classification can also affect score and resident activity through its own rules. [Construction case study and recognition diagram](construction-objectives/README.md) · [Reference engineering handoff](../../ai/current-functionality/construction-objectives/README.md)
+
+**Unresolved.** Static evidence identifies the normal guard against repeated turn-ins. It does not establish what happens if a save is interrupted between quest closure and reward delivery. Blueprint recognition latency and exceptional missing-grid behavior also remain open.
+
 ## How settlement NPCs work in editable terrain
 
 Residents choose activities with state and time guards. Their movement controllers can fall back from direct steering to incremental voxel search. A room can remain eligible while a changed fixture or route interrupts the current attempt. [Resident case study](npc-lifecycle/README.md) · [Navigation case study](navigation/README.md)
@@ -48,5 +54,7 @@ The representative reset retires selected rooms, relocates eligible live actors,
 ## Independent design options
 
 For a larger settlement or frequent furniture edits, compare a deduplicated work queue and separate geometry and contents invalidation. Fixture leases and generation checks let residents recover from a replaced object. A bounded reset can stage world and seam collision, cancel stale attempts and preserve paid-for output and receipts at a durable cutover. [Room design](../potential-improvements/room-management/README.md) · [Resident design](../potential-improvements/npc-lifecycle/README.md) · [Transition restoration contract](../../ai/potential-improvements/world-residency/transition-restoration.md)
+
+A construction-aware quest can declare whether it accepts a live room or a lasting demonstration. A revision-checked validation queue bounds work after edits. Durable reward entitlements and receipts let an original implementation safely retry delivery. These are independent design options. [Synthetic kiosk design](../potential-improvements/construction-objectives/README.md) · [Construction objective implementation handoff](../../ai/potential-improvements/construction-objectives/README.md)
 
 **David Guffey, Technical Design Consultant**, directed the AI-assisted research and evaluated design alternatives. [Handbook index](../../README.md) · [License and attribution](../../ATTRIBUTION.md)
