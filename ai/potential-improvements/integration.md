@@ -8,6 +8,8 @@ Use a bounded loaded voxel world and single authoritative simulation tick. Recog
 
 Choose a policy for residence and production up front. In this walkthrough, unloading cancels transient activity and walking, while a completed material-backed order becomes a durable settlement promise. The world continues to own voxel data and availability. No actor walks through unavailable terrain. The [streamed-world extension](world-residency/simulation-contracts.md) specifies provisional rooms, routing waits and resource reservation timing under that policy. A separate ambient-only configuration can set quantity to one, omit ingredients and permit discarded output on a full or missing cabinet.
 
+For an explicit reset, use the [area replacement sequence](world-residency/transition-restoration.md). It cancels obsolete attempts at suspension, verifies new collision before motion, and keeps the same completion and receipt identities across the swap.
+
 ## Wire the service boundaries
 
 | Owner | Publishes or accepts |

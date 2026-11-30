@@ -14,6 +14,8 @@
 
 Pick grid dimensions and a coordinate rule. A workable baseline uses horizontal fixed-size grids with floor division for signed world addresses and matching nonnegative local coordinates. If vertical streaming is needed, add a vertical grid axis. Keep logical coordinates stable through floating-origin or presentation rebasing. Use one region key format for save, neighbor dependencies and interest. Keep stage or world generation separate so a handle from an old stage cannot address a new one.
 
+Use a [bounded replacement transition](transition-restoration.md) for an explicit administrative reset. That design suspends interactive simulation, stages the replacement and restores actors and ownership around one coherent world/collision commit.
+
 Expose checked reads as **Out of world**, **Unavailable** (including missing relevant neighbor or collision pending), or **Available** with a typed result and snapshot revision. Available results distinguish empty, block, shape, part and collision semantics. Subsystems can apply different policies to out-of-world and temporary unavailability. Batch region access under immutable views or short pins. Workers use generation-tagged handles rather than shared mutable cursors or raw pointers to recyclable storage.
 
 ## Request, prepare and publish

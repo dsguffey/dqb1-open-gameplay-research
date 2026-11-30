@@ -36,7 +36,7 @@ New conceptual diagrams make the Human chapters easier to follow from a doorway 
 | Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |
 | Autonomous production | [Arming, delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Ambient or resource-backed outputs](ai/potential-improvements/autonomous-production/README.md) |
-| World residency | [World layout, collision and consumers](ai/current-functionality/world-residency/README.md) | [Streamed world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) |
+| World residency | [World layout, collision and consumers](ai/current-functionality/world-residency/README.md) · [Area replacement trace](ai/current-functionality/world-residency/area-replacement.md) | [Streamed world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) · [Transition restoration](ai/potential-improvements/world-residency/transition-restoration.md) |
 
 [End-to-end independent implementation and acceptance walkthrough](ai/potential-improvements/integration.md)
 

@@ -19,4 +19,10 @@ Consider a seam crossed by a workshop wall. One half is available while the othe
 
 Separating availability from emptiness costs state and testing. It lets design choose which inconveniences are acceptable. An ambient bonus can adopt a deliberate loss policy. A job that has consumed inventory needs a durable promise and a recoverable receipt. Decide both before implementing a background simulation tier.
 
+## Replace a neighborhood at one clear boundary
+
+Suppose a player asks to reset a district while a resident is using a shared workshop. For a bounded settlement, I would hold gameplay and its clock, rebuild only the affected world and seam in staging, and publish the new data at one simulation boundary. The screen can display progress independently. If preparation fails, the player returns to a coherent old world. The visible pause is a real cost. It is easier to explain and test than protecting every background reader while the ground changes beneath it.
+
+When the new collision is ready, recheck the rooms and place residents on supported ground. A job that was walking to a replaced bench starts a new attempt. An order that already spent ingredients keeps its outstanding output in the settlement ledger, even if its cabinet is gone. Delay new room claims when classification still needs work. Once gameplay has a coherent world, the renderer can catch up on its own budget. [Implementation and recovery contract](../../../ai/potential-improvements/world-residency/transition-restoration.md)
+
 Verify the system under movement bursts, overlapping seams, partial delivery, failed persistence and reload. Compare request age, frame cost and memory pressure. A larger cache can hide outages for a while. A useful acceptance test can force each readiness state independently. [Residency lifecycle](../../../ai/potential-improvements/world-residency/README.md) · [Consumer and transaction contracts](../../../ai/potential-improvements/world-residency/simulation-contracts.md) · [Attribution](../../../ATTRIBUTION.md)

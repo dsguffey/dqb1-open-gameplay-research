@@ -32,6 +32,28 @@ The simplest collision query returns a Boolean. An unmapped position can look li
 
 A pending room reward can still reach its clock trigger when the resident or render handle is absent. Storage success depends on the logical data at delivery. The inspected bonus consumes its pending record before scanning cabinets. An unmapped cell supplies no cabinet, and an undelivered remainder has no later retry on that path. This is the distinction I would take into a design review. First establish whether work was attempted, then account for the resources it actually delivered. [Room, NPC, routing and production details](../../../ai/current-functionality/world-residency/gameplay-integration.md)
 
-An explicit area rebuild can replace terrain, remove rooms associated with that area and reposition selected residents. That path has its own gates. **Unresolved.** Static evidence leaves exact transition timing, all distant actor lifecycles and measured runtime outcomes open. [Compare independent availability policies](../../potential-improvements/world-residency/README.md)
+## What has to stop when the player replaces an area?
+
+Imagine confirming an area reset at the settlement monument. A resident may be on the way to a bench, a room may have a bonus pending and the next clock event may be close. The reset has to settle those dependencies before the normal routines run against changed terrain.
+
+The event first sets a simulation pause and waits for the screen to fade. It retires rooms using their saved entrances and can move live residents to the settlement flag before terrain changes. Retiring a room discards its pending bonus. The generator then clears selected mapped cells and rebuilds terrain, parts and collision in ordered passes. The world remains backed through the operation.
+
+```mermaid
+flowchart TD
+    A["Accept the reset and pause simulation"] --> B["Fade out and show progress"]
+    B --> C["Retire affected rooms and relocate eligible residents"]
+    C --> D["Clear selected cells and run generation jobs"]
+    D --> E["Game manager returns to ready"]
+    E --> F["Render grid updates can resume"]
+    E --> G["Fade in and wait for the completion message"]
+    G --> H["Release the event pause"]
+    H --> I["Clock, ordinary room checks and resident decisions resume"]
+```
+
+*Conceptual ordering from static evidence. Render work and event completion branch from manager-ready. The arrows give ordering and no measured durations.*
+
+The fade covers terrain work. The update loop controls which systems can act. Ordinary resident decisions and the clock receive zero simulation time. The town update also waits for manager-ready. Actor bookkeeping can still read blocks and parts, and the outer frame still dispatches physics separately. Moving a resident updates its position without clearing every old route or activity. The usual guards have to deal with those references once thinking resumes.
+
+**Inferred rationale.** Reusing mapped world records and targeted cleanup limits the scope of the replacement. The cost is reasoning about each reader independently while the data changes. An original game can instead stage the replacement and publish it together with ready collision and cleared task dependencies. **Unresolved.** Static evidence leaves the exact in-play state of individual physical contacts and interrupted tasks open. [Complete AI transition trace](../../../ai/current-functionality/world-residency/area-replacement.md) · [Independent transition design](../../potential-improvements/world-residency/README.md)
 
 [Research method and evidence labels](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)

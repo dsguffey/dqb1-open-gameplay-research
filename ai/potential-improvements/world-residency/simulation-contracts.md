@@ -1,6 +1,6 @@
 # Independent simulation contracts across residency boundaries
 
-**Proposed improvement.** This applies the [world residency design](README.md) to rooms, resident tasks, routing and production. It provides a safe, testable baseline for a streamed editable world.
+**Proposed improvement.** This applies the [world residency design](README.md) to rooms, resident tasks, routing and production. It provides a safe, testable baseline for a streamed editable world. A [coordinated replacement](transition-restoration.md) uses these same ownership contracts and adds a suspension and publication boundary.
 
 ## Rooms and classification
 

@@ -34,4 +34,6 @@ Some direct internal paths assume valid mappings or handles. Use the checked con
 - Edit a blocking voxel before any render rebuild. A subsequent coarse read reflects the new eligible collision bit. Verify deferred room reclassification and render update separately.
 - Clear and rebuild a neighborhood that contains an object spanning two grids. Rebuilding one grid must not erase other contributions. Shape details of every overlapping or rotated reference part remain **Unresolved**.
 
+The representative [area replacement](area-replacement.md) clears selected cells and updates collision while rebuilding mapped data in place. The checked query path still addresses current backing during that work. Generator completion and manager readiness govern the transition, while the query result itself carries no transition state.
+
 [Independent collision and residency design](../../potential-improvements/world-residency/README.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)
