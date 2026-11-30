@@ -1,8 +1,10 @@
-# Voxel rooms, NPC decisions and deferred production
+# How an editable world keeps a settlement working
 
-**Illustrated research summary · v0.1**
+**Illustrated research highlights · Updated in v0.4**
 
-A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Dragon Quest Builders 1 on Steam PC is a case study in keeping those responsibilities separate while a world changes.
+A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation.
+
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** The findings below describe inspected paths. The chapter illustrations use conceptual examples. [Research method](research-method.md)
 
 ```mermaid
 flowchart TD
@@ -23,10 +25,28 @@ flowchart TD
 
 ## How a voxel game recognizes rooms
 
-The inspected manager searches from the door at a fixed height, stores a compact footprint, and breaks room work into bounded phases. A furniture change can trigger both a geometry check and content review. A developer with bigger settlements or frequent furniture edits can compare this design with a deduplicated work queue and separate geometry and content invalidation. [Room case study](room-management/README.md) · [Independent room designs](../potential-improvements/room-management/README.md)
+The inspected manager searches from the door at a fixed height, stores a compact footprint, and breaks room work into bounded phases. A furniture change can trigger both a geometry check and content review. A working room record can change while residents read the previously committed room. A separate HUD refresh can make the on-screen title lag the edit. [Room case study](room-management/README.md)
 
 ## How settlement NPCs work in editable terrain
 
-Residents choose activities with state and time guards. Their movement controllers can fall back from direct steering to incremental voxel search. One qualifying furniture action can schedule a room reward for later delivery. Its pending output survives an in-memory backup and restoration, while the inspected disk room format omits it. [NPC case study](npc-lifecycle/README.md) · [Independent NPC designs](../potential-improvements/npc-lifecycle/README.md)
+Residents choose activities with state and time guards. Their movement controllers can fall back from direct steering to incremental voxel search. A room can remain eligible while a changed fixture or route interrupts the current attempt. [Resident case study](npc-lifecycle/README.md) · [Navigation case study](navigation/README.md)
 
-The findings are from AI-assisted static analysis of **Dragon Quest Builders 1, Steam PC build 20265588**. Player-visible latency and the behavior of fully unloaded actors remain open. **David Guffey, Technical Design Consultant**, directed the research and evaluated design alternatives. [Research method](research-method.md) · [License and attribution](../../ATTRIBUTION.md)
+## Why a finished activity can pay out later
+
+One qualifying furniture action can schedule a room reward for later delivery. Its pending output survives an in-memory backup and restoration, while the inspected disk room format omits it. The room consumes the pending mark when it attempts payout. The scan may fill more than one cabinet, and any undelivered remainder has no later retry on that path. [Production case study](autonomous-production/README.md)
+
+## What eviction and replacement change
+
+Ordinary camera-distance eviction releases render state. Mapped blocks, parts and collision remain available. An eligible block edit can update collision inline while mesh work and room reevaluation follow their own schedules. A genuinely unmapped position may return a clear-like collision result, yet still supply no support for an ordinary route or cabinet for a delivery. [World residency case study and schematics](world-residency/README.md)
+
+The representative reset retires selected rooms, relocates eligible live actors, and clears and rebuilds mapped terrain and parts. Ordinary resident decisions and clock advancement pause, and town updates also wait for manager readiness. Some actor bookkeeping can still read the world. Render-grid updates can resume when the manager is ready, before the event releases its simulation pause. [Area replacement trace and readiness gates](../../ai/current-functionality/world-residency/area-replacement.md)
+
+**Inferred rationale.** Keeping compact gameplay backing for a bounded stage makes offscreen queries simpler. A separate render budget keeps presentation work near the camera. In-place replacement reuses the backing and places more responsibility on scheduler order and reader behavior.
+
+**Unresolved.** Exact player-visible latency, physical contacts during reconstruction, the fate of individual interrupted tasks, and the behavior of all distant or unavailable actors remain open.
+
+## Independent design options
+
+For a larger settlement or frequent furniture edits, compare a deduplicated work queue and separate geometry and contents invalidation. Fixture leases and generation checks let residents recover from a replaced object. A bounded reset can stage world and seam collision, cancel stale attempts and preserve paid-for output and receipts at a durable cutover. [Room design](../potential-improvements/room-management/README.md) · [Resident design](../potential-improvements/npc-lifecycle/README.md) · [Transition restoration contract](../../ai/potential-improvements/world-residency/transition-restoration.md)
+
+**David Guffey, Technical Design Consultant**, directed the AI-assisted research and evaluated design alternatives. [Handbook index](../../README.md) · [License and attribution](../../ATTRIBUTION.md)
