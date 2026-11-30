@@ -1,12 +1,14 @@
 # DQB1 Open Gameplay Research
 
-## Room management and gameplay architecture
+## v0.2 · Gameplay Engineering Handbook — Expanded Design Specifications
 
 How does a voxel game decide that walls and a door form a room? What happens when the player moves a chair, blocks an NPC's path or changes a room after a resident has used it? This independent engineering handbook uses Dragon Quest Builders 1 to examine how editable worlds and settlement simulations fit together.
 
 **Start with [How to update rooms efficiently in a voxel game](human/current-functionality/room-management/README.md).** The Human handbook explains mechanisms and tradeoffs. The AI handoffs specify service contracts, state, algorithms, failure handling and verification scenarios. Start a new implementation with the independent design for your topic.
 
-[Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md) · [Handbook update notes](human/current-functionality/handbook-expansion.md)
+Version 0.2 gives rooms, resident behavior, navigation and autonomous production their own case studies and implementation handoffs. The Human chapters start with a gameplay problem and explain the decision and its tradeoffs. The AI handoffs give another team the data contracts, update order, failure handling and acceptance scenarios needed to implement comparable systems. The independent designs connect those systems through an edit, a canceled task and a partial delivery followed by save and reload.
+
+[What changed in v0.2](human/current-functionality/handbook-expansion.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
 
 ## Human handbook
 
