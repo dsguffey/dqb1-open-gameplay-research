@@ -8,4 +8,8 @@ A work order that spends ingredients makes a different promise. Reserve inputs b
 
 For example, a resident completes three items and a cabinet has space for two. A reliable order records delivery of two exactly once and keeps one pending. If the game saves after insertion, the next load needs the same accounting, including the amount already delivered. Otherwise it can lose the last item or reinsert the first two. A unique completion and delivery receipt make retry decisions testable.
 
+[![A proposed order spends inputs once, delivers two of three items, persists one pending item, then delivers that item after reload.](../../assets/illustrations/12-durable-production-order.svg)](../../assets/illustrations/12-durable-production-order.svg)
+
+*Proposed material-backed order. A completion identifier protects the input debit, and an idempotent storage receipt protects partial delivery and retry.*
+
 Choose whether a promise belongs to the room, the settlement, the order or the player. This determines what happens when a wall changes the room or its cupboard disappears. [AI acceptance tests for interruption, capacity and save/load](../../../ai/potential-improvements/autonomous-production/README.md) · [Attribution](../../../ATTRIBUTION.md)

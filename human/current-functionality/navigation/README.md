@@ -21,6 +21,10 @@ flowchart TD
 
 Direct movement handles the cheap case first. The planner reads live support, actor clearance and obstacles. Diagonal navigation depends on neighboring cardinal clearance, which differs from the diagonal rule used to recognize rooms. Doors also have two roles. Their collision affects the route, and a local interaction decides what the actor does at a door.
 
+[![Top-down plans show an unobstructed route, a detour around a partition, and a later edit that closes the detour.](../../assets/illustrations/09-navigation-rerouting.svg)](../../assets/illustrations/09-navigation-rerouting.svg)
+
+*Synthetic routes illustrating direct steering, search escalation and recovery. The actual outcome depends on support, clearance, movement rules and the search budget.*
+
 The reference remembers the distance to the goal and the cost already traveled. It picks the open node with the smallest stored goal distance and can retain a cheaper way to reach a known node. Consider a goal across a wall where the usable doorway is off to the side. Nodes closest to the goal can lead into a dead end, and the search can spend some of its limited budget there before exploring the useful detour. The reported ordering supplies no shortest-path guarantee.
 
 **Inferred rationale.** Small searches and direct movement make sense when routes are short and actor counts are modest. A local cap is simple to reason about for one resident. Many simultaneous searches still multiply the load. A global budget helps when construction can invalidate several routes at once. Sharing collision revisions helps distinguish an unaffected actor from one whose next step is now blocked.

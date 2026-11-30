@@ -28,6 +28,10 @@ An exclusive activity can find out another resident is already using the same fi
 
 If the work window closes while an actor approaches its fixture, the reference's schedule guard can cancel the trip. Execution can finish across that boundary. Throughout those room phases, room validity is checked. A fixture whose type changes can interrupt approach or execution before the action update. The room slot and coordinates make these checks cheap. **Inferred.** Replacing the target with the same type or category can pass a weak identity check. The runtime consequences remain unresolved.
 
+[![The matrix shows room checks in all five listed phases, schedule checks through approach, and fixture-type checks during approach and execution.](../../assets/illustrations/07-npc-interrupt-matrix.svg)](../../assets/illustrations/07-npc-interrupt-matrix.svg)
+
+*Statically recovered guard applicability for the inspected room-activity path. Other interrupts and their full precedence are outside this matrix.*
+
 A room-entry movement failure can send a resident to a recovery state. A failed furniture approach can return it to room thinking to try a different activity. If the activity qualifies for a reward, the room service owns delivery later. [Movement case study](../navigation/README.md) · [Production case study](../autonomous-production/README.md)
 
 **Inferred rationale.** Small, local state machines work well when a settlement is bounded and work is mostly ambient. A policy on each state makes it clear what can be interrupted. The cost rises when many residents compete for the same scarce job, or when save and edit behavior must preserve commitments. Leases, stronger handles and a shared job board then buy explicit ownership and recovery. [Larger-settlement options](../../potential-improvements/npc-lifecycle/README.md)

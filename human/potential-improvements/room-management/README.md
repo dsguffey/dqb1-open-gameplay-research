@@ -6,6 +6,10 @@
 
 If a chair changes contents but leaves the shell, doorway and required recognition objects intact, reuse the footprint. Recount or update the chair's membership and reclassify the room. A demolished wall can change reachable cells, connect two rooms, or expose the interior to open space. That edit invalidates geometry and everything derived from it. A chair that is itself part of a recognition rule also needs a geometry recheck.
 
+[![An ordinary furniture move reuses the footprint, while breaking a wall invalidates both geometry and contents.](../../assets/illustrations/06-edit-invalidation-policy.svg)](../../assets/illustrations/06-edit-invalidation-policy.svg)
+
+*Proposed independent design. Reuse the footprint only when the edit leaves the geometry and recognition predicates intact.*
+
 A dependency index covering each room's interior, boundary and doorway can route those edits to the right rooms. Coalesce repeated edits into one pending job per room revision. If a geometry edit arrives while a content job runs, keep the old live result and reject the obsolete content job at the commit boundary. This is more work to implement than a periodic check, but it can avoid repeat floods during dense, nonstructural editing.
 
 ## Decide when identity helps the player

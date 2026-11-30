@@ -20,6 +20,10 @@ flowchart TD
 
 A successful roll reserves the room's one pending output. A second resident cannot replace it. The normal clock crossing and the day-update hook can both attempt payout. Consuming the mark before insertion prevents that mark from paying twice. At delivery, the game locates supported storage from the current footprint. It can fill more than one cabinet, but remaining items are not kept as a new pending delivery.
 
+[![An activity arms one room reward. The clock triggers payout, a cabinet accepts two of three example items, and an undelivered remainder can be lost.](../../assets/illustrations/11-room-bonus-delivery.svg)](../../assets/illustrations/11-room-bonus-delivery.svg)
+
+*Static trace of one room-bonus path. The 420 threshold uses simulator units. The quantities are synthetic. Unmapped cells provide no cabinet, and the pass retains no retry. A mapped cabinet remains addressable without a render handle.*
+
 | Change before payout | Recovered behavior |
 | --- | --- |
 | A surviving room changes classification | The pending output can survive the in-place edit. |

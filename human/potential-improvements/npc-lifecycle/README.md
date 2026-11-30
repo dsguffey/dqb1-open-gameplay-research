@@ -6,6 +6,10 @@
 
 A small settlement can run on actors choosing from nearby rooms and furniture rules. Add explicit reservations when two residents can spend meaningful time walking to the same exclusive fixture. A lease lets one resident claim the fixture before moving. If the trip fails, the actor is removed or progress stalls, release or expire the claim and let another resident try. This improves predictability and adds timer and cleanup policy.
 
+[![Two residents request one workbench, one obtains the lease, and an identical-looking replacement invalidates that lease.](../../assets/illustrations/08-fixture-lease-and-replacement.svg)](../../assets/illustrations/08-fixture-lease-and-replacement.svg)
+
+*Proposed fixture leases and generation-checked identity for an independent game.*
+
 A job board can coordinate work with prerequisites, priorities or scarce workloads. For example, when a settlement has one urgent repair order and several idle residents, a shared owner record avoids multiple trips. Ambient chatting and resting still fit local opportunities. Each layer should use the same ownership rules when they compete for a fixture.
 
 ## Decide what a change can cancel

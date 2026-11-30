@@ -6,6 +6,12 @@ How does a voxel game decide that walls and a door form a room? What happens whe
 
 **Start with [How to update rooms efficiently in a voxel game](human/current-functionality/room-management/README.md).** The Human handbook explains mechanisms and tradeoffs. The AI handoffs specify service contracts, state, algorithms, failure handling and verification scenarios. Start a new implementation with the independent design for your topic.
 
+[![An imagined voxel workshop with walls, a door, workbench, chair, storage and two residents.](human/assets/illustrations/01-conceptual-voxel-workshop.png)](human/assets/illustrations/01-conceptual-voxel-workshop.png)
+
+*AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
+
+The handbook diagrams can be opened at full size by selecting them.
+
 Version 0.2 gives rooms, resident behavior, navigation and autonomous production their own case studies and implementation handoffs. The Human chapters start with a gameplay problem and explain the decision and its tradeoffs. The AI handoffs give another team the data contracts, update order, failure handling and acceptance scenarios needed to implement comparable systems. The independent designs connect those systems through an edit, a canceled task and a partial delivery followed by save and reload. The world-residency case study connects these systems to stage data, collision, rendering and availability boundaries.
 
 [What changed in v0.2](human/current-functionality/handbook-expansion.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
