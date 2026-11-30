@@ -41,4 +41,6 @@ A qualifying update may wait for result pause conditions, a countdown if armed, 
 - Give one old room one linked successor, then split it into two valid successors with separate doors and parts. Check retention only in the reciprocal case. Test an oversized merge that fails geometry. A reused numeric slot is not a durable reference for an active task.
 - Save a nonrectangular room and rebuild its mask from its offsets. Compare strict and expanded queries after load. Test an ordinary in-memory backup against fresh disk load for pending production.
 
+A first-room quest can test the committed recognized-room count on acceptance and during ordinary quest evaluation. A blueprint quest records a completion milestone during its active phase. [Construction-aware quest predicates](../construction-objectives/README.md)
+
 [Classification and consumer contracts](classification.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)

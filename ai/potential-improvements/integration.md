@@ -37,6 +37,8 @@ Under the material-backed baseline, production reserves inputs at execution star
 
 This is one scheduling order. Other engines can use independent rates or queues if they preserve ownership, version checks and the transaction boundaries.
 
+Before a gameplay commit uses affected structure or room facts, make invalidated facts ineligible. For authored building goals, give blueprint validation its own bounded slice alongside the room service in step 2. Update score and capabilities from room results, then evaluate quest conditions and report commands before resident task selection. Durable quest rewards run at the effect stage alongside production with their own entitlement identities. [Construction objective and quest integration](construction-objectives/README.md)
+
 ## End-to-end acceptance walkthrough
 
 1. Place the door and furnishing. Fix the world availability and authored rules, then advance room work until the footprint and capability commit. Confirm that the resident selects the room only after publication.

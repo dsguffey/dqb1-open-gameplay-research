@@ -38,6 +38,10 @@ The relocation pass finds the settlement flag-front position before worker terra
 
 Treat relocation and logical readiness separately. A motion request may still exist after its actor changes coordinates. A room ID may survive elsewhere or refer to a reused numeric slot later. Later guards cover particular tests at particular phases. The trace does not establish that every old request resumes safely or that every such request is dropped. [Resident guards](../npc-lifecycle/README.md) · [Navigation recovery](../navigation/README.md)
 
+## Construction objectives during replacement
+
+Selected-area gimmick cleanup can retire a placed blueprint. Current room queries reflect the committed registry as rooms retire and are discovered again. The selected campaign blueprint objective stores its match evidence in quest state, separate from the placed blueprint. This shows the ownership boundary across the inspected paths. It does not establish campaign quest behavior for every reset or sandbox variant. [Construction and quest lifecycle](../construction-objectives/README.md)
+
 ## Reproduction boundaries
 
 The result is control-flow evidence for the successful monument event and its normal completion. It establishes neither frame durations nor the exact interleaving of reads and generation workers. The fault path for failed resources, direct/manual clock mutations, engine-level physical contact scheduling, and other stage load, warp, campaign or reset modes were not generalized. No gameplay run was used. [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)

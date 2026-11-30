@@ -10,6 +10,8 @@ How does a voxel game decide that walls and a door form a room? What happens whe
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
+**Construction case study.** Trace how a workshop plan earns lasting quest evidence, how a room objective checks current conditions, and why the same edit can change settlement capabilities separately. [Human case study](human/current-functionality/construction-objectives/README.md) · [Independent implementation handoff](ai/potential-improvements/construction-objectives/README.md)
+
 ## New in v0.4 · Area Transitions and Simulation Restoration
 
 What happens when the player resets an area while a resident is walking to a fixture and a room has a bonus pending? The new case study traces a confirmed reset from suspension through targeted reconstruction, collision changes, resident relocation and the release of the event's pause. The game manager re-enables render-grid work while the event can still hold ordinary simulation. The independent handoff specifies a staged replacement that can restore actors, reconcile rooms and preserve paid-for output at a coherent cutover.
@@ -22,6 +24,7 @@ The illustrated highlights follow the connections among construction, room class
 
 | System | Current Functionality | Potential Improvements |
 | --- | --- | --- |
+| Construction objectives | [When a construction becomes a quest accomplishment](human/current-functionality/construction-objectives/README.md) | [Designing construction-aware quests](human/potential-improvements/construction-objectives/README.md) |
 | Room management | [Room recognition, updates and identity](human/current-functionality/room-management/README.md) | [Choosing a room architecture](human/potential-improvements/room-management/README.md) |
 | Resident behavior | [How residents choose work](human/current-functionality/npc-lifecycle/README.md) | [Activity ownership and interruption](human/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [How voxel NPCs navigate edits](human/current-functionality/navigation/README.md) | [Routing at settlement scale](human/potential-improvements/navigation/README.md) |
@@ -32,6 +35,7 @@ The illustrated highlights follow the connections among construction, room class
 
 | System | Current Functionality | Potential Improvements |
 | --- | --- | --- |
+| Construction objectives | [Blueprint recognition and quest state](ai/current-functionality/construction-objectives/README.md) | [Spatial validation, quest conditions and durable rewards](ai/potential-improvements/construction-objectives/README.md) |
 | Room management | [Service overview](ai/current-functionality/room-management/README.md), [geometry](ai/current-functionality/room-management/geometry.md), [lifecycle](ai/current-functionality/room-management/lifecycle.md), [classification](ai/current-functionality/room-management/classification.md) | [Revision-safe room design](ai/potential-improvements/room-management/README.md) |
 | Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |
