@@ -10,11 +10,13 @@ How does a voxel game decide that walls and a door form a room? What happens whe
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-The handbook diagrams can be opened at full size by selecting them.
+## New in v0.3 · World Residency and Persistent Simulation
 
-Version 0.2 gives rooms, resident behavior, navigation and autonomous production their own case studies and implementation handoffs. The Human chapters start with a gameplay problem and explain the decision and its tradeoffs. The AI handoffs give another team the data contracts, update order, failure handling and acceptance scenarios needed to implement comparable systems. The independent designs connect those systems through an edit, a canceled task and a partial delivery followed by save and reload. The world-residency case study connects these systems to stage data, collision, rendering and availability boundaries.
+Walk away from a workshop and its terrain can leave the screen while the stage still holds its blocks, parts and collision. The new case study follows what that separation means for room checks, resident activity, navigation and timed deliveries. The AI handoffs cover the world lifecycle, collision across grid boundaries and how each consumer responds when data is unavailable. The independent design gives developers explicit readiness, scheduling and persistence contracts for a world that also streams gameplay data.
 
-[What changed in v0.2](human/current-functionality/handbook-expansion.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
+New conceptual diagrams make the Human chapters easier to follow from a doorway flood and a delayed room update to route recovery and partial delivery. Select an illustration to open it at full size where a link is provided.
+
+[What's new in v0.3](human/current-functionality/world-residency-release.md) · [World residency case study](human/current-functionality/world-residency/README.md) · [What changed in v0.2](human/current-functionality/handbook-expansion.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
 
 ## Human handbook
 
