@@ -25,4 +25,12 @@ We matched managed metadata to native entry points, inspected selected CPU instr
 | Room-bonus production | Trace a qualifying furniture action through pending output, day-based payout and cabinet insertion. Compare the in-memory backup routine with the disk room schema. |
 | World and collision residency | Compare saved world mappings, collision construction and live read defaults with render handle allocation and eviction. Follow missing-grid outcomes through rooms, residents, path expansion and payout. |
 
+## Diagnose an apparent missing unlock
+
+A player can remember a tutorial label that differs from the name in the menu. Start with the same build and a representative case. Follow a stable content ID through four places. Check the authored definition, the path that grants or restores it, the saved facts that path owns, and the conditions under which the interface displays it. For a recipe, these checks can distinguish a renamed entry, an unlearned recipe, a learned recipe viewed at the wrong station and a learned recipe currently missing ingredients.
+
+When comparing versions, join definitions by stable ID or an explicit migration map. Compare display strings, requirements, output and balance values independently. Follow at least one reachable grant path or document an observation before asserting that players can obtain a recipe found in a catalog. Compare representative saves before and after a grant where available. A saved flag can establish the saved state without establishing the event that originally set it.
+
+Apply the same separation to the DQB1 rooms already covered here. A matched room recipe, its discovery record and a title shown when the player crosses the threshold are different observations. An optional matched-fixture comparison across modes can hold geometry, furnishings and approach constant while recording each signal separately. Separate recognition feedback from title visibility when assessing the outcome. [Room classification and presentation](../../ai/current-functionality/room-management/classification.md)
+
 David Guffey, Technical Design Consultant, directed the research, set the evidence requirements and evaluated design alternatives. AI assisted the static investigation, automation, cross-checking, interpretation and drafting. [License and attribution](../../ATTRIBUTION.md)

@@ -20,6 +20,16 @@ Use configurable caps per room and day bucket. On a valid completion receipt, ch
 
 Decide whether promises belong to a room, settlement, order or player. A room-local ambient mark may be canceled with the room. A completed resource-backed order can survive closure if its output now belongs to the settlement buffer. Use a durable destination handle or late-binding rules that keep it separate from a recycled room slot.
 
+## Optional recipe unlocks and recovery
+
+If a game has recipe books or quest-granted recipes, give recipe definitions stable IDs. Decide which player or settlement owns learned state. Keep the grant history, current item possession and learned recipes as distinct facts. A starter recipe can be initialized when a new progression record is created. An authored teaching action can grant several recipes. Choose when that action applies, such as purchase or explicit use, and commit its validated grant set under one durable action ID. Replaying the action preserves the learned set. Persist explicit migrations for changed IDs or starter rules.
+
+Evaluate present craft eligibility separately from learning. Use the same station, capability and ingredient predicates for the menu and for authorizing an order. Distinguish locked, wrong station and missing inputs in the result. Recheck conditions before execution using the order's policy. Resolve tutorial and menu names from the same localization record when they name the same recipe, or show the menu term alongside an intentional synonym. Localized strings can change without altering a saved recipe ID.
+
+Recover a missing key item through an explicit recovery rule. Require a qualifying earned entitlement, verify absence across the authoritative places that can still hold or return the item, and exclude items legitimately consumed under the rule. Incomplete storage information delays the decision. Record the replacement and its receipt together. If no slot is available, keep the recovery pending. Restoring an item changes possession only under this policy. Repair a missing learned flag through a distinct, versioned migration that has evidence of the earned grant. Both paths should tolerate repeated load or retry.
+
+For a synthetic example, a field-kitchen booklet can teach two side dishes on purchase while a separate broth is learned at the start. Replacing the lost booklet leaves the learned set unchanged. Being at a fire with the wrong station capability can still prevent cooking the broth.
+
 ## Acceptance scenarios
 
 - Send the same completion and clock event twice. Produce once. Test before, at and after cutoff, including sleep skipping the normal tick sequence.
@@ -28,5 +38,7 @@ Decide whether promises belong to a room, settlement, order or player. A room-lo
 - Destroy or move a storage target and then the source room. Verify late binding, retry, transfer or cancellation exactly as configured. A newly allocated room must not inherit an unrelated promise.
 - Resume after missing world data. Confirm bounded retries, accounting conservation, and observable state for blocked delivery.
 - Test two residents and the same order concurrently. Exactly one can consume the reservation or arm the same completion. Compare the intended no-input ambient path with input-accounting mode.
+- Change a recipe's display name across builds and preserve its stable ID. Load a save where it is learned. Verify that tutorial and menu terminology stay aligned and that querying another station reports the station gate.
+- Replay a two-recipe teaching action and a separate lost-book recovery. Verify that a copy in storage or already due for return blocks replacement, true loss gets one replacement and recovery leaves every recipe flag unchanged.
 
 [Resident activity contract](../npc-lifecycle/README.md) · [Attribution](../../../ATTRIBUTION.md)
