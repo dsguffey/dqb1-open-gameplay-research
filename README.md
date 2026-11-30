@@ -1,33 +1,39 @@
 # DQB1 Open Gameplay Research
 
-**v0.1 — Room Management and Gameplay Architecture**
+## Room management and gameplay architecture
 
-How does a voxel game decide that a few walls and a door form a room? What happens when the player moves a chair, breaks a wall, or changes a room an NPC is already walking toward? This independent engineering handbook uses Dragon Quest Builders 1 as a case study in keeping simulation cost bounded while players edit the world.
+How does a voxel game decide that walls and a door form a room? What happens when the player moves a chair, blocks an NPC's path or changes a room after a resident has used it? This independent engineering handbook uses Dragon Quest Builders 1 to examine how editable worlds and settlement simulations fit together.
 
-**Start with [How to update rooms efficiently in a voxel game](human/current-functionality/room-management/README.md).** The illustrated chapter follows a doorway-seeded search from discovery to classification, then shows how NPCs and the HUD consume committed room state. The companion NPC study follows activity selection, navigation and one deferred production path.
+**Start with [How to update rooms efficiently in a voxel game](human/current-functionality/room-management/README.md).** The Human handbook explains mechanisms and tradeoffs. The AI handoffs specify service contracts, state, algorithms, failure handling and verification scenarios. Start a new implementation with the independent design for your topic.
 
-[Illustrated research highlights](human/current-functionality/research-highlights.md) · [Release notes](human/current-functionality/release-notes.md) · [Research method](human/current-functionality/research-method.md)
+[Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md) · [Handbook update notes](human/current-functionality/handbook-expansion.md)
 
-## Room recognition and management
+## Human handbook
 
-| Audience | Current Functionality | Potential Improvements |
+| System | Current Functionality | Potential Improvements |
 | --- | --- | --- |
-| Human | [Voxel room recognition, update budgets and identity](human/current-functionality/room-management/README.md) | [Spatial invalidation, stable room IDs and adaptive work budgets](human/potential-improvements/room-management/README.md) |
-| AI | [Room data model and scheduling reference](ai/current-functionality/room-management/README.md) | [Independent room design and acceptance criteria](ai/potential-improvements/room-management/README.md) |
+| Room management | [Room recognition, updates and identity](human/current-functionality/room-management/README.md) | [Choosing a room architecture](human/potential-improvements/room-management/README.md) |
+| Resident behavior | [How residents choose work](human/current-functionality/npc-lifecycle/README.md) | [Activity ownership and interruption](human/potential-improvements/npc-lifecycle/README.md) |
+| Navigation | [How voxel NPCs navigate edits](human/current-functionality/navigation/README.md) | [Routing at settlement scale](human/potential-improvements/navigation/README.md) |
+| Autonomous production | [Why room rewards arrive later](human/current-functionality/autonomous-production/README.md) | [Ambient rewards and reliable orders](human/potential-improvements/autonomous-production/README.md) |
 
-## NPC decisions, navigation and production
+## AI engineering handoffs
 
-| Audience | Current Functionality | Potential Improvements |
+| System | Current Functionality | Potential Improvements |
 | --- | --- | --- |
-| Human | [Settlement NPCs in an editable world](human/current-functionality/npc-lifecycle/README.md) | [Navigation and production for larger settlements](human/potential-improvements/npc-lifecycle/README.md) |
-| AI | [NPC task and navigation reference](ai/current-functionality/npc-lifecycle/README.md) | [Independent NPC design and acceptance criteria](ai/potential-improvements/npc-lifecycle/README.md) |
+| Room management | [Service overview](ai/current-functionality/room-management/README.md), [geometry](ai/current-functionality/room-management/geometry.md), [lifecycle](ai/current-functionality/room-management/lifecycle.md), [classification](ai/current-functionality/room-management/classification.md) | [Revision-safe room design](ai/potential-improvements/room-management/README.md) |
+| Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
+| Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |
+| Autonomous production | [Arming, delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Ambient or resource-backed outputs](ai/potential-improvements/autonomous-production/README.md) |
+
+[End-to-end independent implementation and acceptance walkthrough](ai/potential-improvements/integration.md)
 
 ## Evidence and scope
 
-The reference is **Dragon Quest Builders 1, Steam PC, App ID 2436570, build 20265588**. The current-functionality chapters report static evidence from that build. Player-visible timings and other runtime outcomes remain unmeasured. The handbook distinguishes **Statically verified**, **Runtime verified**, **Externally reported**, **Inferred**, **Unresolved** and **Proposed improvement**. [Research method and evidence labels](human/current-functionality/research-method.md)
+The reference is **Dragon Quest Builders 1, Steam PC, App ID 2436570, build 20265588**. Recovered functionality comes from static analysis of that build. Player-visible timing and several runtime outcomes remain unmeasured. Potential Improvements contain engine-independent designs and test scenarios. [Verification terminology](human/current-functionality/research-method.md)
 
 ## Authorship and reuse
 
-**David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation, set research priorities and evidence requirements, and evaluated architecture and design alternatives. AI-assisted work included static investigation, automation, verification, interpretation and drafting. Developers and coding agents can use these case studies to design independent systems.
+**David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation, set research priorities and evidence requirements, and evaluated architecture and design alternatives. AI-assisted work included investigation, automation, verification, interpretation and drafting.
 
-This independent educational project has no affiliation with or endorsement from Square Enix or Valve. Original material is available under CC BY 4.0 to the extent of the project’s rights. [Attribution, third-party rights and voluntary in-game credit](ATTRIBUTION.md) · [License](LICENSE) · [Instructions for coding agents](AGENTS.md)
+This independent educational project has no affiliation with or endorsement from Square Enix or Valve. Original material is available under CC BY 4.0 to the extent of the project’s rights. [Attribution and voluntary in-game credit](ATTRIBUTION.md) · [License](LICENSE) · [Instructions for coding agents](AGENTS.md)

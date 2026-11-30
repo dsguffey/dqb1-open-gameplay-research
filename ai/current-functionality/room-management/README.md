@@ -1,37 +1,30 @@
-# Voxel room management · Current Functionality
+# Voxel room management
 
-**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This reference describes gameplay responsibilities and the evidence behind them. For implementation guidance, use [Independent room designs](../../potential-improvements/room-management/README.md).
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This handoff describes the reference behavior. [Independent room designs](../../potential-improvements/room-management/README.md) supply implementation choices and testable defaults.
 
-## What the system tracks
+## Service contract
 
-| Responsibility | State needed |
+The room manager turns editable voxel space and placed objects into committed room records. Its inputs are collision and placed-object queries, door geometry, bounded world edit notifications, player location, elapsed time and authored room rules. It provides geometry membership, settlement-eligible lookup, an entrance for movement, a classification, a score and capabilities. Simulation and presentation consume the committed results independently.
+
+| Topic | Responsibility |
 | --- | --- |
-| Room identity and lookup | A reusable room slot, door and entrance side, footprint location and membership, classification, score and eligibility |
-| Recognition in progress | Candidate geometry and resumable search state, separate from the live result |
-| World-edit invalidation | A combined region that covers accumulated block and placed-object edits |
-| Classification | Object contributions grouped by type and temporary counts for recipe evaluation |
+| [Discovery and geometry](geometry.md) | Door eligibility, sample planes, bounded flood, footprint masks and query shapes |
+| [Identity, scheduling and persistence](lifecycle.md) | Registry, edit batching, work advancement, revalidation, identity, save/load and result dispatch |
+| [Furniture, recipes and consumers](classification.md) | Object association, allocations, score, settlement eligibility, capabilities and title refresh |
 
-## Functional relationships
+## End-to-end scenario
 
-- **Discovery and geometry.** Nearby placed doors can seed new rooms on either side. A known room can be rechecked after nearby edits, on proximity-based inspection, or after a failed validation. At the door's height, the horizontal flood uses eight neighbors and treats a column as wall when both sampled levels qualify. Diagonal candidates test the destination column directly. The resulting footprint must pass entrance, size, overlap and placed-part rules.
-- **Identity.** Old and candidate rooms can retain the same live slot when they correspond one-to-one through shared cells on the same plane. Splits and merges have competing matches and can retire or insert records. A door supports discovery and movement. The live slot is the room reference used by consumers.
-- **Contents and classification.** The manager can recheck geometry after furniture edits and then evaluate nearby objects against the footprint. The classification review normalizes contributions, tracks which quantities a candidate recipe has used, and supports configured substitutions. Higher base scores win, with the incumbent retained on a tie. The final weighted room score is a separate calculation.
-- **Publication and reads.** A live result lets consumers query bounds, height and membership while another pass evaluates changes. A town-specific query applies its own eligibility and boundary rules. NPCs use the committed entrance and room classification. The HUD samples the committed state on a separate update path.
+A player adds a chair. The world records its affected bounds. A subsequent room pass captures those bounds and rechecks the existing door side. Geometry passes unchanged, but the successful recheck still schedules furnishing review. Review finds the chair through occupied world cells, counts its eligible contribution, and evaluates competing room rules. A reciprocal match keeps the original live slot. The NPC and HUD can both read the new committed record, with the HUD applying its own update timing.
 
-## Bounds and behavior
+If the player adds a partition, two non-overlapping components must each qualify independently. More than one new footprint sharing cells with the old room prevents one-to-one identity retention. Slots can be retired and reused. Consumers must account for that possibility when they hold a numeric reference across a commit.
 
-| Reference limit or condition | Engineering effect |
-| --- | --- |
-| 50 usable live records per active manager | A full pool blocks insertion until a slot is available. Work and backup use separate pools of the same size. |
-| 4–100 traversable cells and 1–32 cells on either horizontal axis | Shipped footprint filters. The width setting also bounds candidate insertion to ±32 cells per horizontal axis from the seed. |
-| 200 spatial queue entries | Fixed temporary traversal capacity. |
-| About 1,000 weighted work units in each of several phases | Costly phases can resume across updates. This is an operation count, so duration and frame cost require measurement. |
-| Failed check and zero shipped grace | A failure marks the room first. A later failed check can remove it, while a successful one clears the mark. |
+## Integration map
 
-The reference uses a hybrid update strategy. Edits influence the next recurring local pass. Proximity can recheck unchanged rooms, and distant untouched rooms may skip geometry while still costing registry bookkeeping. Discovery depends on nearby loaded world data. Exact edit-to-HUD latency and some multi-cell object contributions are **Unresolved**.
+- [Resident behavior](../npc-lifecycle/README.md) asks for eligible rooms and revalidates the expected category. It uses the stored entrance for entry, then samples the footprint to find activities.
+- [Voxel navigation](../navigation/README.md) owns path search against collision. Geometry membership can establish arrival for room entry.
+- [Autonomous production](../autonomous-production/README.md) uses room capabilities and stores one pending reward on the live room in the inspected path.
+- Settlement progression, room bonuses and the title are separate consumers. An eligibility or mode gate in one consumer does not establish removal of the geometry record.
 
-A resident action can store a live room index and expected class. If the room survives an edit, its pending output can survive with it. A retired slot can be reused. [NPC task and navigation reference](../npc-lifecycle/README.md)
+## Scope
 
-## Authorship and evidence
-
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Research method and evidence labels](../../../human/current-functionality/research-method.md) · [License and attribution](../../../ATTRIBUTION.md)
+Player-visible latency, every doorway encoding, exact contribution counts for particular multi-cell objects and some corner cases are **Unresolved**. The numeric limits are properties of this build. Test comparable implementations with synthetic layouts and controlled update ticks. [Evidence and attribution](../../../human/current-functionality/research-method.md) · [Credit and license](../../../ATTRIBUTION.md)

@@ -1,45 +1,37 @@
 # How settlement NPCs choose work in a mutable world
 
-This installed-game case study follows tasks that are discovered while an NPC is thinking, paths that are built in editable terrain, and rewards that are delivered by a separate room system.
+Imagine two residents setting out for the same workbench while the player rearranges the room. At that moment, choosing useful work is only part of the problem. One resident needs a place to stand, one may have to yield the fixture, and both need to recognize if the destination disappears. Our investigation followed the room activity from selection through completion to see where the reference settles each decision.
 
-## Who owns each part of the task?
+**Statically verified · Dragon Quest Builders 1 on Steam PC, build 20265588.** [AI resident behavior handoff](../../../ai/current-functionality/npc-lifecycle/README.md) · [Independent resident designs](../../potential-improvements/npc-lifecycle/README.md)
 
 ```mermaid
 flowchart TD
-    A["Resident selects a room activity"] --> B["Movement checks route and arrival"]
-    B --> C["Resident validates and uses fixture"]
-    C -->|"Qualifying activity"| D["Room holds pending output"]
-    E["Clock crosses payout boundary"] --> F["Room attempts delivery to storage"]
-    D --> F
-    classDef planning fill:#173d52,stroke:#70b8d6,color:#ffffff
-    classDef delivery fill:#38522d,stroke:#a6c18d,color:#ffffff
-    class A,B,C planning
-    class D,F delivery
+    Clock["Schedule and resident role"] --> Choose["Select eligible room"]
+    Choose --> Entrance["Move to room entrance"]
+    Entrance --> Fixture["Find a fixture and standable position"]
+    Fixture --> Use["Approach, recheck and interact"]
+    Use --> Finish["Finish and return to room thinking"]
+    Use --> Bonus["Qualifying action may arm output"]
+    Finish --> Fixture
+    Entrance -->|Move error| Recover["Recover and reconsider"]
+    classDef task fill:#173d52,stroke:#70b8d6,color:#ffffff
+    class Choose,Fixture,Use task
 ```
 
-*Resident behavior chooses and executes the activity. Movement owns route search. A room can hold the qualifying output for a later delivery.*
+## Work emerges from a small set of local decisions
 
-| Question | Pattern observed in Dragon Quest Builders 1 |
-| --- | --- |
-| Who chooses the work? | The resident checks the time, its state and room permissions. After reaching a room, it finds a furniture activity by inspecting the world and authored rules. |
-| Who owns the movement? | Each resident's movement component starts with local steering and can fall back to a bounded voxel search. The movement component feeds the character and handles nearby doors. |
-| Who owns the reward? | A completed activity may mark a reward on its room. A later clock update delivers from the room to storage. The result is a stage-weighted bonus without material consumption on this production path. |
-| Which parts persist? | Saved room and resident records keep the information needed to rebuild ordinary structures. A pending room reward is only in memory under the traced save contract. |
+The resident follows a schedule and state guards. It ranks eligible committed rooms by authored category preference after checking access, then uses the winning room's entrance. The room choice can ignore travel distance because reachability is handled by movement. Within the room it samples the footprint and matches what it finds to activity rules. The movement component tries a route to a standable position, while the action owns fixture use and completion.
 
-The design gives the movement component freedom to fail and return control to the actor. Each actor search has a capped data structure and an incremental step limit. These local limits are easy to reason about for a small active settlement. They do not establish a global CPU budget for larger populations.
+An exclusive activity can find out another resident is already using the same fixture by inspecting active states and target coordinates. It also checks whether the actor can stand at the intended spot. These checks solve different problems. A target can be unclaimed and still physically unreachable.
 
-A room index and expected category provide cheap validation. A matching replacement could pass that check, an **Inferred** edge case. Keeping the same live room can preserve an already-pending output. Destroying the room clears it. These outcomes illustrate why activity state, room identity and a delivery record benefit from explicit lifetime policies.
+## Changing the room can change the task
 
-In the reference settings, the time window may end a trip to the fixture. An interaction already underway can finish across that boundary. Removing or replacing the fixture with another type triggers its own cancellation check even during execution.
+If the work window closes while an actor approaches its fixture, the reference's schedule guard can cancel the trip. Execution can finish across that boundary. Throughout those room phases, room validity is checked. A fixture whose type changes can interrupt approach or execution before the action update. The room slot and coordinates make these checks cheap. **Inferred.** Replacing the target with the same type or category can pass a weak identity check. The runtime consequences remain unresolved.
 
-**Verification.** Statically verified case study of Steam PC build 20265588. Behavior across distant unloaded regions and the user-visible impact of same-category replacement remain unverified.
+A room-entry movement failure can send a resident to a recovery state. A failed furniture approach can return it to room thinking to try a different activity. If the activity qualifies for a reward, the room service owns delivery later. [Movement case study](../navigation/README.md) · [Production case study](../autonomous-production/README.md)
 
-[Room case study](../room-management/README.md) · [Compare alternatives](../../potential-improvements/npc-lifecycle/README.md)
+**Inferred rationale.** Small, local state machines work well when a settlement is bounded and work is mostly ambient. A policy on each state makes it clear what can be interrupted. The cost rises when many residents compete for the same scarce job, or when save and edit behavior must preserve commitments. Leases, stronger handles and a shared job board then buy explicit ownership and recovery. [Larger-settlement options](../../potential-improvements/npc-lifecycle/README.md)
 
-## Evidence and scope
+The inspected update loop visits enrolled controllers without a distance cutoff at that point. Whether a distant actor is still enrolled, has collision available or can work in unloaded space is **Unresolved**.
 
-[Research methodology and verification labels](../../../human/current-functionality/research-method.md). Recovered facts in this chapter are static unless individually qualified. No runtime result is claimed.
-
-## Authorship and methodology
-
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Authorship and attribution](../../../ATTRIBUTION.md)
+[Research method and evidence labels](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)

@@ -1,0 +1,11 @@
+# Choosing ambient rewards or reliable crafting orders
+
+**Proposed improvements.** The player's expectations determine how much state a production system needs. [Reference room-bonus case study](../../current-functionality/autonomous-production/README.md) · [AI production design](../../../ai/potential-improvements/autonomous-production/README.md)
+
+An ambient reward can use one pending entry per room and choose a nearby cabinet at payout. That works when the reward is a bonus and the design permits loss if room or storage is unavailable. Decide whether the player should see a missed delivery. Rebinding at payout can tolerate shelves that move during the day.
+
+A work order that spends ingredients makes a different promise. Reserve inputs before work, then consume them and record the resulting output together. If the cabinet fills, keep the remaining items in a durable record or direct them to an overflow inventory. If the action is interrupted before completion, release unspent inputs. If it is interrupted after the transaction, handle the promised output under a separate cancellation or delivery policy.
+
+For example, a resident completes three items and a cabinet has space for two. A reliable order records delivery of two exactly once and keeps one pending. If the game saves after insertion, the next load needs the same accounting, including the amount already delivered. Otherwise it can lose the last item or reinsert the first two. A unique completion and delivery receipt make retry decisions testable.
+
+Choose whether a promise belongs to the room, the settlement, the order or the player. This determines what happens when a wall changes the room or its cupboard disappears. [AI acceptance tests for interruption, capacity and save/load](../../../ai/potential-improvements/autonomous-production/README.md) · [Attribution](../../../ATTRIBUTION.md)

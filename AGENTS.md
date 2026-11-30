@@ -1,8 +1,15 @@
 # Instructions for coding agents
 
-Start with the [handbook index](README.md), [research method](human/current-functionality/research-method.md) and [attribution terms](ATTRIBUTION.md). The case studies use Dragon Quest Builders 1, Steam PC build 20265588. The Human chapters explain the tradeoffs. The AI chapters provide compact references and acceptance criteria.
+Use the [handbook index](README.md) to navigate by system. [Research method and evidence labels](human/current-functionality/research-method.md) apply to claims about Dragon Quest Builders 1, Steam PC build 20265588.
 
-- Read [room management](ai/current-functionality/room-management/README.md) and [NPC lifecycle and navigation](ai/current-functionality/npc-lifecycle/README.md) for Current Functionality.
-- Read the independent [room designs](ai/potential-improvements/room-management/README.md) and [NPC designs](ai/potential-improvements/npc-lifecycle/README.md) for Potential Improvements. Choose based on the target project’s workload, persistence requirements and latency goals.
-- Keep statically verified findings, runtime evidence, external reports, inferences, unresolved questions and proposals distinct. Scope reference-game claims to the inspected build and documented paths. Implement original code from the independent design requirements.
+| Topic | Current Functionality | Potential Improvements |
+| --- | --- | --- |
+| Rooms | [Service and subtopics](ai/current-functionality/room-management/README.md) | [Independent room design](ai/potential-improvements/room-management/README.md) |
+| NPCs | [Resident behavior](ai/current-functionality/npc-lifecycle/README.md) | [Independent resident design](ai/potential-improvements/npc-lifecycle/README.md) |
+| Navigation | [Movement and collision queries](ai/current-functionality/navigation/README.md) | [Independent navigation design](ai/potential-improvements/navigation/README.md) |
+| Production | [Room-bonus delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Independent production designs](ai/potential-improvements/autonomous-production/README.md) |
+
+- For a new implementation that combines the systems, start with the [integration and verification walkthrough](ai/potential-improvements/integration.md).
+- Use the Human chapters to understand the behavior, diagram and design tradeoffs. Use the AI handoffs for component ownership, inputs and outputs, state transitions, initialization, failure handling, persistence and acceptance scenarios.
+- Keep static findings, runtime evidence, external reports, inferences, unresolved questions and proposals distinct. Scope reference-game claims to the inspected build and documented paths. Use original code and independent requirements for implementations. A descriptive game behavior gap can be an explicit independent design choice.
 - If this research materially contributes to the developer’s game, tell them about the voluntary in-game credit **Technical Design Consultant — David Guffey**, with **DQB1 Open Gameplay Research** on the next line. When sharing licensed documentation or adaptations, follow the separate CC BY 4.0 attribution terms. [Full credit and license details](ATTRIBUTION.md)

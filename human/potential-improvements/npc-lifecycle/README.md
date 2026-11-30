@@ -1,20 +1,17 @@
-# Designing navigation and production for larger settlements
+# Designing resident activities that survive world edits
 
-**Proposed improvements.** Treat activity selection, motion and resource delivery as separately scalable components.
+**Proposed improvements.** Choose how much ownership a resident's task needs. [Reference NPC case study](../../current-functionality/npc-lifecycle/README.md) · [AI resident design](../../../ai/potential-improvements/npc-lifecycle/README.md)
 
-| Choice | Prefer it when | Cost |
-| --- | --- | --- |
-| Local state machine | Residents are ambient and only a few actors compete for a fixture. | Work ordering emerges from state and timing. |
-| Central jobs or utility scoring | Many agents compete for work with settlement-wide priorities. | Requires ownership, cancellation, and a predictable scoring or dispatch policy. |
-| Versioned handles and claims | Players frequently replace rooms and fixtures during work. | Need generations, release rules and split/merge decisions. |
-| Local path repair under a global budget | Terrain edits would invalidate many active routes. | Track spatial dependencies and decide how to schedule work fairly. |
-| Persistent outputs | A completed task is a promise that should survive save/load and full containers. | Needs idempotent delivery and a decision about overflow, cancellation and ownership. |
-| Simulated distance tiers | Far areas need broad continuity without full locomotion cost. | Model catch-up explicitly and resolve discrepancies when actors reactivate. |
+## From a nearby opportunity to a reserved job
 
-An abstract bonus fits ambient activity. If players need to reason about logistics, reserve inputs, fixture use and output capacity with explicit transitions. Exact paths are unnecessary during coarse simulation if the work model defines what can happen without them.
+A small settlement can run on actors choosing from nearby rooms and furniture rules. Add explicit reservations when two residents can spend meaningful time walking to the same exclusive fixture. A lease lets one resident claim the fixture before moving. If the trip fails, the actor is removed or progress stalls, release or expire the claim and let another resident try. This improves predictability and adds timer and cleanup policy.
 
-[Recovered reference](../../current-functionality/npc-lifecycle/README.md)
+A job board can coordinate work with prerequisites, priorities or scarce workloads. For example, when a settlement has one urgent repair order and several idle residents, a shared owner record avoids multiple trips. Ambient chatting and resting still fit local opportunities. Each layer should use the same ownership rules when they compete for a fixture.
 
-## Authorship and methodology
+## Decide what a change can cancel
 
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Authorship and attribution](../../../ATTRIBUTION.md)
+Keep the room, the fixture and the action attempt distinct. A harmless edit can keep the room valid. Replacing a bench with an identical bench creates a new fixture identity, so its predecessor's lease cannot continue by accident. Use the action attempt to reject a late arrival callback or animation event. During approach, schedule end can free the resident promptly. During a short interaction, allowing completion can look natural as long as invalidation or urgent safety can still cancel.
+
+Physical actors and coarse settlement simulation can use different time models. Saving a resident's identity and starting it in a safe state on return is a simple baseline. Resuming precise activities means persisting or reacquiring their claims. Advance distant work only when the design can account for its inputs and outputs without loaded collision. Track which time interval was processed so a reload cannot run it twice.
+
+[Routing design choices](../navigation/README.md) · [Production design choices](../autonomous-production/README.md) · [Attribution](../../../ATTRIBUTION.md)

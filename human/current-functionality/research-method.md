@@ -9,7 +9,7 @@ We matched managed metadata to native entry points, inspected selected CPU instr
 | Label | How to read it |
 | --- | --- |
 | Statically verified | Supported by the installed native code or shipped configuration. A measured runtime result would still require execution. |
-| Runtime verified | Observed during a documented test with the relevant version identified. This release makes no claims under this label. |
+| Runtime verified | Observed during a documented test with the relevant version identified. The case studies make no claims under this label. |
 | Externally reported | Reported elsewhere. The source's platform, build and level of support are stated when known. |
 | Inferred | An interpretation supported by evidence, with an identified gap. |
 | Unresolved | Evidence is insufficient to reach a reliable conclusion. |
@@ -21,7 +21,7 @@ We matched managed metadata to native entry points, inspected selected CPU instr
 | --- | --- |
 | Room bounds and update budgets | Match fixed array allocations and traversal counters to the room manager. Check footprint limits and invalidation grace against the shipped settings. |
 | Room identity and classification | Follow discovery and geometry through overlap links, recipe review and commit. Cross-check strict membership, expanded town lookup and title refresh as separate consumers. |
-| Resident decisions and navigation | Match shipped interrupt flags to the state dispatcher. Check the native frontier comparison independently of the pathfinder type name. |
+| Resident decisions and navigation | Match shipped interrupt flags to the state dispatcher and follow room/fixture decisions into movement. Check native frontier ordering, collision probes and progress recovery independently of the pathfinder type name. |
 | Room-bonus production | Trace a qualifying furniture action through pending output, day-based payout and cabinet insertion. Compare the in-memory backup routine with the disk room schema. |
 
 David Guffey, Technical Design Consultant, directed the research, set the evidence requirements and evaluated design alternatives. AI assisted the static investigation, automation, cross-checking, interpretation and drafting. [License and attribution](../../ATTRIBUTION.md)

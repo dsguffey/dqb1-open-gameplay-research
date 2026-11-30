@@ -1,20 +1,24 @@
-# Room management alternatives
+# Room management designs for editable and streamed worlds
 
-**Proposed improvements · design review**
+**Proposed improvements.** Start with expected room count, edit patterns and the outcomes players must observe. [Reference room case study](../../current-functionality/room-management/README.md) · [AI room design](../../../ai/potential-improvements/room-management/README.md)
 
-Choose a room structure around world size, edit locality and the lifetime of NPC references.
+## A chair move and a wall break need different work
 
-| Option | When it helps | Cost to account for |
-| --- | --- | --- |
-| Dynamic registry with stable IDs and generations | Large worlds, long-lived references, no fixed room-count cap | Save migration and an explicit split/merge identity policy |
-| Chunk or spatial dependency index | Large worlds with sparse edits | Coverage maintenance and behavior at streaming boundaries |
-| Separate geometry and contents invalidation | Frequent furniture changes | Accurate edit classification and revision consistency |
-| Incremental membership and counts | Large or densely furnished rooms | Rotation, multi-cell objects and deletions require exact old/new contribution accounting |
-| Deduplicated work queue and adaptive budget | Bursty construction with stable frame-time targets | Scheduling fairness, retries and starvation prevention |
-| Background verification | Stream-in or changes that bypass ordinary notifications | Additional bounded work and eventual reconciliation |
+If a chair changes contents but leaves the shell, doorway and required recognition objects intact, reuse the footprint. Recount or update the chair's membership and reclassify the room. A demolished wall can change reachable cells, connect two rooms, or expose the interior to open space. That edit invalidates geometry and everything derived from it. A chair that is itself part of a recognition rule also needs a geometry recheck.
 
-For a small capped settlement, a fixed registry, compact masks and a periodic local pass can be simpler to save, debug and bound. Start with the least complex design that meets measured workload and latency goals. [Current functionality](../../current-functionality/room-management/README.md)
+A dependency index covering each room's interior, boundary and doorway can route those edits to the right rooms. Coalesce repeated edits into one pending job per room revision. If a geometry edit arrives while a content job runs, keep the old live result and reject the obsolete content job at the commit boundary. This is more work to implement than a periodic check, but it can avoid repeat floods during dense, nonstructural editing.
 
-## Authorship and methodology
+## Decide when identity helps the player
 
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Authorship and attribution](../../../ATTRIBUTION.md)
+Retain the old handle when one footprint clearly replaces another. If a split creates two valid rooms, require a new decision about which one should own a resident's task. Retiring an ambiguous old room is simple and predictable. A custom lineage rule can preserve continuity when one successor contains the entrance and all relevant fixtures, but needs precise ownership and dispute rules. Check the published handle before resuming an old task.
+
+| Design pressure | Pattern to evaluate |
+| --- | --- |
+| Small, always active settlements | Fixed slots, compact masks and local periodic checks provide straightforward limits. |
+| Frequent furnishings in large established spaces | Separate content work and count each eligible object instance once. |
+| Large sparse worlds and bursts | Spatial dependencies, per-room jobs and a global budget limit idle and peak cost. Let jobs age so distant edits eventually finish. |
+| Doorless or streamed enclosures | Region seeds and boundary reconciliation can discover rooms without doors. Treat missing data as provisional until it becomes available. |
+
+To compare these approaches, measure work spent per edit and time until commit, as well as frame cost and the wait of the oldest queued job. Report HUD animation delay separately. A fixed room array is often the simpler baseline until those measurements show a need for indexing.
+
+[AI procedures and acceptance scenarios](../../../ai/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)

@@ -1,28 +1,48 @@
-# Room management · Proposed improvements
+# Independent voxel room design
 
-**Verification status:** independent recommendations. These mechanisms are candidates for an original project. Choose the workload targets and compatibility requirements before selecting a design.
+**Proposed improvement.** This is a complete baseline for an original editable voxel world. Its generations, revision checks and queue are design choices. [Reference room behavior](../../current-functionality/room-management/README.md)
 
-## Independent design contract
+## Pick a geometry and publication contract
 
-**Inputs:** voxel/part edits with old and new values, chunk load/unload, bounded world queries, and a room rule set. **Outputs:** committed footprints, activity capabilities, optional room-change events and presentation queries. Key records are stable room ID/generation, geometry and content revisions, a spatial dependency index, optional per-object membership and a deduplicated work queue with invalidation reason.
+Use door-seeded rooms when a doorway is part of the design and an entrance is useful for agents. A workable default is a fixed-height, four-connected flood. Require qualifying columns at the door-height block and the block above, validate the jambs, and stop on cell-count, span or seed-envelope caps. For a first acceptance fixture, allow 4–100 cells, at most 32 along either horizontal axis and ±32 from the seed. Treat these as configurable prototype settings. Author one qualifying furnishing and allow missing continuous flooring in this baseline. For eight-connected traversal, require both orthogonal flanks to be passable if touching corners should remain sealed. Validate traversal count and axis span independently. If doorless enclosures are required, seed relevant passable regions from edited cells or chunk boundaries. Treat loaded component fragments as provisional until their cross-boundary connections are known.
 
-- Coalesce multiple edits for the same room. Geometry work supersedes contents-only work. Use chunk or local spatial dependencies to choose affected rooms.
-- Preserve immutable committed results for consumers. On completion validate revisions and discard stale work. Subdivide large jobs under a measured, preferably adaptive budget. Age priority to protect distant work.
-- Incrementally update contents for stable geometry only when old and new object contributions are available. Otherwise rescan the cached footprint. Use explicitly defined ownership for multi-cell parts.
-- Define identity transfer and reference invalidation for split, merge and deletion. Use generation-checked slot IDs or durable IDs as required by save and NPC semantics.
-- Run low-priority background verification at streaming boundaries or for paths without reliable notifications. Emit presentation and NPC events after commit independently of UI animation.
+Keep a committed record with a stable ID, generation, entrance candidates, plane, footprint, geometry and contents revisions, object inventory, class, score and capability set. Make committed snapshots readable while work is in progress. Use world queries that can distinguish occupied, empty and unavailable data. Represent missing chunks as unresolved boundaries and defer geometry decisions that depend on them. Persist durable identities, reconstruction data and schema versions at a coherent committed revision. Rebuild indexes and enqueue validation on load. Persist production promises separately under the [production contract](../autonomous-production/README.md).
 
-## Acceptance criteria
+## Classify and route edit events
 
-- A furnishings-only edit refreshes classification without rebuilding unaffected geometry when the event contract guarantees a safe fast path.
-- A concurrent wall edit supersedes the furniture snapshot and prevents obsolete publication.
-- A reference to a retired or recycled room fails safely. Split and merge produce deterministic identity and notifications.
-- A burst processes under its configured frame budget. A distant dirty room eventually gets service.
-- Loading neighboring chunks cannot silently duplicate tracked objects or room regions.
-- Presentation delay leaves authoritative membership and NPC reads consistent with the committed revision.
+| Input | Default effect |
+| --- | --- |
+| Boundary block, support, door placement/removal/rotation, or exterior access changes | Geometry and contents. Include old and new occupied cells and the neighborhood required by the wall and door rules. |
+| Furniture add/remove/move with unchanged boundary support and geometry predicates | Contents only. Geometry also becomes dirty if the edit affects a recognition predicate, such as presence of a required qualifying object. |
+| Recipe, score or access rule revision | Recompute the outputs depending on the changed rule. Recheck geometry only if recognition rules changed. |
+| Chunk loads, unloads or uncertain bulk edits | Reconcile dependent geometry and contents. Keep unresolved records provisional or suspend service claims under a documented policy. |
 
-A fixed array and periodic local checks remain reasonable for small bounded simulations. Use measured churn, occupancy, and latency to decide whether index/queue maintenance pays off. [Current functionality](../../current-functionality/room-management/README.md)
+Notify with old and new bounds, availability and reason. Consult a chunk-to-room index covering interiors, boundaries, relevant height bands and entrance dependencies. Union the affected IDs from both sides of a move. Also queue discovery seeds near changed boundaries and new doors, including areas with no current room. Use a bounded local door index or fallback scan to discover new components. An index of interiors alone misses new rooms and edits immediately outside an existing border.
 
-## Authorship and methodology
+## Deduplicate, budget and commit
 
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Authorship and attribution](../../../ATTRIBUTION.md)
+1. Maintain a dirty entry keyed by room ID and generation, plus discovery entries keyed by a normalized spatial seed. Merge dirty reasons and record the newest edit sequence. Geometry supersedes contents-only work, while preserving the obligation to classify the resulting footprint. Use one active or queued job per key and retain resumable cursors. Multiple seeds can reach the same component. Reconcile them before creating a second record.
+2. At start, capture a compatible committed room revision and the world read versions. Record every queried chunk/version, including relevant missing ranges, and the rules in use. For contents-only work, also capture the base geometry revision and the authoritative contents input. If an affected job is already in flight, update its dirty entry rather than duplicating it.
+3. Schedule logical work in measured slices under a global time and operation budget. Charge collision queries and scans, yield between bounded units, and track age. Choose near or visible rooms first only within an aging policy that reserves service for old work. Batch a burst by dirty region, and put low-priority verification through the same budget.
+4. Evaluate independent of live readers. Before commit compare the captured versions, rule versions, identity generation and relevant dirty revision to current state. Missing data or version changes invalidate the candidate. Drop obsolete results, merge their outstanding reason back into the deduplicated entry and restart from a newer view. Use a serialized commit or an equivalent atomic compare-and-swap so an edit cannot slip between validation and publication.
+5. For geometry, reconcile all affected old and new footprints as a group. Preserve a handle for a reciprocal one-to-one relationship if its logical contract persists. Default to retiring all ambiguous split/merge sources and creating successors with fresh identities. A lineage event may list candidate successors, but referenced tasks must reselect or explicitly migrate. If IDs are reused, bump their generation. Swap the affected records, indexes and eligibility deltas at one commit boundary. Deliver ordered, revisioned notifications after the swap.
+6. Route geometry and capability events to simulation. Let the HUD sample or animate published state on its own schedule. Consumers discard duplicate/older events and re-read after a gap. On retirement, revoke room-dependent claims. Persist the last committed view and rebuild pending validation from source data on startup.
+
+## Count contents with an explicit ownership rule
+
+Choose anchor-inside membership for a simple deterministic baseline. Key each placed item by a durable instance handle and count it once in the eligible room containing its designated anchor. Use explicit allocations if one object must contribute to more than one space. A contents job may apply old/new contributions when both versions and the cached membership are trustworthy, including removal and moves across rooms. Otherwise rebuild from the committed footprint. Re-evaluate scores and capabilities under the same world/rule snapshot.
+
+Choose a stable ranking for recipes. Reserve quantity only once per candidate. If substitutions overlap, model requirements and available types as a small capacity allocation problem so a greedy substitution does not steal a unit needed for an exact rule. Deterministically rank valid recipes by authored priority and stable ID. Score surfaces separately. Make overflow explicit so partial occupancy or a truncated histogram cannot silently publish an incorrect classification.
+
+## Acceptance scenarios
+
+| Scenario | Expected result |
+| --- | --- |
+| Move a chair within an already validated room | One contents refresh, no geometry flood and no net quantity double-count. A move between rooms updates both memberships. |
+| Interrupt an in-flight contents job with a wall or recognition edit | Old publication rejected, geometry work absorbs contents and both outputs reflect the newer revision. |
+| Discover one component from two doors, then divide it | One record before division. Reconciliation produces two valid records only if both qualify, and stale room references are rejected or explicitly migrated. |
+| Cross an unavailable chunk boundary, then load it | Provisional geometry stays subject to the chosen claims policy. Revalidation converges without duplicate rooms. |
+| Generate near edits every tick while an old distant request waits | Work is bounded by both budgets and the distant request receives service. Compare p95/p99 tick time and queue age under identical workloads. |
+| Save after a commit, while the HUD still displays the old title | Reload and NPC lookup see the committed revision. HUD catches up without another geometry result. |
+
+For a small fixed settlement, retain periodic inspection and fixed live storage if measured cost and latency meet requirements. Factor the same interfaces so a deduplicated scheduler can replace full scans later. [Human design tradeoffs](../../../human/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)

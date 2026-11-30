@@ -1,72 +1,50 @@
 # How to update rooms efficiently in a voxel game
 
-The reference design combines door-seeded geometry, bounded review and a committed room registry. These decisions help separate edit cost from the speed of the building interface.
+Picture a player furnishing a small workshop. To the player, moving a chair is a quick action. To the simulation, it can change the answer to a bigger question. Which region counts as a room, what can a resident do there, and when should the new room type become visible? That tension between immediate editing and dependable simulation drove this part of the research.
 
-**Statically verified case study · Dragon Quest Builders 1, Steam PC build 20265588.** Use this case study to reason about edit cost, room identity and how consumers read state in a mutable world.
+**Statically verified · Dragon Quest Builders 1 on Steam PC, build 20265588.** [AI engineering handoff](../../../ai/current-functionality/room-management/README.md) · [Independent room designs](../../potential-improvements/room-management/README.md)
 
-[AI reference](../../../ai/current-functionality/room-management/README.md) · [Independent room designs](../../potential-improvements/room-management/README.md)
+## A doorway makes discovery local
 
-## From a voxel edit to a published room
+The sides of a placed door give the system places to start. The game picks an open tile on one side and explores horizontal neighbors at the door's height. A column stops the search when both sampled levels qualify as wall. A short pillar can remain in the footprint while a two-block-high pillar leaves a hole. Diagonals test the destination directly, which makes a diagonal gap enough to leak into the surrounding world.
+
+| Sample | Wall at this column | Low obstacle |
+| --- | --- | --- |
+| One block above the search plane | Qualifying block | Air |
+| At the search plane | Qualifying block | Qualifying block |
+| Flood can pass through the column | No | Yes, subject to the other rules |
+
+A shape still must respect its size bounds and door aperture, avoid overlap with another room, and contain an authored qualifying part. Continuous flooring is absent from the geometry gate. A chair and a floor block can change classification or score in different ways. The reference allows 4–100 traversable cells and spans up to 32 on each horizontal axis. It separately limits how far candidate cells can be from the seed and holds 50 live rooms per active manager. [Exact bounds and geometry rules](../../../ai/current-functionality/room-management/geometry.md)
+
+**Inferred rationale.** Using a door as a seed avoids finding every enclosure by scanning all open world space. It also supplies a practical movement target for a resident. The cost is dependence on eligible entrances and local discovery. A game with doorless or multi-story interiors may need a component model that discovers spaces independently of doors.
+
+## Why the title can lag the edit
 
 ```mermaid
 flowchart TD
-    A["Edit blocks or parts"] --> B["Accumulate changed bounds"]
-    B --> C["Recheck room geometry"]
-    C --> D["Review objects and classify"]
-    D --> E["Commit live room"]
-    G["Nearby door discovery"] --> C
-    E --> F["NPC reads room and entrance"]
-    E --> H["HUD samples room state"]
+    World["Edited blocks and furnishings"] --> Bounds["Combine changed bounds"]
+    Bounds --> Work["Recheck selected room geometry"]
+    Doors["Discover nearby doors"] --> Work
+    Work --> Review["Count contents and classify"]
+    Review --> Live["Commit reviewed room"]
+    Live --> Resident["Resident reads entrance and capabilities"]
+    Live --> HUD["HUD samples room and refreshes"]
     classDef work fill:#173d52,stroke:#70b8d6,color:#ffffff
-    classDef published fill:#38522d,stroke:#a6c18d,color:#ffffff
-    class C,D work
-    class E published
+    classDef committed fill:#38522d,stroke:#a6c18d,color:#ffffff
+    class Work,Review work
+    class Live committed
 ```
 
-Nearby door discovery also feeds the geometry checks. The HUD reads committed state on its own update path.
+The manager batches world edits and combines them with recurring checks near the player. It can resume search and review over several updates. The work limits are weighted operation counts. A dense room or a busy edit pass can still cost more than a quiet one. Most distant untouched rooms avoid flood search but still occupy registry slots and take some bookkeeping. The HUD has its own sampling and refresh step after room processing.
 
-## Lifecycle and geometry
+**Owner-reported, qualitative.** Furnishing changes can visibly change the room classification after a delay. **Unresolved.** No timed gameplay experiment isolated geometry, result waits or HUD refresh as the dominant cause. [Scheduling and latency details](../../../ai/current-functionality/room-management/lifecycle.md)
 
-A settled room starts from a placed entrance. A door side seeds a horizontal search at the doorway’s level. A cell blocks the search when both sampled vertical blocks qualify as wall. The search examines eight neighbors and uses separate visited and wall masks. It tests diagonal destination cells directly. A diagonal-only opening can therefore connect two otherwise separated areas. Padding, doorway-side checks, overlap checks and a qualifying placed-part flag contribute to validation. The examined geometry uses a horizontal footprint. Continuous flooring is absent from that gate, and the furnishing review scores surfaces separately.
+## A room can stay the same room after an edit
 
-This conceptual cross-section shows how two sampled levels determine whether a column blocks the flood.
+A room record holds an irregular footprint, an entrance and a classification. A working version can change while residents continue to read the live version. If the old and new footprints are a reciprocal one-to-one match, the manager can keep the live slot. If one room splits into two independently valid components, that relationship becomes ambiguous and the old numeric slot can be reused. An NPC holding a slot and expected category can then face a stale-target case. The in-play outcome remains **Unresolved**.
 
-| Sampled level | Wall column | Traversable column |
-| --- | --- | --- |
-| One block above the search plane | Qualifying block | Air |
-| Search plane at doorway height | Qualifying block | Air |
-| Flood enters the column | No | Yes, if the other search rules allow it |
+**Inferred rationale.** Compact masks let queries look up a room without flooding again. Live/work separation makes incremental processing practical. A small fixed pool also makes work and memory easier to bound. The tradeoffs are a hard capacity, duplicated state and weaker identity than long-lived work may need. Large worlds or frequent edits in one room can justify generation-checked IDs, per-room dirty work and geometry/content revisions. [Design tradeoffs](../../potential-improvements/room-management/README.md)
 
-| Bound | Shipped Steam PC build |
-| --- | ---: |
-| Hard-coded live slots per active room manager | 50 |
-| Configured traversable cells per footprint | 4–100 |
-| Configured span on each horizontal axis | 1–32 cells |
-| Configured insertion distance from the seed | ±32 per horizontal axis |
-| Hard-coded spatial queue capacity | 200 entries |
+The room type, settlement eligibility, score and title are different outputs. The reference can evaluate them independently. That is the decision I would carry into a design review. Keep the region that simulation shares separate from its presentation, then choose a discovery and scheduling strategy that fits the workload. [Furniture and consumer contracts](../../../ai/current-functionality/room-management/classification.md)
 
-A room record retains its local footprint, entrance side, type, score, and eligibility. The manager keeps live and working copies. Matching geometry is related by shared cells on the same floor plane. Reciprocal one-to-one relationships can keep the live slot through an edit. A split or merge branches the relationship and can allocate new/reused slots. A failed recheck first marks destruction. The shipped grace setting is zero seconds, and the next failed recheck can remove the room.
-
-## Edits and classification
-
-Block and part edits merge into one pending world-space region. A recurring manager cycle snapshots that region, rechecks relevant existing door sides and discovers nearby doors. An ordinary furnishing edit can run through geometry before content review. Affected content is rescanned by footprint and normalized into a histogram. Recipes allocate quantities against requirements, can use category/rank substitutions, and compete by base score. Higher score replaces the incumbent, so equal scores retain the earlier match in the traced traversal. The recipe score and the final weighted room score are separate values.
-
-Each manager call can advance one active phase, with time and result-state gates. Cursors resume expensive work across updates. Discovery, traversal, linking and review use stage-specific budgets near 1,000 weighted work units. Nearby unchanged rooms can receive a geometry recheck. Distant untouched rooms generally avoid the flood but still incur registry bookkeeping. A position lookup uses committed rooms. NPCs consume slots, door locations and capabilities. Town eligibility gates contribution where settlement progression is enabled and town-wide bonuses take the maximum supported parameter per type. A UI agent samples committed room information separately.
-
-## Design decisions embodied by the system
-
-The door is a discovery anchor and a useful movement target. The footprint answers location questions without searching the world on every query. Keeping a live view and a working view lets classification span several updates while consumers keep a stable view. The same cycle also incurs overhead for unchanged rooms. These tradeoffs are **Inferred** from the recovered structure.
-
-**Unresolved.** Static evidence does not quantify player-visible latency or enumerate how every furniture encoding contributes to the histogram. Treat the documented limits as properties of the reference title.
-
-## Resident integrations
-
-The case study stores a room index and expected category on the action. A surviving room can retain an already-pending output. A retired slot can later represent another room. See the [NPC chapter](../npc-lifecycle/README.md) for the case study and a link to independent identity and invalidation designs.
-
-## Evidence and scope
-
-[Research methodology and verification labels](../../../human/current-functionality/research-method.md). Recovered facts in this chapter are static unless individually qualified. No runtime result is claimed.
-
-## Authorship and methodology
-
-David Guffey directed the AI-assisted research as Technical Design Consultant. [Authorship and attribution](../../../ATTRIBUTION.md)
+[Research method and evidence labels](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)
