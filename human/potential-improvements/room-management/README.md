@@ -31,4 +31,8 @@ Imagine an outfitting bench that residents use to adopt work gear. The player bu
 
 For a bounded settlement, recompute a small capability summary whenever live room results change. Let residents check that summary before looking for an actual destination. Keep the check at the end of the interaction, too. That is the point where the resident's durable outcome changes. Separate catalog discovery from granting item recipes, and give each UI a clear source of truth. [Reference dressing-room case study](../../current-functionality/room-capabilities/README.md)
 
-[AI procedures and acceptance scenarios](../../../ai/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)
+## Give sandbox builders feedback they can act on
+
+Keep an optional room inspector and resident roster when campaign advancement is disabled. A room card can report its current activity, requirements or location problem. A roster can show when the cooldown ends and when the next recruitment check can happen. Showing a campaign progress bar without an active progression rule would give the player a target the simulation cannot award.
+
+If full settlements can welcome new residents, give favorite status a clear effect and keep the outgoing resident until the incoming one can be placed. A failed placement should feel like a delayed arrival. [Reference sandbox case](../../current-functionality/sandbox-settlement/README.md) · [AI procedures and acceptance scenarios](../../../ai/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)

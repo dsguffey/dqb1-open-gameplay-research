@@ -32,4 +32,6 @@ The NPC action owns eligibility and the attempt to schedule output. The live roo
 
 Distance-independent scheduling is established only for the inspected pending room path. The observed sampling and storage behavior establishes the missing-data path. The [representative area rebuild](../world-residency/area-replacement.md) holds ordinary clock advancement and retires affected room marks before mutation. The threshold comparison is outside the positive-delta discovery phases and becomes eligible again at town readiness. Its completion path makes no forced day call. Exact wall-clock timing, other transitions and other production systems remain **Unresolved**.
 
+The sandbox uses this room-based production path. The verified workshop joins a classified room, a matching placed-part action and an output row with a positive sandbox weight. A player-usable station can function without satisfying that resident opportunity. [Sandbox construction scenarios](../sandbox-settlement/README.md)
+
 [NPC behavior](../npc-lifecycle/README.md) · [Room lifecycle](../room-management/lifecycle.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)

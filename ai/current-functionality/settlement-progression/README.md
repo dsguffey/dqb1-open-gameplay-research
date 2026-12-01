@@ -41,6 +41,8 @@ At the selected encounter's successful end, the authored level-up flag can reque
 
 The campaign resident creation controller samples town and flag levels, checks stage-specific authored thresholds and excludes residents already present in its records. A candidate can satisfy either configured nonzero level threshold on the inspected selection path. The creation attempt also checks world availability, placement and the relevant actor limits. The selected chapter has residents with flag-level thresholds. Eligibility does not guarantee immediate arrival or a specific first arrival. Once created, the resident has a save record and actor lifecycle separate from the original room. Room-provided activities still use live providers after the resident exists. [Resident lifecycle](../npc-lifecycle/README.md) · [Current facility eligibility](../room-capabilities/README.md)
 
+The sandbox uses a separate recruitment counter, roster capacity and candidate policy based on campaign-clear flags. Live room eligibility and activities still matter after arrival. The campaign score and threshold path does not drive those arrivals. [Sandbox recruitment and settlement state](../sandbox-settlement/README.md)
+
 ## Removal, reconstruction and persistence
 
 | Lifecycle point | Inspected result |

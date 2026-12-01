@@ -42,6 +42,12 @@ A controller first checks capability presence, then chooses an accessible provid
 
 Add a discovery entry once per room recipe when an eligible room result commits. Persist it under its chosen catalog scope even if no provider remains. Grant item recipes, inventory and quest progression only through explicit authored effects and their owning state. On reload rebuild capability availability from reconciled rooms and read completed outcomes and catalog history from their own records. Cancel unfinished attempts on reload and let controllers choose again. Use the saved completion receipt to reject replay of completed attempts. Per-mode room authority, catalog and title policies remain separately configurable. [Reference lifecycles](../../current-functionality/room-capabilities/README.md) · [Resident attempt contract](../npc-lifecycle/README.md) · [Quest reward contract](../construction-objectives/README.md) · [Production contract](../autonomous-production/README.md)
 
+## Keep free building, recruitment and presentation configurable
+
+Reuse room validation and resident attempts in each mode. Give the mode policy independent settings for settlement membership, playable advancement and presentation. For a single bounded settlement use a map tag and a valid spawn anchor. Reuse the same membership predicate in the room result and UI inspection. Publish read-only room class, eligibility and capabilities from one committed revision. Report missing world data explicitly. A derived eligible-room score has a distinct label from saved campaign progress.
+
+Let an independent recruitment policy own the saved roster, cooldown and unlock inputs. For an original game, default to a uniform draw among eligible templates if no weighting is intended. Attempt recruitment at a predictable event after world readiness. At full capacity, reserve a replaceable unfavored slot and prepare the actor and location before committing the swap and resetting the counter. A failed attempt keeps the roster and cooldown unchanged. Expose cooldown, capacity and trigger readiness separately from creation outcomes. Reuse the world transition barrier to avoid processing recruitment during reconstruction. [Recovered sandbox lifecycle](../../current-functionality/sandbox-settlement/README.md) · [World readiness](../world-residency/transition-restoration.md)
+
 ## Acceptance scenarios
 
 | Scenario | Expected result |
@@ -55,5 +61,6 @@ Add a discovery entry once per room recipe when an eligible room result commits.
 | Remove the active fixture, then commit a reclassification that removes the last provider | The missing fixture blocks completion immediately. An eligible second provider can still serve the resident. The aggregate becomes false when the last provider is retired or reclassified. |
 | Complete the action, remove the last provider, save/reload and rebuild | The outfit and discovery survive. The capability returns after recognition. A previously completed resident does not repeat the one-time outcome. An unfinished attempt chooses again after reload. |
 | Hide a title in a sandbox and build a qualifying room | Capability selection and catalog discovery follow their own policies. Closing the room does not revoke a prior catalog entry or alter item recipe learning. |
+| Fill an unfavored slot and fail the incoming resident's placement | The original resident, cooldown and committed count remain intact. A valid later attempt can replace the resident once. An all-favorite roster is ineligible for replacement. |
 
 For a small fixed settlement, retain periodic inspection and fixed live storage if measured cost and latency meet requirements. Factor the same interfaces so a deduplicated scheduler can replace full scans later. [Human design tradeoffs](../../../human/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)
