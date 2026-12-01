@@ -1,6 +1,6 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.5**
+**Illustrated research highlights · Updated in v0.6**
 
 A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation. A finished blueprint adds another question. Which accomplishment should the game remember after the player takes the build apart?
 
@@ -37,6 +37,20 @@ The early workshop plan checks sparse block and part requirements at a placed or
 
 Residents choose activities with state and time guards. Their movement controllers can fall back from direct steering to incremental voxel search. A room can remain eligible while a changed fixture or route interrupts the current attempt. [Resident case study](npc-lifecycle/README.md) · [Navigation case study](navigation/README.md)
 
+## How a room gives residents something to do
+
+A committed, eligible dressing room supplies a live capability. Several room classes offer it, and the settlement keeps a summary of what is available. An eligible resident selects a room and usable fixture on their own, then rechecks the live condition before changing outfits. A completed change belongs to the resident record and can survive the removal of the room. [Illustrated dressing-room case study](room-capabilities/README.md) · [AI capability handoff](../../ai/current-functionality/room-capabilities/README.md)
+
+The room catalog records historical discovery. Item recipe knowledge and the live room title use different records and checks. Terra Incognita, the sandbox mode, suppresses the ordinary room title and skips the campaign score write. Eligible room recognition and capability updates can still run through their own paths. [Classification and consumers](../../ai/current-functionality/room-management/classification.md)
+
+## How a room becomes a campaign milestone
+
+The dressing-room request checks for a current matching room before report-back. The closing conversation records a completed quest that later objectives can use. In the inspected chain, the room quest joins other prerequisites for a town-level objective. Its completion can make a defense encounter available at the required level. A victory can advance the separate flag level used by the resident population checks. Ordinary demolition can withdraw room capability and score while completed quests and earned levels persist. [Illustrated progression case study](settlement-progression/README.md) · [AI progression handoff](../../ai/current-functionality/settlement-progression/README.md)
+
+**Inferred rationale.** The player can shape how the settlement works by building facilities, while residents choose when and how to use them. Recording the authored accomplishment lets the player remodel without repeating a completed objective.
+
+**Unresolved.** Exact edit timing around report-back, restoration of unfinished resident actions and recovery if the flag event is interrupted.
+
 ## Why a finished activity can pay out later
 
 One qualifying furniture action can schedule a room reward for later delivery. Its pending output survives an in-memory backup and restoration, while the inspected disk room format omits it. The room consumes the pending mark when it attempts payout. The scan may fill more than one cabinet, and any undelivered remainder has no later retry on that path. [Production case study](autonomous-production/README.md)
@@ -56,5 +70,7 @@ The representative reset retires selected rooms, relocates eligible live actors,
 For a larger settlement or frequent furniture edits, compare a deduplicated work queue and separate geometry and contents invalidation. Fixture leases and generation checks let residents recover from a replaced object. A bounded reset can stage world and seam collision, cancel stale attempts and preserve paid-for output and receipts at a durable cutover. [Room design](../potential-improvements/room-management/README.md) · [Resident design](../potential-improvements/npc-lifecycle/README.md) · [Transition restoration contract](../../ai/potential-improvements/world-residency/transition-restoration.md)
 
 A construction-aware quest can declare whether it accepts a live room or a lasting demonstration. A revision-checked validation queue bounds work after edits. Durable reward entitlements and receipts let an original implementation safely retry delivery. These are independent design options. [Synthetic kiosk design](../potential-improvements/construction-objectives/README.md) · [Construction objective implementation handoff](../../ai/potential-improvements/construction-objectives/README.md)
+
+An original settlement can keep an earned resident outcome or service entitlement while checking current access when it is used. Let a pending resident wait for safe placement, and tie each later activity to a live facility. [Independent capability design](../../ai/potential-improvements/room-management/README.md) · [Independent progression design](../../ai/potential-improvements/construction-objectives/README.md)
 
 **David Guffey, Technical Design Consultant**, directed the AI-assisted research and evaluated design alternatives. [Handbook index](../../README.md) · [License and attribution](../../ATTRIBUTION.md)
