@@ -26,6 +26,7 @@ Earlier releases cover [area reconstruction and simulation restoration](human/cu
 | --- | --- | --- |
 | Construction objectives | [When a construction becomes a quest accomplishment](human/current-functionality/construction-objectives/README.md) | [Designing construction-aware quests](human/potential-improvements/construction-objectives/README.md) |
 | Room management | [Room recognition, updates and identity](human/current-functionality/room-management/README.md) | [Choosing a room architecture](human/potential-improvements/room-management/README.md) |
+| Settlement progression | [How a room becomes a campaign milestone](human/current-functionality/settlement-progression/README.md) | [Keeping earned progress through rebuilding](human/potential-improvements/construction-objectives/README.md) |
 | Room-gated capabilities | [How a dressing room changes resident behavior](human/current-functionality/room-capabilities/README.md) | [Live facilities and lasting outcomes](human/potential-improvements/room-management/README.md) |
 | Resident behavior | [How residents choose work](human/current-functionality/npc-lifecycle/README.md) | [Activity ownership and interruption](human/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [How voxel NPCs navigate edits](human/current-functionality/navigation/README.md) | [Routing at settlement scale](human/potential-improvements/navigation/README.md) |
@@ -38,6 +39,7 @@ Earlier releases cover [area reconstruction and simulation restoration](human/cu
 | --- | --- | --- |
 | Construction objectives | [Blueprint recognition and quest state](ai/current-functionality/construction-objectives/README.md) | [Spatial validation, quest conditions and durable rewards](ai/potential-improvements/construction-objectives/README.md) |
 | Room management | [Service overview](ai/current-functionality/room-management/README.md), [geometry](ai/current-functionality/room-management/geometry.md), [lifecycle](ai/current-functionality/room-management/lifecycle.md), [classification](ai/current-functionality/room-management/classification.md) | [Revision-safe room design](ai/potential-improvements/room-management/README.md) |
+| Settlement progression | [Room quests, town and flag levels, and resident eligibility](ai/current-functionality/settlement-progression/README.md) | [Durable outcomes and current use](ai/potential-improvements/construction-objectives/README.md) |
 | Room-gated capabilities | [Live facilities, resident outfits and recipe discovery](ai/current-functionality/room-capabilities/README.md) | [Capability ownership and persistence](ai/potential-improvements/room-management/README.md) |
 | Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |

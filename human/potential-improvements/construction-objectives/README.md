@@ -40,4 +40,10 @@ A kiosk can satisfy a quest while remaining an outdoor fixture. An enclosed, cla
 
 Begin with a single simulation tick, a shared bounded validation queue and durable quest rewards. A larger or more editable settlement may justify tracking individual requirements, keeping per-region dependency indexes or evaluating on workers. These options add state to recover when a region is replaced. Measure the delay from edit to decision and the amount of work discarded by edits before adding those structures.
 
+## Let a completed request survive rebuilding
+
+Suppose an original settlement asks for a signal station before it opens a messenger route. It can check a working station when the player reports, then record approval for that route. The route can remain approved after rebuilding starts. Dispatch still needs a station and a reachable departure point. Give players separate feedback for completing the request and for the state of the service they can use today.
+
+Use the same separation for people. If a progression milestone authorizes a new resident, a roster entry can record that invitation while the actor waits for a safe place to arrive. Later tasks get their own facility checks. The original building gives the player a clear way to earn the opportunity and can eventually be replaced without undoing the story. [Reference progression case](../../current-functionality/settlement-progression/README.md)
+
 [Standalone implementation handoff and scenarios](../../../ai/potential-improvements/construction-objectives/README.md) · [Reference case study](../../current-functionality/construction-objectives/README.md) · [World replacement design](../world-residency/README.md) · [Attribution](../../../ATTRIBUTION.md)

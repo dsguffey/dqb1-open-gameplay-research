@@ -36,4 +36,6 @@ The room catalog tracks that historical discovery separately from the live room 
 
 The sandbox mode uses separate title and progression gates. The ordinary room title is suppressed there, while the inspected room commit and capability paths still have a route to run for eligible rooms. Discovery writes and catalog reads have their own paths. **Unresolved.** Exact in-play timing and the availability of this fixture and eligible residents in every sandbox setup were outside the static trace.
 
+The same facility also appears in an authored room quest. The resident activity and the campaign milestone follow separate paths. [How a room becomes a campaign milestone](../settlement-progression/README.md)
+
 [AI engineering handoff](../../../ai/current-functionality/room-capabilities/README.md) · [Independent capability design](../../potential-improvements/room-management/README.md) · [Room classification case study](../room-management/README.md) · [Research method](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)

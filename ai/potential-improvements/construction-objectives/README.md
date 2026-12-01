@@ -73,6 +73,12 @@ For explicit area replacement, use the transition coordinator's epoch and region
 
 [Room design](../room-management/README.md) · [Resident design](../npc-lifecycle/README.md) · [Navigation design](../navigation/README.md) · [Production design](../autonomous-production/README.md) · [Integration walkthrough](../integration.md)
 
+## Keep the earned outcome and test current usability separately
+
+An authored progression relationship uses a completed quest ID as its historical input. Define each separate live gate at its point of use, such as successor offer, acceptance or service admission. If an authored offer gate fails, the successor waits while the recorded prerequisite stays true. For example, a synthetic signal-station request checks a committed eligible room at report-back, an approved messenger route reads the durable completion identity, and a dispatch command checks a usable station and route. Use the existing quest condition tree, atomic report/entitlement commit and room capability snapshots. If successor access only depends on a prior completion, use that record directly.
+
+Where a grant authorizes a resident, put the resulting entitlement in the durable roster under a unique resident ID. A pending entitlement can wait for a safe, valid spawn after reload. After successful creation, mark that same roster record as materialized and retain its ID. On reload, reconcile the record with restored actor state before permitting a new creation attempt. Keep the entitlement and already created resident identity when the source room retires. Use the current room and fixture contracts for later activities. Keep present score, earned rank and a separate campaign milestone as explicitly authored inputs when all three matter. An admission check may block a particular use of the benefit while preserving the earned record. [Reference progression handoff](../../current-functionality/settlement-progression/README.md) · [Independent resident design](../npc-lifecycle/README.md)
+
 ## Acceptance scenarios
 
 | Exercise | Required result |
@@ -94,5 +100,8 @@ For explicit area replacement, use the transition coordinator's epoch and region
 | Match one named site, move the placement to another site, and replay the old event | The original event still names its original site and counts only once for that site. Rebuilding at the same site cannot fulfill a distinct-site count. |
 | Saturate bulk invalidation and region wake queues | Pending facts lose live eligibility before backlog drain. Queue processing, starts, comparisons and evidence replay respect their budgets and report commands wait for the commit barrier. |
 | Interrupt just before and just after durable cutover | Before cutover, recover the old coherent scope and reject old transient attempts. After cutover, recover the new generation and replay only unreceipted effects. No recovery path grants the same reward twice. |
+| Complete a live room request, then remove the source room before using the unlocked service | The successor can read Completed. Current score can fall while earned rank and the campaign milestone remain intact. The service can wait on its own facility or route condition. Rebuilding restores use without replaying the grant. |
+| Commit a roster entitlement when no safe spawn is available, then save and load | One entitlement survives. Actor creation waits for safe placement and uses the same roster identity when it succeeds. Save and load a second time. Restore that resident identity once even if the room has been lost or replaced. |
+| Mark a prerequisite complete before the successor's offer or the service's admission gate is ready | Keep the historical prerequisite true. The successor waits for its own offer condition. A blocked service command can be retried when its live inputs are ready. |
 
 [Research method and evidence conventions](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)
