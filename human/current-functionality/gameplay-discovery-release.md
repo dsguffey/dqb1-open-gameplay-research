@@ -1,0 +1,22 @@
+# v0.7 — Gameplay Discovery and Sandbox Settlements
+
+Smelt a material for the first time and it can teach you a recipe. Return to your sandbox settlement after several days and a new resident may be waiting to join. The two case studies follow how DQB1 turns ordinary play into new possibilities. They also explain why the sandbox can support working rooms while the campaign town-level meter stays hidden. [Recipe discovery case study](recipe-discovery/README.md) · [Sandbox settlement case study](sandbox-settlement/README.md)
+
+## Recovered functionality
+
+- **The next recipe can come from exploration or crafting.** An ordinary first acquisition and a first delivered craft output can invoke the same search. Authored recipes may require several historical acquisitions, and one new item can complete several sets at once. The player can already have spent the earlier materials. Making the newly learned item still requires a suitable station and current ingredients. Saved acquisition, learned recipe and crafted recipe each serve a different purpose. [AI recipe discovery handoff](../../ai/current-functionality/recipe-discovery/README.md)
+- **Discovery can survive a busy interface.** The campaign bounds each live discovery batch and has a smaller fallback list for pending inspiration. On load, a separate pass can recover qualifying recipes from saved acquisition history. The sandbox bypasses the campaign's live scan and can import campaign-earned recipe entitlements. The shared history pass and mode-specific station policy have separate roles. [Discovery and recovery lifecycle](../../ai/current-functionality/recipe-discovery/README.md)
+- **A sandbox town can gain residents without town leveling.** Terra Incognita, the sandbox mode, tracks elapsed in-game days separately from recruitment attempts. Returning to the monument or an eligible load can open an attempt. Cleared campaign chapters expand roster capacity and eligible templates. The favorite setting protects residents when a full roster can rotate. [AI sandbox recruitment handoff](../../ai/current-functionality/sandbox-settlement/README.md)
+- **Construction creates useful places even when the title is hidden.** Shared recognition classifies qualifying rooms. A usable workstation can support player crafting outdoors. The traced resident output needs an eligible functional room, matching fixture action and later storage delivery. The ordinary title is suppressed, while the room registry and capability data still serve gameplay. Campaign room-score contributions and next-level thresholds are disabled in the sandbox. [Workshop and construction scenarios](../../ai/current-functionality/sandbox-settlement/README.md) · [Autonomous production lifecycle](../../ai/current-functionality/autonomous-production/README.md)
+
+**Inferred rationale.** Acquisition history lets experiments reveal new crafting possibilities without requiring a technology-tree interface. Occasional arrivals and useful rooms let the player shape a growing settlement without assigning each resident or following a compulsory town-level path. Favoriting gives the player a way to keep residents they care about. [Illustrated research highlights](research-highlights.md)
+
+## Independent design
+
+The existing handoffs show how an original game can keep earned knowledge separate from current crafting access, budget feedback independently of grants, and give sandbox builders an accurate view of room eligibility and recruitment readiness. They also cover preserving an existing resident until a replacement can safely arrive. [Recipe unlock and recovery options](../../ai/potential-improvements/autonomous-production/README.md) · [Room and population policy options](../../ai/potential-improvements/room-management/README.md)
+
+## Evidence and scope
+
+The reference findings come from static analysis of Dragon Quest Builders 1, Steam PC build 20265588. Exact inspiration timing, interrupted craft bookkeeping, some quest and sandbox teaching sources, unusual resident arrivals and other outdoor fixture activities remain unresolved. The independent designs state their own policies for these boundaries. [Research method](research-method.md)
+
+Directed by **David Guffey, Technical Design Consultant**, with AI-assisted investigation, verification and drafting. [Handbook index](../../README.md) · [Attribution and CC BY 4.0](../../ATTRIBUTION.md) · [v0.6 release notes](settlement-progression-release.md)

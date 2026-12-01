@@ -1,6 +1,6 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.6**
+**Illustrated research highlights · Updated in v0.7**
 
 A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation. A finished blueprint adds another question. Which accomplishment should the game remember after the player takes the build apart?
 
@@ -41,7 +41,7 @@ Residents choose activities with state and time guards. Their movement controlle
 
 A committed, eligible dressing room supplies a live capability. Several room classes offer it, and the settlement keeps a summary of what is available. An eligible resident selects a room and usable fixture on their own, then rechecks the live condition before changing outfits. A completed change belongs to the resident record and can survive the removal of the room. [Illustrated dressing-room case study](room-capabilities/README.md) · [AI capability handoff](../../ai/current-functionality/room-capabilities/README.md)
 
-The room catalog records historical discovery. Item recipe knowledge and the live room title use different records and checks. Terra Incognita, the sandbox mode, suppresses the ordinary room title and skips the campaign score write. Eligible room recognition and capability updates can still run through their own paths. [Classification and consumers](../../ai/current-functionality/room-management/classification.md)
+The room catalog records historical discovery. Item recipe knowledge and the live room title use different records and checks. An eligible room can keep providing an opportunity even when the title is hidden. [Classification and consumers](../../ai/current-functionality/room-management/classification.md)
 
 ## How a room becomes a campaign milestone
 
@@ -50,6 +50,18 @@ The dressing-room request checks for a current matching room before report-back.
 **Inferred rationale.** The player can shape how the settlement works by building facilities, while residents choose when and how to use them. Recording the authored accomplishment lets the player remodel without repeating a completed objective.
 
 **Unresolved.** Exact edit timing around report-back, restoration of unfinished resident actions and recovery if the flag event is interrupted.
+
+## How an acquired item teaches a recipe
+
+A first craft output and an ordinary first pickup can enter the same discovery path. An authored rule tests historical materials, including ones already used. Several recipes can qualify when one acquisition supplies the missing fact. Learning a recipe leaves the player's output inventory and crafted-recipe record separate. That lets exploration and workshop experiments reveal new possibilities through play. [Recipe discovery case study and diagram](recipe-discovery/README.md) · [AI discovery handoff](../../ai/current-functionality/recipe-discovery/README.md)
+
+The campaign collects up to ten candidates for a live inspiration event and has an eight-entry fallback list. A reload reconciles eligible knowledge from saved history. The sandbox uses separate live discovery and entitlement policies. **Unresolved.** Exact notification timing, interrupted craft bookkeeping and additional teaching routes. [Discovery and recovery lifecycle](../../ai/current-functionality/recipe-discovery/README.md)
+
+## How a sandbox settlement develops
+
+Terra Incognita, the sandbox mode, preserves room classification and resident activities while suppressing ordinary room titles. An outdoor workstation can be usable for player crafting. The traced resident output requires an eligible functional room and a compatible fixture action. A room can remain classified outside town eligibility while losing that local opportunity. [Sandbox settlement case and recruitment diagram](sandbox-settlement/README.md) · [AI construction scenarios](../../ai/current-functionality/sandbox-settlement/README.md)
+
+The clock advances a saved recruitment counter. Returning to the monument or an eligible load can attempt an arrival. Campaign clears expand the roster limit and candidate pool, and favorites protect occupants from replacement. This population system has its own policy while the campaign score contribution and threshold path are disabled. A room inspector can expose an existing class, but a town-level meter needs an active advancement rule. **Unresolved.** Unusual arrival cases and the full range of independent outdoor fixture activities. [AI sandbox policy handoff](../../ai/current-functionality/sandbox-settlement/README.md)
 
 ## Why a finished activity can pay out later
 

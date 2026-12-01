@@ -10,15 +10,15 @@ How does a voxel game decide that walls and a door form a room? What happens whe
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-## New in v0.6 · Rooms, Residents, and Settlement Progression
+## New in v0.7 · Gameplay Discovery and Sandbox Settlements
 
-A dressing room gives residents a reason to visit. More than one room can offer the same activity, and a resident who completes it can keep their outfit when the room is gone. The room catalog remembers the discovery separately from item recipe knowledge and the live room title.
+A first pickup or crafted output can complete the historical ingredients that teach a recipe. The player can explore, experiment and learn several new patterns from one item. Saved knowledge persists while current materials and station access determine what can be made today.
 
-The campaign traces that same building into a lasting quest accomplishment. Report-back contributes to later quest prerequisites, town-level goals, a defense encounter and the flag level used by resident eligibility checks. Remodeling can withdraw a live activity and reduce score while leaving earned progression intact. The two illustrated case studies explain how construction can matter without requiring the player to direct every resident.
+Terra Incognita, the sandbox mode, keeps functional rooms and autonomous work while disabling campaign town advancement. Residents can arrive after in-game days pass and a recruitment opportunity opens. Campaign clears expand the roster. A workshop can give residents useful work even when the ordinary room title stays hidden.
 
-[What's new in v0.6](human/current-functionality/settlement-progression-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
+[What's new in v0.7](human/current-functionality/gameplay-discovery-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
 
-Earlier releases cover [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
+Earlier releases cover [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
 
 ## Human handbook
 
