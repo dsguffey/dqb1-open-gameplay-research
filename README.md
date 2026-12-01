@@ -31,6 +31,7 @@ Earlier releases cover [blueprint recognition and construction-aware quests](hum
 | Resident behavior | [How residents choose work](human/current-functionality/npc-lifecycle/README.md) | [Activity ownership and interruption](human/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [How voxel NPCs navigate edits](human/current-functionality/navigation/README.md) | [Routing at settlement scale](human/potential-improvements/navigation/README.md) |
 | Autonomous production | [Why room rewards arrive later](human/current-functionality/autonomous-production/README.md) | [Ambient rewards and reliable orders](human/potential-improvements/autonomous-production/README.md) |
+| Recipe discovery | [How crafting teaches the next recipe](human/current-functionality/recipe-discovery/README.md) | [Designing discovery through play](human/potential-improvements/autonomous-production/README.md#teaching-recipes-through-play) |
 | World residency | [What remains when terrain leaves the screen](human/current-functionality/world-residency/README.md) | [Designing streamed worlds](human/potential-improvements/world-residency/README.md) |
 
 ## AI engineering handoffs
@@ -44,6 +45,7 @@ Earlier releases cover [blueprint recognition and construction-aware quests](hum
 | Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |
 | Autonomous production | [Arming, delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Ambient or resource-backed outputs](ai/potential-improvements/autonomous-production/README.md) |
+| Recipe discovery | [Item histories, inspiration and station eligibility](ai/current-functionality/recipe-discovery/README.md) | [Independent discovery and recovery](ai/potential-improvements/autonomous-production/README.md#optional-recipe-unlocks-and-recovery) |
 | World residency | [World layout, collision and consumers](ai/current-functionality/world-residency/README.md) · [Area replacement trace](ai/current-functionality/world-residency/area-replacement.md) | [Streamed world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) · [Transition restoration](ai/potential-improvements/world-residency/transition-restoration.md) |
 
 [End-to-end independent implementation and acceptance walkthrough](ai/potential-improvements/integration.md)

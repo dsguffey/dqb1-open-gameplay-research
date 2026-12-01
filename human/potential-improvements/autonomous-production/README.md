@@ -12,4 +12,10 @@ For example, a resident completes three items and a cabinet has space for two. A
 
 *Proposed material-backed order. A completion identifier protects the input debit, and an idempotent storage receipt protects partial delivery and retry.*
 
-Choose whether a promise belongs to the room, the settlement, the order or the player. This determines what happens when a wall changes the room or its cupboard disappears. [AI acceptance tests for interruption, capacity and save/load](../../../ai/potential-improvements/autonomous-production/README.md) · [Attribution](../../../ATTRIBUTION.md)
+Choose whether a promise belongs to the room, the settlement, the order or the player. This determines what happens when a wall changes the room or its cupboard disappears. [AI acceptance tests for interruption, capacity and save/load](../../../ai/potential-improvements/autonomous-production/README.md)
+
+## Teaching recipes through play
+
+Suppose a workshop teaches a glazing recipe once the player has obtained both colored sand and distilled flux. Either can come from exploration or a workshop. The player can use both before discovering the pattern. If the designer cares specifically about operating a still, record the first successful distillation as a separate teaching condition. That choice gives a purchased bottle of flux a different effect and should be deliberate.
+
+Keep learned recipes and their announcements separate. A busy crafting interface can delay a batch of announcements while the recipes are already available. Save the discoveries with the same progression update as the acquisition that triggered them, or recompute the material-history rules from saved facts on load. Keep one-time book and quest grants separately recoverable through their own receipts. [Recovered recipe discovery case](../../current-functionality/recipe-discovery/README.md) · [AI design and acceptance scenarios](../../../ai/potential-improvements/autonomous-production/README.md) · [Attribution](../../../ATTRIBUTION.md)
