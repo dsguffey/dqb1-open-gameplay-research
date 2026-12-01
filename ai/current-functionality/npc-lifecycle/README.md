@@ -32,6 +32,8 @@ The clock is mapped into four authored activity segments and a sleep segment. Or
 
 An exclusive rule checks the saved target coordinates of up to 13 residents whose active states count as object use. A multi-user rule can bypass that check. Interaction acquisition and standable approach checks provide different protections. The functional model is an opportunity discovered from live world state and carried in per-actor data.
 
+A qualifying dressing room can redirect an eligible resident and lead to a saved outfit change. The fixture action and resident outcome have different lifetimes. [Dressing-room capability trace](../room-capabilities/README.md)
+
 ## Guards and stale references
 
 The dispatcher evaluates enabled interrupts ahead of active-state updates in an authored, ordered pass. Among the room guards, room validity is checked before schedule-end, fixture discovery and fixture-type cancellation. Some successful handlers refresh the active row for subsequent guards. Avoid assuming the reference allows only one transition in a tick. A separate saved-state behavior update can advance transient task conditions without making the active state the persisted behavior state.

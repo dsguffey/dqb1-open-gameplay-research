@@ -6,6 +6,7 @@ Use the [handbook index](README.md) to navigate by system. [Research method and 
 | --- | --- | --- |
 | Construction objectives | [Blueprint and room quest predicates](ai/current-functionality/construction-objectives/README.md) | [Construction objective integration](ai/potential-improvements/construction-objectives/README.md) |
 | Rooms | [Service and subtopics](ai/current-functionality/room-management/README.md) | [Independent room design](ai/potential-improvements/room-management/README.md) |
+| Room-gated capabilities | [Live providers and durable resident outcomes](ai/current-functionality/room-capabilities/README.md) | [Room and capability design](ai/potential-improvements/room-management/README.md) |
 | NPCs | [Resident behavior](ai/current-functionality/npc-lifecycle/README.md) | [Independent resident design](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement and collision queries](ai/current-functionality/navigation/README.md) | [Independent navigation design](ai/potential-improvements/navigation/README.md) |
 | Production | [Room-bonus delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Independent production designs](ai/potential-improvements/autonomous-production/README.md) |

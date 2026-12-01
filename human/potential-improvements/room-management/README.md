@@ -25,4 +25,10 @@ Retain the old handle when one footprint clearly replaces another. If a split cr
 
 To compare these approaches, measure work spent per edit and time until commit, as well as frame cost and the wait of the oldest queued job. Report HUD animation delay separately. A fixed room array is often the simpler baseline until those measurements show a need for indexing.
 
+## Let the room provide an opportunity
+
+Imagine an outfitting bench that residents use to adopt work gear. The player builds one. The settlement can tell that outfitting is available, while each resident still needs an accessible room and a usable bench. If the bench disappears during the visit, the resident can choose another task. If the resident already received their work gear, keep that outcome on their own record. A catalog entry can also survive as a reminder of how to rebuild.
+
+For a bounded settlement, recompute a small capability summary whenever live room results change. Let residents check that summary before looking for an actual destination. Keep the check at the end of the interaction, too. That is the point where the resident's durable outcome changes. Separate catalog discovery from granting item recipes, and give each UI a clear source of truth. [Reference dressing-room case study](../../current-functionality/room-capabilities/README.md)
+
 [AI procedures and acceptance scenarios](../../../ai/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)

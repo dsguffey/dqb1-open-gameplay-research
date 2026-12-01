@@ -24,6 +24,8 @@ Edits report bounds, then [room scheduling](lifecycle.md) selects a recheck. Rev
 
 The separation of these consumers is statically verified. How the title, score and other feedback line up in real time is **Unresolved**. For an independent design, keep visibility separate from authority and expose the policy decisions needed by each reader.
 
+The dressing-room trace follows one authored capability through live provider selection, actor completion and historical recipe discovery. [Live room capabilities and durable resident outcomes](../room-capabilities/README.md)
+
 ## Verification scenarios
 
 - On a fixed footprint, move a fixture from an interior cell to a border-only sample. Inspect recipe quantity and surface score separately. Control object encoding when probing multiple samples from one fixture.

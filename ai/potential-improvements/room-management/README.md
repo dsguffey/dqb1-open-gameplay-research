@@ -34,6 +34,14 @@ Choose anchor-inside membership for a simple deterministic baseline. Key each pl
 
 Choose a stable ranking for recipes. Reserve quantity only once per candidate. If substitutions overlap, model requirements and available types as a small capacity allocation problem so a greedy substitution does not steal a unit needed for an exact rule. Deterministically rank valid recipes by authored priority and stable ID. Score surfaces separately. Make overflow explicit so partial occupancy or a truncated histogram cannot silently publish an incorrect classification.
 
+## Support a live capability and a durable outcome
+
+Use the committed room snapshot and existing resident attempt contract. Give a room definition a capability key and, if needed, a parameter and allowable fixture tags. Derive a settlement summary on commit by reducing eligible providers. Use presence for boolean opportunities and maximum only where stronger providers are meant to replace weaker ones. Keep a ready-provider set or scan the bounded room collection. A provisional room cannot authorize a new interaction. Keep discovery independent of provider count.
+
+A controller first checks capability presence, then chooses an accessible provider and compatible fixture. Apply the existing resident, schedule, collision, route and fixture lease checks. Bind the attempt to resident ID, room generation and fixture identity. At the completion boundary, recheck those identities, the active attempt and fixture lease, the live room capability and access, fixture validity, and the resident's current eligibility and completed outcome. Cancel or reselect if a dependency is unavailable or changed. Use the same completion boundary to write any durable outcome. For example, a one-time clothing upgrade is a saved field on the resident. Save the outcome and stable attempt receipt together when completion has side effects. Closing a facility invalidates current work and derived availability. It leaves completed field changes in place under this policy.
+
+Add a discovery entry once per room recipe when an eligible room result commits. Persist it under its chosen catalog scope even if no provider remains. Grant item recipes, inventory and quest progression only through explicit authored effects and their owning state. On reload rebuild capability availability from reconciled rooms and read completed outcomes and catalog history from their own records. Cancel unfinished attempts on reload and let controllers choose again. Use the saved completion receipt to reject replay of completed attempts. Per-mode room authority, catalog and title policies remain separately configurable. [Reference lifecycles](../../current-functionality/room-capabilities/README.md) · [Resident attempt contract](../npc-lifecycle/README.md) · [Quest reward contract](../construction-objectives/README.md) · [Production contract](../autonomous-production/README.md)
+
 ## Acceptance scenarios
 
 | Scenario | Expected result |
@@ -44,5 +52,8 @@ Choose a stable ranking for recipes. Reserve quantity only once per candidate. I
 | Cross an unavailable chunk boundary, then load it | Provisional geometry stays subject to the chosen claims policy. Revalidation converges without duplicate rooms. |
 | Generate near edits every tick while an old distant request waits | Work is bounded by both budgets and the distant request receives service. Compare p95/p99 tick time and queue age under identical workloads. |
 | Save after a commit, while the HUD still displays the old title | Reload and NPC lookup see the committed revision. HUD catches up without another geometry result. |
+| Remove the active fixture, then commit a reclassification that removes the last provider | The missing fixture blocks completion immediately. An eligible second provider can still serve the resident. The aggregate becomes false when the last provider is retired or reclassified. |
+| Complete the action, remove the last provider, save/reload and rebuild | The outfit and discovery survive. The capability returns after recognition. A previously completed resident does not repeat the one-time outcome. An unfinished attempt chooses again after reload. |
+| Hide a title in a sandbox and build a qualifying room | Capability selection and catalog discovery follow their own policies. Closing the room does not revoke a prior catalog entry or alter item recipe learning. |
 
 For a small fixed settlement, retain periodic inspection and fixed live storage if measured cost and latency meet requirements. Factor the same interfaces so a deduplicated scheduler can replace full scans later. [Human design tradeoffs](../../../human/potential-improvements/room-management/README.md) · [Attribution](../../../ATTRIBUTION.md)
