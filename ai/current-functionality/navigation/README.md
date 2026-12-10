@@ -8,6 +8,8 @@ Behavior supplies a world-space destination and movement permissions. Movement o
 
 The planner uses integer XYZ keys, an open and closed collection, a goal-distance value, accumulated step cost and predecessor indices. Reconstructed waypoints are world-space positions. One actor owns one search and one waypoint buffer. Each holds up to 400 entries in the inspected system.
 
+The open-entry choice scans the frontier linearly, and duplicate handling adds lookup work. The 15-iteration slice therefore bounds search steps per actor but does not impose a fixed cost per step or a settlement-wide budget. At the behavior boundary, the inspected furniture-approach state explicitly suppresses jumping for its move request. Room entry is a separate movement request. A room can be reachable while the standing position for a particular action still fails its approach policy.
+
 ## Request, traversal and recovery
 
 1. Receive a target. A changed target raises reset. A positional request can begin with direct steering. Movement can choose direct, jump, search-assisted modes with different jump permissions, or warp in paths whose policy permits it. Warp is not an established ordinary remedy for a blocked fixture.

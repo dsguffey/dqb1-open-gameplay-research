@@ -14,6 +14,8 @@ The NPC action owns eligibility and the attempt to schedule output. The live roo
 4. Payout clears the mark before insertion, preventing the same mark from being paid twice by those triggers. Resolve item and quantity from the pending row and current stage. Scan the eligible room space for supported containers using its footprint at the room plane and one block above or below. No container is bound at arming time. The traced pass walks live rooms and includes no resident-presence or player-distance test.
 5. Storage resolves a cabinet by world coordinates, merges compatible stacks or uses empty slots subject to capacity, and returns the number of units actually accepted. Pass a remainder to later eligible cabinets. When the pass ends the mark is already consumed, so absent or full storage leaves no retained retry. Mapped world and container data are still required at payout. An absent render handle leaves mapped storage addressable. With a genuinely missing mapping the checked block sample cannot identify a cabinet. The scan proceeds to other candidate cells with no retained data-availability retry. [Payout and residency](../world-residency/gameplay-integration.md)
 
+The day-update route calls the resident day hook before the room day hook. The payout pass uses the fixed live-room registry and stops each packed footprint scan at its terminator, subject to the inspected bound of 200 entries. The cabinet lookup scans a separate collection of up to 97 coordinate records. These are bounds on late lookup work, not valid room size or inventory stack limits. [Room registry](../room-management/lifecycle.md) · [Geometry limits](../room-management/geometry.md)
+
 ## Lifecycle and persistence
 
 | Event | Pending-output behavior |

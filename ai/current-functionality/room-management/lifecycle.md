@@ -24,6 +24,8 @@ The [representative area rebuild](../world-residency/area-replacement.md) resets
 
 One active phase advances per manager call. Most phases need positive elapsed time. The heavy loops use separate counters near 1,000 **weighted operations** with persistent cursors, rather than a single millisecond budget or a fixed number of rooms. The geometry counter charges a dequeue, considered neighbors and a larger cost for first visits. Discovery distinguishes an ordinary part from a door, linking can finish an expensive footprint pair before yielding, and review yields between spatial samples. Some smaller subpasses run to completion. Reductions and rises can advance individually, while quiet results can be copied in bulk.
 
+In the traced geometry loop, charge two units for the dequeued cell, one per considered neighbor and ten more for each previously unseen neighbor. Test the slice after processing the cell, so the counter can cross its nominal bound before yielding. The other phases use their own accounting. An independent scheduler can use this pattern without adopting those particular weights.
+
 The first failed recheck marks the room and starts its destruction timer. Shipped grace is zero, so a later failed recheck can retire it. A successful recheck cancels that failure. A wall breach, lost anchor or removed qualifying part can converge on the same lifecycle. A distant untouched room can skip geometry while still costing fixed-pool copying, tests and timer bookkeeping.
 
 ## Identity reconciliation and publication
