@@ -8,6 +8,8 @@ Once placed, the fixture has one owner and a base coordinate. Occupied cells can
 
 **Inferred rationale.** Separating aiming from authority lets the cursor find a nearby sensible snap position without relaxing the support or clearance rules. Updating only touched grids and nearby consumers keeps world scale out of the immediate placement decision. These properties let a small action have consistent consequences across the settlement.
 
+The useful player-facing distinction is the reason a placement fails. A counter that lacks support needs a different repair from one whose far end hits another fixture. A preview can point to the failed condition while the world continues to enforce the same rule when placement is confirmed.
+
 **Unresolved.** The exact support and removal policy for every object category, and a general automatically connecting furniture system, were outside the confirmed trace. Render-neighbor invalidation alone does not establish auto-joining gameplay. [Technical handoff](../../../ai/current-functionality/construction-placement/README.md) · [Independent placement design](../../../ai/potential-improvements/construction-placement/README.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)

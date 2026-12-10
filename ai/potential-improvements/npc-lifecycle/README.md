@@ -2,6 +2,8 @@
 
 **Proposed improvement.** Build an explicit resident state machine over committed room data. The following defaults define one original implementation. [Reference resident behavior](../../current-functionality/npc-lifecycle/README.md)
 
+Follow a fixture lease from claim through rerouting, cancellation and fresh work after reload. [Workshop event trace](../../../handbook/integration-event-trace.md)
+
 ## State and contracts
 
 Keep a durable resident identity and saveable role, schedule and home assignment separate from the transient actor and controller. A live activity has a unique attempt ID, room handle and required capabilities, fixture handle, standable destination, rule revision, phase, deadlines and cancellation reason. Use separate stable identities with generations for rooms and fixtures. Position or type alone cannot distinguish replacements.

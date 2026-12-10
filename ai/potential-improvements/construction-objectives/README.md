@@ -2,6 +2,8 @@
 
 **Proposed improvement.** Use these contracts for an original bounded voxel settlement. The independent design specifies validation and quest procedures directly. Existing handoffs supply room recognition, resident behavior, navigation, production and world replacement. [Human design case study](../../../human/potential-improvements/construction-objectives/README.md) · [Reference behavior](../../current-functionality/construction-objectives/README.md)
 
+Compare a broken workshop before and after report-back in the executed synthetic scenario. [Workshop event trace](../../../handbook/integration-event-trace.md)
+
 ## Ownership and durable model
 
 | Owner | Contract |

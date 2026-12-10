@@ -2,6 +2,8 @@
 
 **Proposed improvement.** This is a complete baseline for an original editable voxel world. Its generations, revision checks and queue are design choices. [Reference room behavior](../../current-functionality/room-management/README.md)
 
+See one published room retain its identity across a revision and receive a new identity after retirement and rebuilding. [Workshop event trace](../../../handbook/integration-event-trace.md)
+
 ## Pick a geometry and publication contract
 
 Use door-seeded rooms when a doorway is part of the design and an entrance is useful for agents. A workable default is a fixed-height, four-connected flood. Require qualifying columns at the door-height block and the block above, validate the jambs, and stop on cell-count, span or seed-envelope caps. For a first acceptance fixture, allow 4–100 cells, at most 32 along either horizontal axis and ±32 from the seed. Treat these as configurable prototype settings. Author one qualifying furnishing and allow missing continuous flooring in this baseline. For eight-connected traversal, require both orthogonal flanks to be passable if touching corners should remain sealed. Validate traversal count and axis span independently. If doorless enclosures are required, seed relevant passable regions from edited cells or chunk boundaries. Treat loaded component fragments as provisional until their cross-boundary connections are known.

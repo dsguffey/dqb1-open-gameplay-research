@@ -11,6 +11,10 @@
 
 ## Design boundaries and gaps
 
+The shared validator distinguishes an obstructed base coordinate from another occupied footprint cell. It checks the base before walking the full volume. The support scan has a different failure result. For a floor-plane branch it checks the relevant block immediately below each column, so an apparently unobstructed part can still lack enough support. Capacity failure is a separate outcome from a collision or a protected-zone decision.
+
+Keep the full old footprint when removing an owned part. A changed bounding box can intersect room dependencies even if its anchor is outside the room. Blueprint checking has its own placement and removal callbacks. An object query on a covered cell should first resolve the owning placement before clearing markers, collision and derived fixture state.
+
 The storage and physics paths make it possible to represent a large decorative overhang, a gameplay footprint and collision coverage separately. The trace proves that the part occupancy check and collision flag are different mechanisms. It does not establish arbitrary authored per-cell visual or physics masks. Neighboring render dirtiness can be localized through the grid dependency offsets already recovered in the world residency chapter.
 
 The supporting removal trace confirms selected local categories. It does not establish general load-bearing structures, automatic support graph propagation, or whether every orientation can cross a world seam. Specific capacities, complete attachment families, and any general automatic connection protocol remain unresolved. [World residency](../world-residency/README.md) · [Room updates](../room-management/lifecycle.md) · [Blueprint dirtying](../construction-objectives/README.md) · [Proposed placement contract](../../potential-improvements/construction-placement/README.md)

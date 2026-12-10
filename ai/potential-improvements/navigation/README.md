@@ -2,6 +2,8 @@
 
 **Proposed improvement.** This design adds global budgeting and revision-safe routes. [Reference navigation](../../current-functionality/navigation/README.md)
 
+The workshop example shows a route that changes while the room and resident attempt retain their identities. [Workshop event trace](../../../handbook/integration-event-trace.md)
+
 ## Request, collision and scheduling contracts
 
 A request identifies the actor, request generation, goal or arrival region, optional target handle, movement permissions and actor collision profile. Responses identify the same generation and carry arrived, route ready, retryable unavailable, unreachable, budget exhausted or superseded status. Keep the current intent and waypoint cursor on the actor. Persist a durable goal only if the actor design requires it. Recompute transient paths after load against current collision.

@@ -2,6 +2,8 @@
 
 **Proposed improvement.** Choose whether a resident action creates an ambient reward or a gameplay promise backed by resources and persistence. [Reference room-bonus path](../../current-functionality/autonomous-production/README.md)
 
+The workshop trace follows a completion record and partial delivery across a save. It includes a separate proposed receipt policy for integrating independent storage. [Workshop event trace](../../../handbook/integration-event-trace.md)
+
 ## Shared contracts
 
 Use a unique action completion ID and, where output is deferred, a durable output ID. An output record can carry source identity, item and total quantity, eligible destination policy, room/settlement context, due clock time, remaining amount and delivery state. Storage is authoritative for capacity and stack writes. Its acceptance result must distinguish delivered quantity, remaining capacity, full, missing, temporarily unavailable and invalid destination. The clock publishes idempotent crossings or day events in simulator time.

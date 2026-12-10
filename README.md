@@ -12,7 +12,13 @@ Build settlements where a room can give a resident a job, a blueprint can advanc
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-## New in v0.8 · Developer and AI Implementation Toolkit
+## New in v0.9 · Living Settlements
+
+A fixture placed across a grid seam can still be one object. A broken wall can change both a route and a room's functions. A low opening can start a flood that changes a crop's next growth check. These chapters follow the world and the services that react to its edits. [Construction placement](human/current-functionality/construction-placement/README.md) · [Settlement defense](human/current-functionality/settlement-defense/README.md) · [Crop growth](human/current-functionality/agriculture/README.md) · [Inland fluid](human/current-functionality/dynamic-environment/README.md)
+
+An original headless workshop built from the public v0.8 handbook exercised recognition, movement, production, quest progression and reload. Use the case study to see what ran, then follow the same room, fixture, attempt, order and quest through the integration trace. [Implementation case study](handbook/workshop-implementation.md) · [Integration event trace](handbook/integration-event-trace.md) · [What's new in v0.9](human/current-functionality/living-settlements-release.md)
+
+## v0.8 · Developer and AI Implementation Toolkit
 
 Use the architecture map to see which services exchange state, then use the reading guides to find the mechanism or contract you need. The glossary and unresolved-question register show where the reference evidence ends and an independent implementation choice begins.
 

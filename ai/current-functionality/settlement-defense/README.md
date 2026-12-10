@@ -14,11 +14,15 @@
 
 ## Update and identity boundaries
 
+Preparation, active battle and result handling have separate update phases. Preparation can disable ordinary scheduled and town spawning and remove pre-existing enemies. The battle path consumes phase kill counts and time-limit state. Victory can advance a campaign result, while timeout follows its own result path. A qualifying spawn uses current placement constraints, and the shared indoor branch must find both a recognized town-room cell and adequate clearance. Authored wave configuration selects the branch.
+
 The wave owns its roster and result progression. Rooms and voxel collision remain separate world services. Spawn lookup consumes a recognized room and spatial geometry at the time of sampling. Successful destruction calls room edit notification with one-cell bounds for terrain and object bounds for fixtures. The notification marks affected recognition work. A direct room type assignment or synchronous room rebuild is absent from these removal callbacks. [Room lifecycle](../room-management/lifecycle.md) · [World collision and edits](../world-residency/README.md)
 
 A damage hit can affect multiple cells of one object, so the persistent target is its logical placement and base coordinate. Temporary block damage history and graphical damage state are distinct from committed terrain removal. Attack permission against a block can depend on collision, material or protected area rules. The traced floor-contact handler separately reads terrain or fixture data and applies actor eligibility, timers and effect policy. A pitfall-removal branch dispatches an ordinary block removal. These are distinct paths for environmental interaction. Their existence does not establish every trap activation, target mask, reset behavior or damage cadence.
 
 Residents can be redirected even when their workplace survives. Where a fixture is removed, room invalidation and fixture validity are a separate reason to abandon an interaction. No claim is made about exact recovery timing, time-of-day reward delivery during a wave, or whether a given resident resumes the same interrupted task. [Resident lifecycle](../npc-lifecycle/README.md) · [Production](../autonomous-production/README.md)
+
+Wave participation is a resident-state decision with job and current-state checks. A resident combat target uses eligibility and distance with wave and town context. The inspected enemy battle update runs an authored behavior interpreter. An enemy configured to break terrain while moving supplies a damage configuration to the physics step. The blocking fixture may therefore break without the enemy selecting the fixture as its combat target.
 
 ## Remaining implementation questions
 

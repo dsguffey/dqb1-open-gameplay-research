@@ -12,6 +12,8 @@
 
 ## Cross-system scope
 
+The two sampled crop profiles require one eligible day for each configured stage threshold. The crop that matures in place advances the saved part's stage. The traced authored replacement branch can instead replace a part and notify the room and object systems. Treat in-place maturity and replacement as distinct operations when deciding what to invalidate. The capacity guard leaves an additional placement without an active growth record on that callback. Automatic admission later, after another record retires, was not established.
+
 The verified built-environment dependencies are settlement eligibility, cultivated support at enrollment, direct fluid at growth time and world-edit callbacks. A narrow authored join found resident fixture-action records for crops with no room requirement. It found no room recipe listing the exact growable fixture object IDs. A room category or grouped object match could establish a different relationship. No crop-work scheduler, direct harvest action or growth-to-quest progression path was verified. General inventory-driven quests can independently consume items that came from the world. [Construction objectives](../construction-objectives/README.md) · [Proposed growth service](../../potential-improvements/agriculture/README.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)

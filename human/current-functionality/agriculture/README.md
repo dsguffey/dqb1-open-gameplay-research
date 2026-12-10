@@ -6,6 +6,8 @@ Two planted crops can look equally healthy on placement and have different futur
 
 The important integration is deliberately narrow. Town eligibility is used for admission, and the crop looks at world soil and fluid directly. The checked crop fixture types have generic resident interaction entries, but those entries do not prove autonomous planting or harvesting. This supports a garden that responds to construction with little additional simulation. Where a designer wants working farm residents, the room and activity systems can consume explicit crop events as a separate feature.
 
-**Inferred rationale.** Updating enrolled plants on day changes makes it practical to reason about a field. Missing a water condition delays growth until a later eligible day. It also gives a designer a cost tradeoff between one bounded pass and spreading that work across frames. [Technical handoff](../../../ai/current-functionality/agriculture/README.md) · [Independent growth design](../../../ai/potential-improvements/agriculture/README.md)
+**Statically verified.** A missed water condition delays progress until a later eligible day. A water-dependent plot inside town can use water at the plant's cell. The growth check queries that cell directly.
+
+**Inferred rationale.** Updating enrolled plants on day changes makes it practical to reason about a field and gives the simulation one bounded active list. A larger settlement may benefit from spreading that pass across frames while keeping the same day boundary. [Technical handoff](../../../ai/current-functionality/agriculture/README.md) · [Independent growth design](../../../ai/potential-improvements/agriculture/README.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)

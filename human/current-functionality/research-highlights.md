@@ -1,6 +1,10 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.8**
+**Illustrated research highlights · Updated in v0.9**
+
+An object can fit by shape and still fail because it lacks support. A wave can use the geometry the player built and send a broken wall through normal room invalidation. Two shallow world layers give inland water enough room to spread and affect a crop without a continuous fluid simulation. [Placement](construction-placement/README.md) · [Defense](settlement-defense/README.md) · [Crop growth](agriculture/README.md) · [Flooding](dynamic-environment/README.md)
+
+An original headless workshop exercised the public v0.8 handbook through recognition, an interrupted route, production, a quest and reload. The case study records the executed checks, and the shared event trace connects the identities that pass between services. [Implementation case study](../../handbook/workshop-implementation.md) · [Shared event trace](../../handbook/integration-event-trace.md)
 
 The v0.8 toolkit makes the existing research easier to navigate and verify. Start with the Human guide for a case study, or use the AI guide and prompts to scope a service or review. The architecture map and glossary connect terms across systems, while the unresolved-question register identifies where a new implementation can make its own choices. [Human guide](../README.md) · [AI guide](../../ai/README.md) · [Architecture map](../../handbook/architecture.md) · [Glossary](../../handbook/glossary.md) · [Unresolved questions](../../handbook/unresolved-questions.md)
 

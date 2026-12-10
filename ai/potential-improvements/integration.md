@@ -2,6 +2,8 @@
 
 **Proposed improvement.** This walkthrough specifies an original baseline connecting the four handoffs. It uses synthetic game rules. [Handbook index](../../README.md)
 
+The shared workshop trace follows named room, fixture, activity and durable records through one executed scenario. It labels the optional separate storage receipt as a proposal. [Integration event trace](../../handbook/integration-event-trace.md)
+
 ## Start with testable rules
 
 Use a bounded loaded voxel world and single authoritative simulation tick. Recognize rooms from doors using four-connected horizontal interiors and two-block wall columns. Start with a rectangular enclosure whose interior has three by four open columns, one entrance and a tagged furnishing. Give the authored fixture a usable standing position, an exclusive operation and a capability provided by the room's selected recipe. Use one resident whose role allows that capability during the current work period. Use an ordinary inventory as storage with enough space for at least one unit.
