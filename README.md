@@ -32,6 +32,7 @@ Earlier releases cover [gameplay discovery and sandbox settlements](human/curren
 | Settlement defense | [When a settlement becomes the battlefield](human/current-functionality/settlement-defense/README.md) | [Designing editable-world encounters](ai/potential-improvements/settlement-defense/README.md) |
 | Construction placement | [What makes an object fit](human/current-functionality/construction-placement/README.md) | [Designing context-sensitive placement](ai/potential-improvements/construction-placement/README.md) |
 | Crop growth | [Growing crops as part of the town](human/current-functionality/agriculture/README.md) | [Designing scheduled crop growth](ai/potential-improvements/agriculture/README.md) |
+| Dynamic environment | [How an edit starts a flood](human/current-functionality/dynamic-environment/README.md) | [Designing bounded environmental propagation](ai/potential-improvements/dynamic-environment/README.md) |
 | Room-gated capabilities | [How a dressing room changes resident behavior](human/current-functionality/room-capabilities/README.md) | [Live facilities and lasting outcomes](human/potential-improvements/room-management/README.md) |
 | Resident behavior | [How residents choose work](human/current-functionality/npc-lifecycle/README.md) | [Activity ownership and interruption](human/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [How voxel NPCs navigate edits](human/current-functionality/navigation/README.md) | [Routing at settlement scale](human/potential-improvements/navigation/README.md) |
@@ -50,6 +51,7 @@ Earlier releases cover [gameplay discovery and sandbox settlements](human/curren
 | Settlement defense | [Wave, damage and resident contracts](ai/current-functionality/settlement-defense/README.md) | [Construction-aware defense design](ai/potential-improvements/settlement-defense/README.md) |
 | Construction placement | [Pose, support, occupancy and edits](ai/current-functionality/construction-placement/README.md) | [Independent placement contract](ai/potential-improvements/construction-placement/README.md) |
 | Crop growth | [Enrollment, environmental gates and persistence](ai/current-functionality/agriculture/README.md) | [Independent crop growth contract](ai/potential-improvements/agriculture/README.md) |
+| Dynamic environment | [Inland fluid queue, cell storage and save](ai/current-functionality/dynamic-environment/README.md) | [Independent fluid service](ai/potential-improvements/dynamic-environment/README.md) |
 | Room-gated capabilities | [Live facilities, resident outfits and recipe discovery](ai/current-functionality/room-capabilities/README.md) | [Capability ownership and persistence](ai/potential-improvements/room-management/README.md) |
 | Resident behavior | [Actor lifecycle, state guards and fixture actions](ai/current-functionality/npc-lifecycle/README.md) | [Task ownership, leases and recovery](ai/potential-improvements/npc-lifecycle/README.md) |
 | Navigation | [Movement requests, collision, search and recovery](ai/current-functionality/navigation/README.md) | [Global work budgets and revision-safe paths](ai/potential-improvements/navigation/README.md) |

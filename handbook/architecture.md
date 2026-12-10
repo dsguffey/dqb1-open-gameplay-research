@@ -44,6 +44,12 @@ flowchart TD
 - **Item history and recipe knowledge.** First acquisition from a pickup or accepted craft output can invoke a campaign recipe scan. Separate level-up and mode-specific paths can also affect learning. Craft history, current station access and feedback have distinct owners. [Recipe discovery](../ai/current-functionality/recipe-discovery/README.md)
 - **Persistence and presentation.** The world, committed rooms, resident records, quests and knowledge histories have their own save and restore contracts. The HUD and menus read results and apply visibility rules. A hidden title can coexist with an actively classified room. [Save and simulation dependencies](../ai/current-functionality/world-residency/gameplay-integration.md) · [Sandbox presentation](../ai/current-functionality/sandbox-settlement/README.md)
 
+### Construction and environmental interactions
+
+- Placement resolves orientation, occupied cells and support before writing the world. Collision, room recognition and blueprint checks consume their relevant changes. [Construction placement](../ai/current-functionality/construction-placement/README.md)
+- A defense can read room or terrain geometry during spawning and interrupt ordinary resident activity. Terrain or fixture damage enters the same room invalidation path as a building edit. [Settlement defense](../ai/current-functionality/settlement-defense/README.md)
+- A low terrain opening or source can enqueue inland fluid propagation. Crop growth reads committed fluid and its own growth records on the day update. The two services persist different kinds of pending work. [Inland fluid](../ai/current-functionality/dynamic-environment/README.md) · [Crop growth](../ai/current-functionality/agriculture/README.md)
+
 ## Recommended independent architecture
 
 **Proposed improvement.** Start with a bounded logical world and a single authoritative simulation tick. Each service owns its working state and publishes explicit results. World edits invalidate dependent checks. Room recognition publishes a committed snapshot with identity and revision. Residents bind live attempts to provider and fixture identities and recheck them before completion. Quest and production services own durable outcomes and retry policy. Presentation subscribes to published state and can remain optional.
