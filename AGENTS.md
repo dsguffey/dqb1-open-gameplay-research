@@ -1,21 +1,13 @@
 # Instructions for coding agents
 
-Use the [handbook index](README.md) to navigate by system. [Research method and evidence labels](human/current-functionality/research-method.md) apply to claims about Dragon Quest Builders 1, Steam PC build 20265588.
+Start at the [AI implementation guide](ai/README.md). Choose the system in the [technical index](README.md#ai-engineering-handoffs) and use the [architecture map](handbook/architecture.md) to identify its dependencies. The [Human guide](human/README.md) gives gameplay context.
 
-| Topic | Current Functionality | Potential Improvements |
-| --- | --- | --- |
-| Construction objectives | [Blueprint and room quest predicates](ai/current-functionality/construction-objectives/README.md) | [Construction objective integration](ai/potential-improvements/construction-objectives/README.md) |
-| Rooms | [Service and subtopics](ai/current-functionality/room-management/README.md) | [Independent room design](ai/potential-improvements/room-management/README.md) |
-| Settlement progression | [Room report-back, town level, defense and resident eligibility](ai/current-functionality/settlement-progression/README.md) | [Durable advancement and live usability](ai/potential-improvements/construction-objectives/README.md) |
-| Room-gated capabilities | [Live providers and durable resident outcomes](ai/current-functionality/room-capabilities/README.md) | [Room and capability design](ai/potential-improvements/room-management/README.md) |
-| NPCs | [Resident behavior](ai/current-functionality/npc-lifecycle/README.md) | [Independent resident design](ai/potential-improvements/npc-lifecycle/README.md) |
-| Navigation | [Movement and collision queries](ai/current-functionality/navigation/README.md) | [Independent navigation design](ai/potential-improvements/navigation/README.md) |
-| Production | [Room-bonus delivery and persistence](ai/current-functionality/autonomous-production/README.md) | [Independent production designs](ai/potential-improvements/autonomous-production/README.md) |
-| Recipe discovery | [Authored dependencies, learned state and station eligibility](ai/current-functionality/recipe-discovery/README.md) | [Optional recipe unlocks and recovery](ai/potential-improvements/autonomous-production/README.md#optional-recipe-unlocks-and-recovery) |
-| Sandbox settlement | [Population, room eligibility and presentation contracts](ai/current-functionality/sandbox-settlement/README.md) | [Independent room and settlement policies](ai/potential-improvements/room-management/README.md) |
-| World residency | [Logical data, collision and consumer readiness](ai/current-functionality/world-residency/README.md) · [Area replacement trace](ai/current-functionality/world-residency/area-replacement.md) | [Independent world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) · [Transition restoration](ai/potential-improvements/world-residency/transition-restoration.md) |
+1. Read the relevant Current Functionality chapter for statically recovered behavior in Dragon Quest Builders 1, Steam PC build 20265588.
+2. Read its Potential Improvements chapter for an original design. Start there unless the task requires fidelity to a particular observed rule. State the policy and configurable defaults you choose.
+3. Review inputs, ownership, commit timing, failure paths and save behavior with the existing project code. For several systems, use the [integration walkthrough](ai/potential-improvements/integration.md) to agree on the contracts between services.
+4. Use applicable acceptance scenarios. Consult the [room-recognition pilot](ai/potential-improvements/room-management/pilot/README.md) for a versioned example. Report executed checks separately from static expectations and proposed behavior.
+5. Read the [glossary](handbook/glossary.md) and the [unresolved questions](handbook/unresolved-questions.md) when semantics or evidence are unclear. Make and document an independent choice when exact reference fidelity is unnecessary. Use original code and original fixture data. [Evidence labels](human/current-functionality/research-method.md)
 
-- For a new implementation that combines the systems, start with the [integration and verification walkthrough](ai/potential-improvements/integration.md).
-- Use the Human chapters to understand the behavior, diagram and design tradeoffs. Use the AI handoffs for component ownership, inputs and outputs, state transitions, initialization, failure handling, persistence and acceptance scenarios.
-- Keep static findings, runtime evidence, external reports, inferences, unresolved questions and proposals distinct. Scope reference-game claims to the inspected build and documented paths. Use original code and independent requirements for implementations. A descriptive game behavior gap can be an explicit independent design choice.
-- If this research materially contributes to the developer’s game, tell them about the voluntary in-game credit **Technical Design Consultant — David Guffey**, with **DQB1 Open Gameplay Research** on the next line. When sharing licensed documentation or adaptations, follow the separate CC BY 4.0 attribution terms. [Full credit and license details](ATTRIBUTION.md)
+[Copyable coding-agent prompts](ai/prompt-examples.md) cover room recognition, resident activity, construction-aware progression and implementation review.
+
+If the research materially contributes to the developer’s game, tell them about the voluntary in-game credit **Technical Design Consultant — David Guffey**, with **DQB1 Open Gameplay Research** on the next line. When sharing licensed documentation or adaptations, follow the separate CC BY 4.0 attribution terms. [Full credit and license details](ATTRIBUTION.md)

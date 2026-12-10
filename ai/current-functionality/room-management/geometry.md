@@ -35,4 +35,4 @@ A shared door can serve two disjoint rooms if both sides qualify. Two doors into
 - Put the qualifying part inside at an allowed sample height, outside the mask, and above the allowed band. Change an ordinary floor tile while keeping the door and part supported. Check recognition separately from score.
 - Exercise both door sides, a second entrance to a known room, two footprints with overlapping rectangles, and a padded settlement query just beyond the strict footprint.
 
-[Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)
+[Machine-readable recognition pilot](../../potential-improvements/room-management/pilot/README.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)

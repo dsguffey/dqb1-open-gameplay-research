@@ -2,9 +2,11 @@
 
 ## Gameplay Engineering Handbook
 
-How does a voxel game decide that walls and a door form a room? What happens when the player moves a chair, blocks an NPC's path or changes a room after a resident has used it? This independent engineering handbook uses Dragon Quest Builders 1 to examine how editable worlds and settlement simulations fit together.
+Build settlements where a room can give a resident a job, a blueprint can advance a quest, and construction decisions matter after the player remodels. This independent handbook studies the engineering behind those systems in Dragon Quest Builders 1. It is for game developers building editable worlds and for teams using coding agents to design, implement or review comparable gameplay.
 
-**Start with [How to update rooms efficiently in a voxel game](human/current-functionality/room-management/README.md).** The Human handbook explains mechanisms and tradeoffs. The AI handoffs specify service contracts, state, algorithms, failure handling and verification scenarios. Start a new implementation with the independent design for your topic.
+- **Understand the design.** Follow a room from its first door to resident activity, production and progression. [Start the Human case studies](human/README.md)
+- **Implement with a coding agent.** Choose a service contract, give the agent the relevant dependencies, and verify an original implementation with acceptance scenarios. [Start the AI implementation guide](ai/README.md) · [Copyable prompts](ai/prompt-examples.md)
+- **Explore a system.** See how world edits, rooms, residents, quests, persistence and presentation connect. [Architecture map](handbook/architecture.md) · [Human chapter index](#human-handbook) · [AI chapter index](#ai-engineering-handoffs)
 
 [![An imagined voxel workshop with walls, a door, workbench, chair, storage and two residents.](human/assets/illustrations/01-conceptual-voxel-workshop.png)](human/assets/illustrations/01-conceptual-voxel-workshop.png)
 
@@ -51,6 +53,8 @@ Earlier releases cover [rooms, residents and settlement progression](human/curre
 | World residency | [World layout, collision and consumers](ai/current-functionality/world-residency/README.md) · [Area replacement trace](ai/current-functionality/world-residency/area-replacement.md) | [Streamed world design](ai/potential-improvements/world-residency/README.md) · [Simulation contracts](ai/potential-improvements/world-residency/simulation-contracts.md) · [Transition restoration](ai/potential-improvements/world-residency/transition-restoration.md) |
 
 [End-to-end independent implementation and acceptance walkthrough](ai/potential-improvements/integration.md)
+
+[Shared glossary](handbook/glossary.md) · [Unresolved research questions](handbook/unresolved-questions.md) · [Room-recognition schema and fixture pilot](ai/potential-improvements/room-management/pilot/README.md)
 
 ## Evidence and scope
 

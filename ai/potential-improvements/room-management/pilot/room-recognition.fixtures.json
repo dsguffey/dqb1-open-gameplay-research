@@ -1,0 +1,235 @@
+{
+  "version": "1.0.0",
+  "limits": {
+    "minCells": 4,
+    "maxCells": 100,
+    "maxSpan": 32,
+    "insertionRadius": 32,
+    "queueCapacity": 200
+  },
+  "cases": [
+    {
+      "id": "small-enclosed-workshop",
+      "intent": "Accept an enclosure at the four-column minimum with a qualifying part above the room plane.",
+      "input": {
+        "origin": [12, -8],
+        "columns": [
+          "#######",
+          "###D###",
+          "##..###",
+          "##..###",
+          "#######",
+          "#######",
+          "#######"
+        ],
+        "outsideColumns": "open",
+        "entrance": {
+          "anchor": [3, 1],
+          "y": 10,
+          "kind": "single",
+          "side": "south"
+        },
+        "qualifyingParts": [
+          {
+            "cell": [3, 3],
+            "y": 11
+          }
+        ]
+      },
+      "expectations": [
+        {
+          "profile": "reference-subset",
+          "evidence": "derived-from-static-reference-evidence",
+          "result": {
+            "status": "recognized",
+            "footprint": {
+              "y": 10,
+              "origin": [14, -6],
+              "span": [2, 2],
+              "offsets": [
+                [0, 0],
+                [1, 0],
+                [0, 1],
+                [1, 1]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "broken-outer-wall",
+      "intent": "Let the open interior reach known open space beyond the fixture.",
+      "input": {
+        "origin": [12, -8],
+        "columns": [
+          "#######",
+          "###D###",
+          "##..###",
+          "....###",
+          "#######",
+          "#######",
+          "#######"
+        ],
+        "outsideColumns": "open",
+        "entrance": {
+          "anchor": [3, 1],
+          "y": 10,
+          "kind": "single",
+          "side": "south"
+        },
+        "qualifyingParts": [
+          {
+            "cell": [3, 3],
+            "y": 11
+          }
+        ]
+      },
+      "expectations": [
+        {
+          "profile": "reference-subset",
+          "evidence": "derived-from-static-reference-evidence",
+          "result": {
+            "status": "rejected",
+            "reason": "search_limit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "three-interior-columns",
+      "intent": "Reject a sealed, otherwise eligible enclosure whose footprint is below the minimum.",
+      "input": {
+        "origin": [12, -8],
+        "columns": [
+          "#######",
+          "###D###",
+          "##..###",
+          "###.###",
+          "#######",
+          "#######",
+          "#######"
+        ],
+        "outsideColumns": "open",
+        "entrance": {
+          "anchor": [3, 1],
+          "y": 10,
+          "kind": "single",
+          "side": "south"
+        },
+        "qualifyingParts": [
+          {
+            "cell": [3, 3],
+            "y": 11
+          }
+        ]
+      },
+      "expectations": [
+        {
+          "profile": "reference-subset",
+          "evidence": "derived-from-static-reference-evidence",
+          "result": {
+            "status": "rejected",
+            "reason": "too_small"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diagonal-escape",
+      "intent": "Make open space reachable only by crossing between two orthogonal wall columns.",
+      "input": {
+        "origin": [12, -8],
+        "columns": [
+          "#######",
+          "###D###",
+          "##..###",
+          "##..###",
+          "..#####",
+          "#######",
+          "#######"
+        ],
+        "outsideColumns": "open",
+        "entrance": {
+          "anchor": [3, 1],
+          "y": 10,
+          "kind": "single",
+          "side": "south"
+        },
+        "qualifyingParts": [
+          {
+            "cell": [3, 3],
+            "y": 11
+          }
+        ]
+      },
+      "expectations": [
+        {
+          "profile": "reference-subset",
+          "evidence": "derived-from-static-reference-evidence",
+          "result": {
+            "status": "rejected",
+            "reason": "search_limit"
+          }
+        },
+        {
+          "profile": "independent-baseline",
+          "evidence": "proposed-independent-behavior",
+          "result": {
+            "status": "recognized",
+            "footprint": {
+              "y": 10,
+              "origin": [14, -6],
+              "span": [2, 2],
+              "offsets": [
+                [0, 0],
+                [1, 0],
+                [0, 1],
+                [1, 1]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "unknown-boundary",
+      "intent": "Withhold one required sample so the independent result can defer.",
+      "input": {
+        "origin": [12, -8],
+        "columns": [
+          "#######",
+          "###D###",
+          "##..###",
+          "##..###",
+          "##?####",
+          "#######",
+          "#######"
+        ],
+        "outsideColumns": "open",
+        "entrance": {
+          "anchor": [3, 1],
+          "y": 10,
+          "kind": "single",
+          "side": "south"
+        },
+        "qualifyingParts": [
+          {
+            "cell": [3, 3],
+            "y": 11
+          }
+        ]
+      },
+      "expectations": [
+        {
+          "profile": "independent-baseline",
+          "evidence": "proposed-independent-behavior",
+          "result": {
+            "status": "unavailable",
+            "reason": "world_data_missing"
+          }
+        }
+      ]
+    }
+  ]
+}

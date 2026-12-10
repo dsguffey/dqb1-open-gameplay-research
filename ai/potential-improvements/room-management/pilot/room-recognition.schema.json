@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic room recognition fixture suite",
+  "description": "Versioned original single-door geometry inputs and profile-scoped expected outcomes.",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0.0"
+    },
+    "limits": {
+      "$ref": "#/$defs/limits"
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "limits",
+    "cases"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "coordinatePair": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "integer"
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "dimensions": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "integer",
+          "minimum": 1
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "minCells": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxCells": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxSpan": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "insertionRadius": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "queueCapacity": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "minCells",
+        "maxCells",
+        "maxSpan",
+        "insertionRadius",
+        "queueCapacity"
+      ],
+      "additionalProperties": false
+    },
+    "part": {
+      "type": "object",
+      "properties": {
+        "cell": {
+          "$ref": "#/$defs/coordinatePair"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "cell",
+        "y"
+      ],
+      "additionalProperties": false
+    },
+    "entrance": {
+      "type": "object",
+      "properties": {
+        "anchor": {
+          "$ref": "#/$defs/coordinatePair"
+        },
+        "y": {
+          "type": "integer"
+        },
+        "kind": {
+          "const": "single"
+        },
+        "side": {
+          "enum": [
+            "north",
+            "east",
+            "south",
+            "west"
+          ]
+        }
+      },
+      "required": [
+        "anchor",
+        "y",
+        "kind",
+        "side"
+      ],
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "$ref": "#/$defs/coordinatePair"
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[#.D?]+$"
+          }
+        },
+        "outsideColumns": {
+          "const": "open"
+        },
+        "entrance": {
+          "$ref": "#/$defs/entrance"
+        },
+        "qualifyingParts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        }
+      },
+      "required": [
+        "origin",
+        "columns",
+        "outsideColumns",
+        "entrance",
+        "qualifyingParts"
+      ],
+      "additionalProperties": false
+    },
+    "footprint": {
+      "type": "object",
+      "properties": {
+        "y": {
+          "type": "integer"
+        },
+        "origin": {
+          "$ref": "#/$defs/coordinatePair"
+        },
+        "span": {
+          "$ref": "#/$defs/dimensions"
+        },
+        "offsets": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/coordinatePair"
+          }
+        }
+      },
+      "required": [
+        "y",
+        "origin",
+        "span",
+        "offsets"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "recognized"
+            },
+            "footprint": {
+              "$ref": "#/$defs/footprint"
+            }
+          },
+          "required": [
+            "status",
+            "footprint"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "rejected"
+            },
+            "reason": {
+              "enum": [
+                "invalid_entrance",
+                "invalid_opening",
+                "search_limit",
+                "too_small",
+                "qualifying_part_missing"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "unavailable"
+            },
+            "reason": {
+              "const": "world_data_missing"
+            }
+          },
+          "required": [
+            "status",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "expectation": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "enum": [
+            "reference-subset",
+            "independent-baseline"
+          ]
+        },
+        "evidence": {
+          "enum": [
+            "derived-from-static-reference-evidence",
+            "proposed-independent-behavior",
+            "independently-executed-verification"
+          ]
+        },
+        "result": {
+          "$ref": "#/$defs/result"
+        },
+        "verification": {
+          "type": "object",
+          "properties": {
+            "implementation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "check": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "implementation",
+            "check"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "profile",
+        "evidence",
+        "result"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence": {
+                "const": "independently-executed-verification"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "verification"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "verification"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "evidence": {
+                "const": "derived-from-static-reference-evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "profile": {
+                "const": "reference-subset"
+              },
+              "result": {
+                "not": {
+                  "properties": {
+                    "status": {
+                      "const": "unavailable"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "evidence": {
+                "const": "proposed-independent-behavior"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "profile": {
+                "const": "independent-baseline"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input": {
+          "$ref": "#/$defs/input"
+        },
+        "expectations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/expectation"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "intent",
+        "input",
+        "expectations"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -48,6 +48,8 @@ Reuse room validation and resident attempts in each mode. Give the mode policy i
 
 Let an independent recruitment policy own the saved roster, cooldown and unlock inputs. For an original game, default to a uniform draw among eligible templates if no weighting is intended. Attempt recruitment at a predictable event after world readiness. At full capacity, reserve a replaceable unfavored slot and prepare the actor and location before committing the swap and resetting the counter. A failed attempt keeps the roster and cooldown unchanged. Expose cooldown, capacity and trigger readiness separately from creation outcomes. Reuse the world transition barrier to avoid processing recruitment during reconstruction. [Recovered sandbox lifecycle](../../current-functionality/sandbox-settlement/README.md) · [World readiness](../world-residency/transition-restoration.md)
 
+The [machine-readable recognition pilot](pilot/README.md) specifies a single-door geometry boundary, with original fixture cases and labeled reference-derived and independent expectations.
+
 ## Acceptance scenarios
 
 | Scenario | Expected result |
