@@ -1,0 +1,21 @@
+# Crop growth, soil and world state
+
+**Statically verified** for Steam PC build 20265588. The traced ordinary field crop and the water-dependent crop share the same stage-timer scheduler. Authored records connect placed part, block parameters and growth profile. A growth profile carries an initial stage, two per-stage day thresholds, an in-water flag, a drop policy and an optional replacement part.
+
+## Lifecycle
+
+- **Enroll after placement.** A simulator callback uses the placed object and its growth profile. The traced enrollment branch excludes the free-build stage, requires campaign town membership and checks capacity. A profile that matures in place checks the cultivated soil directly underneath. The traced aquatic enrollment also checks its fixed planting elevation. Growth enrollment and acceptance by the general placement system are different decisions.
+- **Advance on a day change.** The day hook sets a pending boolean. The next eligible simulator update iterates the active list and clears that flag. This is one list traversal per pending update. No per-plant frame cursor or proximity filter appears in that loop. Multiple invocations before consumption coalesce in the boolean. A record has coordinates, part identity, elapsed eligible days and profile. The placed part carries its own stage.
+- **Read environmental conditions from the world.** The planted part must be available in world storage. A dry crop is gated by a local fluid predicate. An aquatic profile checks that a mapped cell contains the water type at the plant position. Water absence postpones the eligible-day count. The pass does not consult a rendering handle, a recognized farm room or staffing. Invalidating a render handle alone does not erase the logical plant.
+- **Commit the stage.** Accumulate eligible days and compare the threshold for the current stage. Advancing an ordinary crop writes the new stage. Reaching the mature state clears the active profile and retires the work record. In the replacement branch, growth changes the part via world placement/removal and notifies town and object-change consumers. The branch has separate placement checking. Do not infer atomic rollback from the call sequence.
+- **Break and save.** Standard part removal unregisters matching growth work. The drop helper reads growth stage and profile alongside drop configuration. Maturity does not by itself create continuing work after removal. Saved growth records are copied from the live list and re-added at load. The world saves part state separately. The save-record constant is 1,024 and live enrollment checks the list capacity. Save corruption recovery, daily catch-up policy and all authored regrowth behavior remain unresolved.
+
+## Cross-system scope
+
+The two sampled crop profiles require one eligible day for each configured stage threshold. The crop that matures in place advances the saved part's stage. The traced authored replacement branch can instead replace a part and notify the room and object systems. Treat in-place maturity and replacement as distinct operations when deciding what to invalidate. The capacity guard leaves an additional placement without an active growth record on that callback. Automatic admission later, after another record retires, was not established.
+
+The verified built-environment dependencies are settlement eligibility, cultivated support at enrollment, direct fluid at growth time and world-edit callbacks. A narrow authored join found resident fixture-action records for crops with no room requirement. It found no room recipe listing the exact growable fixture object IDs. A room category or grouped object match could establish a different relationship. No crop-work scheduler, direct harvest action or growth-to-quest progression path was verified. General inventory-driven quests can independently consume items that came from the world. [Construction objectives](../construction-objectives/README.md) · [Proposed growth service](../../potential-improvements/agriculture/README.md)
+
+**David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)
+
+[DQB2 — Gameplay Evolution](../../../DQB2%20Gameplay%20Evolution/agriculture-evidence.md)

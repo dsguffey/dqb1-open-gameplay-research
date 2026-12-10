@@ -14,7 +14,7 @@ This in-game credit is voluntary. License attribution requirements apply when sh
 
 ## Authorship and research method
 
-**David Guffey · Technical Design Consultant.** David directed the AI-assisted research, set priorities and verification requirements, and evaluated architecture and design alternatives. AI assisted static investigation, automation, evidence checks, interpretation and drafting. [Research method and evidence labels](human/current-functionality/research-method.md)
+**David Guffey · Technical Design Consultant.** David directed the AI-assisted research, set priorities and verification requirements, and evaluated architecture and design alternatives. AI assisted static investigation, automation, evidence checks, interpretation and drafting. [Research method and evidence labels](Gameplay%20Design%20Insights/current-functionality/research-method.md)
 
 ## Independence, third-party rights and warranties
 

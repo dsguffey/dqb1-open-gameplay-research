@@ -1,0 +1,211 @@
+# DQB2 source notes
+
+Each claim ID records the specific supported finding, evidence classification and applicable source metadata. Technical research describes published format findings. Community observations are scoped to their sources. The handbook’s proposed architectures have separate headings. All access dates refer to the evidence review for this edition.
+
+[Comparative Gameplay Engineering](README.md) · [Research acknowledgments](../Supporting%20Resources/research-acknowledgments.md)
+
+### C01
+
+**Officially documented gameplay.** Place a blueprint and supply enough materials for villagers to construct it.
+
+The Town planning section describes the public feature. It does not specify eligibility predicates or scheduling.
+
+- **Nintendo UK.** Listing date unstated. Lists 2019-07-12 release. Accessed 2026-12-10. Dragon Quest Builders 2. Nintendo Switch. Exact game build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [DRAGON QUEST BUILDERS 2](https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DRAGON-QUEST-BUILDERS-2-1514364.html)
+
+### C02
+
+**Officially documented gameplay.** In the PS4 preview example, residents take supplied material from a chest and put it in the positions specified by the blueprint. Blueprint items are indicated at the workbench.
+
+Use the official staff description and captioned gameplay sequence. No animation, inventory transaction or crafting algorithm is inferred.
+
+- **PS Blog staff.** 2018-12-13. Page also displays 2020-04-14. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese PS4 pre-release coverage with gameplay images. Exact build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [『ドラゴンクエストビルダーズ２』の頼もしい住人たち！ チカラを合わせれば城づくりもカンタン！](https://blog.ja.playstation.com/2018/12/13/20181213-dqbuilders2/)
+
+### C03
+
+**Published third-party observation.** For the guide’s reusable-plan workflow, obtain the plan as an item, lay it down in a populated base and stock a chest in the base. Some plans cannot be retrieved as items. The guide documents removing a misplaced plan and trying again.
+
+Only the reusable workflow is covered by the restriction. It does not rule out help on separately authored story plans, measure chest access or identify which save records exist.
+
+- **Game8’s ドラクエビルダーズ2(DQB2)攻略班.** Updated 2025-11-20. Accessed 2026-12-10. Dragon Quest Builders 2. Console instructions show PS and Switch buttons. Examined game version unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [〖ドラクエビルダーズ2〗自動建築（オートビルド）のやり方〖DQB2〗](https://game8.jp/dqb2/251083)
+
+### C04
+
+**Published third-party observation.** An early campaign set piece provides a material chest, while the review’s home-island example places a copied blueprint and supplies a chest to have NPCs build.
+
+Two different sources of supply under observed play contexts. No generic production or worker priority rule follows.
+
+- **Yvonne van Geloven with ChamZen, LadiesGamers.** 2019-08-20. Accessed 2026-12-10. Dragon Quest Builders 2. Switch. Exact game version unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [Review Dragon Quest Builders 2 (Switch)](https://ladiesgamers.com/review-dragon-quest-builders-2-switch/)
+
+### C05
+
+**Published third-party observation.** A Steam community answer reports that player placements count toward displayed blueprint totals and that residents may clear a conflicting placement and put recovered material in a nearby chest.
+
+One attributed report. An update to visible totals does not establish internal edit subscription, conflict authority, precedence or simultaneous commit behavior.
+
+- **lilisaur.** 2021-09-23. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community thread. Exact game version and commenter’s client unstated. Original post remains with its author under the platform’s terms. Observation paraphrased. [blueprints, comment #6](https://steamcommunity.com/app/1072420/discussions/0/4931994385955469404/)
+
+### C06
+
+**Published third-party observation.** A Switch community answer reports that assigning additional residents can increase available help and that daily needs interrupt time spent building.
+
+One attributed report. See lilisaur’s first paragraph under Accepted Answer. No exact eligibility list, timing, throughput or order is established.
+
+- **lilisaur.** Exact date unavailable. Site displays a relative age. Accessed 2026-12-10. Dragon Quest Builders 2. Switch Q&A. Exact game version unstated. Original answer remains with its author under the platform’s terms. Observation paraphrased. [Is there a way to have villagers build blueprints faster?](https://gamefaqs.gamespot.com/switch/215336-dragon-quest-builders-2/answers/558198-is-there-a-way-to-have-villagers-build-blueprints-faster)
+
+### C07
+
+**Published third-party observation.** The same Switch answer reports ordinary work pausing on departure and describes one special story stage completing on return.
+
+See the second paragraph of lilisaur’s accepted answer for the reported pause and named story exception. The report leaves off-island simulation, save/reload behavior and stage implementation open.
+
+- **lilisaur.** Exact date unavailable. Site displays a relative age. Accessed 2026-12-10. Dragon Quest Builders 2. Switch Q&A. Exact game version unstated. Original answer remains with its author under the platform’s terms. Observation paraphrased. [Is there a way to have villagers build blueprints faster?](https://gamefaqs.gamespot.com/switch/215336-dragon-quest-builders-2/answers/558198-is-there-a-way-to-have-villagers-build-blueprints-faster)
+
+### C08
+
+**Published third-party observation.** The review reports that residents can farm and that residents cook when ingredients are put in a kitchen chest.
+
+Separate activities. The review does not show generic production of missing blueprint items, stock sharing or priority.
+
+- **Yvonne van Geloven with ChamZen, LadiesGamers.** 2019-08-20. Accessed 2026-12-10. Dragon Quest Builders 2. Switch. Exact game version unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [Review Dragon Quest Builders 2 (Switch)](https://ladiesgamers.com/review-dragon-quest-builders-2-switch/)
+
+### F01
+
+**Published third-party observation.** At TGS 2018, removing a barrier from a water source made water fall over a cliff and spread over the lower terrain.
+
+See the paragraph under 滝を作れる (Creating a waterfall). Its description says the water spreads according to the terrain below. The finding comes from the reporter’s written description. Source removal, the exact update sequence and cost remain open.
+
+- **目白黒, GAME Watch.** 2018-09-23. Accessed 2026-12-10. Dragon Quest Builders 2. TGS 2018 pre-release gameplay demonstration covering PS4/Switch. Machine for the waterfall segment and exact build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [「ドラゴンクエストビルダーズ2」、マルチが楽しくなる「トロッコ」などを公開](https://game.watch.impress.co.jp/docs/news/1144528.html)
+
+### F02
+
+**Published third-party observation.** The Dengeki PlayStation feature describes diving and swimming vertically up a waterfall.
+
+Supported as reported player behavior. There is no evidence here for how movement samples a fluid volume.
+
+- **電撃PS編集部, PlayStation.Blog.** 2018-12-14. Page also displays 2020-04-14. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese PS4 pre-release coverage. Exact game build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [『ドラゴンクエストビルダーズ２』の進化とは？ 快適で多彩な遊びが待っている〖特集第2回／電撃PS〗](https://blog.ja.playstation.com/2018/12/14/20181214-dqbuilders2/)
+
+### F03
+
+**Public developer statement.** In Gematsu’s report on a Weekly Famitsu interview, the developers discuss requests for water from higher places and for higher building, and describe choosing platforms to reduce hardware limitations for the sequel.
+
+A secondary report of developer statements. The stated goals provide context. The report establishes neither particular memory savings nor the live fluid implementation.
+
+- **Sal Romano, Gematsu, reporting Noriyoshi Fujimoto and Kazuya Niinou’s Weekly Famitsu interview.** 2018-02-27. Date of the original Weekly Famitsu issue unspecified in the report. Accessed 2026-12-10. Dragon Quest Builders 2. PS4 and Switch in development. Exact game build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [Dragon Quest Builders 2 developers discuss multiplayer, production status](https://www.gematsu.com/2018/02/dragon-quest-builders-2-developers-discuss-multiplayer-production-status)
+
+### F04
+
+**Published third-party technical research.** The Steam-targeted Hermit’s Heresy sources describe a full saved chunk as 32 × 32 × 96 ordinary two-byte voxel entries and a stage directory that can omit horizontal chunk slots. The DQB2 stage editor separately generates layers of the same dimensions and entry width.
+
+Evidence for full saved chunks. It does not establish the runtime storage, maximum buildable height, special sections or any loaded allocation.
+
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors.** Pinned revision dated 2026-10-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam-targeted save tooling. Exact game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy, chunk reader](https://github.com/default-kramer/HermitsHeresy/blob/442da7ef0819260bf1dc6d0cc75b5f98246a2d81/hermits-heresy/hermits-heresy/chunk.rkt)
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors, with the directory contribution credited to Sapphire645.** Pinned revision dated 2026-10-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam-targeted save tooling. Exact game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy, stage reader](https://github.com/default-kramer/HermitsHeresy/blob/442da7ef0819260bf1dc6d0cc75b5f98246a2d81/hermits-heresy/hermits-heresy/stage.rkt)
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors.** Page date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Documentation explicitly targets Steam. Exact game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy: DQB2 Power Tools](https://docs.racket-lang.org/hermits-heresy/index.html)
+- **turtle-insect (亀虫).** Pinned revision dated 2026-12-04. Accessed 2026-12-10. Dragon Quest Builders 2. Public stage editor. Platform and exact game build are unstated in this source file. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [DQB2 save editor, stage map generator](https://github.com/turtle-insect/DQB2/blob/e3099978a03ce05e933d45121177456deedee105/STGDAT/MapGenerator.cs)
+
+### F05
+
+**Published third-party technical research.** The documented ordinary saved voxel entries include liquid families distinguished by full, surface and shallow labels in the public mapping.
+
+Hermit’s Heresy credits the DQB2ChunkEditorPlus table. Public names are interpretations of saved values, with no established runtime source or transient state.
+
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors.** Pinned revision dated 2026-10-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam-targeted save tooling. Exact game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy, block definitions](https://github.com/default-kramer/HermitsHeresy/blob/442da7ef0819260bf1dc6d0cc75b5f98246a2d81/hermits-heresy/hermits-heresy/blockdata/blockdef-raw.rkt)
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors.** Pinned revision dated 2026-10-03. Accessed 2026-12-10. Dragon Quest Builders 2. Source attribution for Steam-targeted tooling. Game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy, block definition sources](https://github.com/default-kramer/HermitsHeresy/blob/442da7ef0819260bf1dc6d0cc75b5f98246a2d81/hermits-heresy/hermits-heresy/blockdata/readme.txt)
+- **Sapphire645 (MiyT645), building on Mugafo’s DQB2ChunkEditor.** Pinned revision dated 2025-04-11. Accessed 2026-12-10. Dragon Quest Builders 2. Public editor data. Platform and exact game build unstated in this source file. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [DQB2ChunkEditorPlus, tile labels](https://github.com/Sapphire645/DQB2ChunkEditorPlus/blob/6f0e105b6a67f3c75144482d7fa9cc9cd8fd7b57/src/Data/Tiles.json)
+
+### F06
+
+**Independent calculation.** A full uncompressed chunk of those entries uses 196,608 bytes (192 KiB). Within that fixed-size byte array, changing an existing voxel word to a liquid word adds zero payload bytes.
+
+Calculated from F04’s dimensions and width. This excludes auxiliary data, temporary work, headers and compression.
+
+- **Ryan Kramer (default-kramer) and Hermit’s Heresy contributors.** Pinned revision dated 2026-10-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam-targeted save tooling. Exact game build unstated. Project repository lists GPL-3.0. Format findings described in original words. No code, data tables or assets reproduced or relicensed. [Hermit’s Heresy, chunk reader](https://github.com/default-kramer/HermitsHeresy/blob/442da7ef0819260bf1dc6d0cc75b5f98246a2d81/hermits-heresy/hermits-heresy/chunk.rkt)
+
+## Autonomous agriculture
+
+### A01
+
+**Officially documented gameplay.** The PS4 preview shows a scarecrow on healthy soil directing resident tilling, with the player planting and residents watering. Nintendo’s Switch listing describes villagers tending and harvesting ready crops while the player is away adventuring.
+
+The preview illustrates the division of work. The Switch listing describes what is possible, without unlock, range or scheduler details.
+
+- **PS Blogスタッフ (PlayStation Blog staff).** 2018-10-02. Page also displays 2020-04-14. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese PS4 preview. Exact build unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [住人との共同作業！ 『ドラゴンクエストビルダーズ２　破壊神シドーとからっぽの島』で大農園をつくろう！](https://blog.ja.playstation.com/2018/10/02/20181002-dqbuilders2/)
+- **Nintendo UK.** Listing date unstated. Lists 2019-07-12 release. Accessed 2026-12-10. Dragon Quest Builders 2. Nintendo Switch. Exact game build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [DRAGON QUEST BUILDERS 2](https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DRAGON-QUEST-BUILDERS-2-1514364.html)
+
+### A02
+
+**Published third-party observation.** The farming guide distinguishes reclaiming barren ground with the worm helper from farmers tilling usable soil around a scarecrow inside a base.
+
+Soil reclamation and tilling are separate visible jobs. This does not establish exact field registration or boundary rules.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+- **攻略大百科.** Published 2018-12-20, updated 2019-02-10 (Japan time). Accessed 2026-12-10. Dragon Quest Builders 2. Japanese campaign guide. Specific console and game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [【ドラクエビルダーズ2】攻略チャート3：モンゾーラ島【DQB2】](https://gamepedia.jp/dqb2/archives/928)
+
+### A03
+
+**Published third-party observation.** The Furrowfield walkthrough describes receiving starter seeds, collecting another crop’s seeds through a quest and planting by hand. Later Furrowfield progression enables resident sowing. The farming guide reports that at base level 3 farmers take matching seeds from a nearby chest for the crop selected at the scarecrow, provided the plot is suitable.
+
+The level refers to the described story location, and later policy elsewhere remains unmeasured. A crop choice alone does not supply seeds.
+
+- **攻略大百科.** Published 2018-12-20, updated 2019-02-10 (Japan time). Accessed 2026-12-10. Dragon Quest Builders 2. Japanese campaign guide. Specific console and game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [【ドラクエビルダーズ2】攻略チャート3：モンゾーラ島【DQB2】](https://gamepedia.jp/dqb2/archives/928)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+
+### A04
+
+**Published third-party observation.** The farming guide describes resident watering from a water spot, rain on exposed plots, and passive watering of immediately adjacent plots from a lowered channel. Submerged crops have separate conditions, and some crops require support stakes.
+
+Examples of visible environmental conditions. Exact task eligibility, update order, cross-platform rules and geometry limits remain open.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+- **攻略大百科.** Published 2018-12-20, updated 2019-02-10 (Japan time). Accessed 2026-12-10. Dragon Quest Builders 2. Japanese campaign guide. Specific console and game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [【ドラクエビルダーズ2】攻略チャート3：モンゾーラ島【DQB2】](https://gamepedia.jp/dqb2/archives/928)
+
+### A05
+
+**Published third-party observation.** The farming guide describes planted, watered crops growing over time, with growth rates varying by crop and fertilizer speeding growth.
+
+No clock interval, persistence or simulation formula was established by the guide.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+
+### A06
+
+**Published third-party observation.** The guides associate resident harvest and delivery to storage with the first crop-diversity objective. Prenoca describes growing five different crop kinds to maturity on the Isle of Awakening for this objective.
+
+Planting and watering can be available before delegated harvesting. Prenoca identifies its own evidence as a source comparison. No internal completion predicate is established.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+- **プレノカ (Prenoca).** Publication date unstated. Page records evidence review on 2026-10-11. Accessed 2026-12-10. Dragon Quest Builders 2. PS4 and Switch main game, exact build unstated. Guide explicitly marks its account as checked against sources and untested on hardware. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [ビルダーズ2 畑を自動化する方法｜タネの補充と住人が収穫しない原因](https://prenoca.com/games/dragon-quest-builders-2/guides/dqb2-first-farming-auto-harvest/)
+
+### A07
+
+**Published third-party observation.** The guide’s cabbage example leaves the seed in the ground after ordinary harvest so the crop can grow again, with occasional seed loss reported for player harvest. Its general farming page reports seed retention with resident harvest and pulling up the seed with the player’s hammer.
+
+Keep this to the documented examples. Seed retention can account for regrowth without assuming repeated sowing jobs or guaranteeing retention for every crop and version.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese Furrowfield guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [待ち遠しいですね！](https://cour89.com/dqb2/chart/01/004.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [農業の進め方](https://cour89.com/dqb2/tips/farming.php)
+
+### A08
+
+**Published third-party observation.** 攻略大百科 reports recruited Killing Machine family residents performing farm work in their home area and applying some operations over a 3 × 3 area. The guide describes one seed supplying multiple plantings in its example and notes a patch-dependent case for staked crops.
+
+Treat the footprint and seed behavior as the guide’s observed example. It does not establish a universal multiplier or scheduler priority.
+
+- **攻略大百科.** 2019-05-03. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Exact platform and build unstated. Notes a change after an unnamed update. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [【ドラクエビルダーズ2】キラーマシンで農作物の種を増やす方法【DQB2】](https://gamepedia.jp/dqb2/archives/42541)
+
+### A09
+
+**Published third-party observation.** The Furrowfield kitchen guide describes residents using ingredients put in the cooking room’s chest and delivering food into storage. Its example requires foods the player has made before.
+
+Cooking has its own facility and input contract. Field output elsewhere is not established as automatically routed to that kitchen.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese campaign guide. Platform and game version unstated. Publisher and contributors retain their rights. Facts paraphrased. No prose, images or data tables reused. [料理部屋を作ってください！](https://cour89.com/dqb2/chart/01/211.php)
+- **Yvonne van Geloven with ChamZen, LadiesGamers.** 2019-08-20. Accessed 2026-12-10. Dragon Quest Builders 2. Switch. Exact game version unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [Review Dragon Quest Builders 2 (Switch)](https://ladiesgamers.com/review-dragon-quest-builders-2-switch/)
+
+### A10
+
+**Published third-party observation.** Two GameFAQs contributors report situations where farmers’ delivery went to nearby chests, including a kitchen chest when suitably placed. One contributor reports resident interruption diverting carried crops to other storage.
+
+Manually reviewed the public discussion. This is evidence of reported routing outcomes, not a guaranteed nearest-chest rule, a measured delivery percentage or a general chest-to-chest transport mechanism.
+
+- **EricDent1 and lilisaur, GameFAQs.** Exact posting dates unavailable in the reviewed page, which displays relative ages. Accessed 2026-12-10. Dragon Quest Builders 2. Nintendo Switch board. Individual client and game build unstated. Contributors retain rights under the platform terms. Observation paraphrased. [Do I have to refill a chest?](https://gamefaqs.gamespot.com/boards/215336-dragon-quest-builders-2/80255569)
