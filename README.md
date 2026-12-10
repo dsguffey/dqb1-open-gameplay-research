@@ -79,3 +79,5 @@ The reference is **Dragon Quest Builders 1, Steam PC, App ID 2436570, build 2026
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation, set research priorities and evidence requirements, and evaluated architecture and design alternatives. AI-assisted work included investigation, automation, verification, interpretation and drafting.
 
 This independent educational project has no affiliation with or endorsement from Square Enix or Valve. Original material is available under CC BY 4.0 to the extent of the project’s rights. [Attribution and voluntary in-game credit](ATTRIBUTION.md) · [License](LICENSE) · [Instructions for coding agents](AGENTS.md)
+
+[Research acknowledgments](handbook/research-acknowledgments.md)

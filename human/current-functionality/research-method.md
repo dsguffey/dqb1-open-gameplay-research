@@ -4,6 +4,8 @@ The handbook uses Dragon Quest Builders 1, Steam PC, App ID 2436570, build 20265
 
 We matched managed metadata to native entry points, inspected selected CPU instructions and caller relationships, and cross-checked relevant values against shipped configuration. Method names suggest where to look. A behavior claim depends on the relevant control flow, data layout, or asset rule. Shared engine bodies and inferred state names require caller context. The project keeps a build-specific evidence record. This handbook presents independently authored explanations and conceptual diagrams. The investigation was static and the game remained closed.
 
+**Perfare’s Il2CppDumper** and **Sam Byass’s Cpp2IL** supplied metadata and address mappings. The **Ghidra team at the National Security Agency** supplied the native analysis framework. **ICSharpCode’s ILSpy** helped distinguish generated placeholders from evidence of behavior. **Rudolf Kolbe’s UnityPy** supported the shipped-configuration checks. [Il2CppDumper](https://github.com/Perfare/Il2CppDumper) · [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL) · [Ghidra](https://github.com/NationalSecurityAgency/ghidra) · [ILSpy](https://github.com/icsharpcode/ILSpy) · [UnityPy](https://github.com/K0lb3/UnityPy) · [Research acknowledgments](../../handbook/research-acknowledgments.md)
+
 ## Evidence labels
 
 | Label | How to read it |
