@@ -1,8 +1,8 @@
 # DQB1 Open Gameplay Research
 
-## Gameplay Engineering Handbook
+## The Gameplay Engineering Handbook
 
-Build settlements where a room can give a resident a job, a blueprint can advance a quest, and construction decisions matter after the player remodels. This independent handbook studies the engineering behind those systems in Dragon Quest Builders 1. It is for game developers building editable worlds and for teams using coding agents to design, implement or review comparable gameplay.
+Build settlements where a room gives an autonomous resident something to do, a blueprint can advance a quest, and remodeling changes what the town can do while preserving earned progress. This independent handbook studies how Dragon Quest Builders 1 makes those systems work in an editable world. It is for game developers and teams using coding agents to design, implement or review comparable gameplay.
 
 - **Understand the design.** Follow a room from its first door to resident activity, production and progression. [Start the Human case studies](human/README.md)
 - **Implement with a coding agent.** Choose a service contract, give the agent the relevant dependencies, and verify an original implementation with acceptance scenarios. [Start the AI implementation guide](ai/README.md) · [Copyable prompts](ai/prompt-examples.md)
@@ -12,21 +12,23 @@ Build settlements where a room can give a resident a job, a blueprint can advanc
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-## New in v0.9 · Living Settlements
+## How the systems fit
 
-A fixture placed across a grid seam can still be one object. A broken wall can change both a route and a room's functions. A low opening can start a flood that changes a crop's next growth check. These chapters follow the world and the services that react to its edits. [Construction placement](human/current-functionality/construction-placement/README.md) · [Settlement defense](human/current-functionality/settlement-defense/README.md) · [Crop growth](human/current-functionality/agriculture/README.md) · [Inland fluid](human/current-functionality/dynamic-environment/README.md)
+- **Functional construction.** Recognize rooms and blueprints after edits, give nearby objects gameplay meaning, and turn a live building condition into a lasting quest accomplishment. [Room recognition](human/current-functionality/room-management/README.md) · [Construction-aware quests](human/current-functionality/construction-objectives/README.md)
+- **Intelligent settlements.** Give residents reasons to choose a workspace, navigate to it, abandon invalid work, and deliver output. Let facilities matter without requiring the player to assign every task. [Resident behavior](human/current-functionality/npc-lifecycle/README.md) · [Autonomous production](human/current-functionality/autonomous-production/README.md) · [Settlement progression](human/current-functionality/settlement-progression/README.md)
+- **Resource-conscious simulation.** Keep mapped world state available outside the camera, budget deferred work, and let a broken wall or opened channel affect the systems that depend on it. [World residency](human/current-functionality/world-residency/README.md) · [Settlement defense](human/current-functionality/settlement-defense/README.md) · [Inland fluid](human/current-functionality/dynamic-environment/README.md)
 
-An original headless workshop built from the public v0.8 handbook exercised recognition, movement, production, quest progression and reload. Use the case study to see what ran, then follow the same room, fixture, attempt, order and quest through the integration trace. [Implementation case study](handbook/workshop-implementation.md) · [Integration event trace](handbook/integration-event-trace.md) · [What's new in v0.9](human/current-functionality/living-settlements-release.md)
+## Build and verify
 
-## v0.8 · Developer and AI Implementation Toolkit
+The AI handoffs specify state, ownership, update ordering, failure paths, and independent design choices. The room-recognition pilot supplies a versioned contract, original pseudocode, and synthetic inputs with expected results. [Room-recognition pilot](ai/potential-improvements/room-management/pilot/README.md) · [Coding-agent examples](ai/prompt-examples.md)
 
-Use the architecture map to see which services exchange state, then use the reading guides to find the mechanism or contract you need. The glossary and unresolved-question register show where the reference evidence ends and an independent implementation choice begins.
+An original headless workshop built from the public v0.8 handbook ran recognition, route replanning, partial production delivery, quest report-back, and reload checks against synthetic data. The case study records what ran and where its results apply. The DQB1 gameplay findings come from static investigation. [Executed implementation case study](handbook/workshop-implementation.md) · [Integration event trace](handbook/integration-event-trace.md)
 
-The room-recognition pilot pairs a versioned JSON contract with original pseudocode and synthetic expected results. The coding-agent examples turn the handbook into bounded tasks for implementing or reviewing rooms, resident activities and construction-aware progression.
+## v1.0 and earlier releases
 
-[What's new in v0.8](human/current-functionality/toolkit-release.md) · [Room-recognition pilot](ai/potential-improvements/room-management/pilot/README.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
+v1.0 completes the primary DQB1 research program. It restores implementation details from the coverage audit, expands defense and environmental simulation, and documents the costs and alternatives of the shallow fluid design. The unresolved-question register records where further evidence is needed. [v1.0 release notes](human/current-functionality/handbook-v1-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Unresolved questions](handbook/unresolved-questions.md)
 
-Earlier releases cover [gameplay discovery and sandbox settlements](human/current-functionality/gameplay-discovery-release.md), [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
+Earlier releases cover [editable settlements and the workshop implementation](human/current-functionality/living-settlements-release.md), [the Developer and AI Implementation Toolkit](human/current-functionality/toolkit-release.md), [gameplay discovery and sandbox settlements](human/current-functionality/gameplay-discovery-release.md), [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
 
 ## Human handbook
 

@@ -1,8 +1,8 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.9**
+**Illustrated research highlights · Updated in v1.0**
 
-An object can fit by shape and still fail because it lacks support. A wave can use the geometry the player built and send a broken wall through normal room invalidation. Two shallow world layers give inland water enough room to spread and affect a crop without a continuous fluid simulation. [Placement](construction-placement/README.md) · [Defense](settlement-defense/README.md) · [Crop growth](agriculture/README.md) · [Flooding](dynamic-environment/README.md)
+A room can give a resident something to do. A blueprint can fulfill an authored requirement. Later, a broken wall can change a route and withdraw a room's function while earned quest progress persists. The handbook follows those decisions through an editable world and explains the state each system owns. [Room management](room-management/README.md) · [Residents](npc-lifecycle/README.md) · [Construction-aware quests](construction-objectives/README.md) · [Defense](settlement-defense/README.md)
 
 An original headless workshop exercised the public v0.8 handbook through recognition, an interrupted route, production, a quest and reload. The case study records the executed checks, and the shared event trace connects the identities that pass between services. [Implementation case study](../../handbook/workshop-implementation.md) · [Shared event trace](../../handbook/integration-event-trace.md)
 
@@ -84,6 +84,18 @@ The representative reset retires selected rooms, relocates eligible live actors,
 **Inferred rationale.** Keeping compact gameplay backing for a bounded stage makes offscreen queries simpler. A separate render budget keeps presentation work near the camera. In-place replacement reuses the backing and places more responsibility on scheduler order and reader behavior.
 
 **Unresolved.** Exact player-visible latency, physical contacts during reconstruction, the fate of individual interrupted tasks, and the behavior of all distant or unavailable actors remain open.
+
+## What fortifications can change during a wave
+
+The traced campaign phase samples terrain around a battle center for individual enemies. The encounter system also supports indoor spawning, with its own clearance and room checks. After spawning, ordinary movement handles jumping and timed detours. An individual wave spawn can grant separate permission to damage terrain on contact. Collision and protection rules still decide whether the obstacle breaks. Floor traps use local contact and actor eligibility. A broken wall goes through normal world edits and room invalidation. [Defense case study](settlement-defense/README.md) · [Spawning, contact and recovery handoff](../../ai/current-functionality/settlement-defense/README.md)
+
+**Unresolved.** Static evidence establishes the permissions and callbacks. The precise live sequence of a breach, detour, trap and room change, and whether a resident resumes the exact interrupted task, remain open.
+
+## How a shallow flood fits a simulation budget
+
+An eligible edit can queue a flood across mapped grid seams. That work survives saves in pending order. The inland queue holds 511 requests and processes up to 16 starting requests per eligible update. Duplicate requests can use slots, and a full queue rejects new ones. A worker can still check the second height when the first destination fails. Crop growth and filtration read committed water through separate gameplay rules. [Inland flooding and corrected diagram](dynamic-environment/README.md)
+
+Two packed inland planes use about 0.68 MiB across the 700-slot backing. A hypothetical 64-layer overlay of the same type would use 21.88 MiB. The fixed render scans and vertex format would also need attention. Those payload calculations leave actual performance and the developers’ original tradeoff unresolved. [Storage, persistence and rendering analysis](../../ai/current-functionality/dynamic-environment/fluid-architecture.md)
 
 ## Independent design options
 
