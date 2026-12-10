@@ -1,12 +1,14 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v1.0**
+**Illustrated research highlights · Updated in v1.1**
 
 A room can give a resident something to do. A blueprint can fulfill an authored requirement. Later, a broken wall can change a route and withdraw a room's function while earned quest progress persists. The handbook follows those decisions through an editable world and explains the state each system owns. [Room management](room-management/README.md) · [Residents](npc-lifecycle/README.md) · [Construction-aware quests](construction-objectives/README.md) · [Defense](settlement-defense/README.md)
 
 An original headless workshop exercised the public v0.8 handbook through recognition, an interrupted route, production, a quest and reload. The case study records the executed checks, and the shared event trace connects the identities that pass between services. [Implementation case study](../../handbook/workshop-implementation.md) · [Shared event trace](../../handbook/integration-event-trace.md)
 
-The v0.8 toolkit makes the existing research easier to navigate and verify. Start with the Human guide for a case study, or use the AI guide and prompts to scope a service or review. The architecture map and glossary connect terms across systems, while the unresolved-question register identifies where a new implementation can make its own choices. [Human guide](../README.md) · [AI guide](../../ai/README.md) · [Architecture map](../../handbook/architecture.md) · [Glossary](../../handbook/glossary.md) · [Unresolved questions](../../handbook/unresolved-questions.md)
+Use **Gameplay Design Insights** to understand what players experience and why the design decisions matter. Use **AI-Ready Technical Specifications** and the prompts to scope a service or review. The architecture map and glossary connect terms across systems, while the unresolved-question register identifies where a new implementation can make its own choices. [Gameplay Design Insights](../README.md) · [AI-Ready Technical Specifications](../../ai/README.md) · [Architecture map](../../handbook/architecture.md) · [Glossary](../../handbook/glossary.md) · [Unresolved questions](../../handbook/unresolved-questions.md)
+
+v1.1 adds **DQB2 — Gameplay Evolution**. Its two comparisons ask how a settlement can take on a blueprint as shared work and how water changes when a build extends across multiple elevations. The comparisons use public claim-level annotations. The original construction specification defines how to assign work, account for stock and respond to player edits. [Gameplay Evolution](../../comparative/README.md) · [DQB2 source notes](../../comparative/sources.md) · [Construction logistics design](../../ai/potential-improvements/blueprint-logistics/README.md)
 
 The room-recognition pilot pairs original pseudocode with versioned inputs and expected outputs. It labels static derivations and proposed behavior separately. The schema and fixture consistency checks ran on original synthetic data. [Pilot and corner illustrations](../../ai/potential-improvements/room-management/pilot/README.md) · [Coding-agent prompts](../../ai/prompt-examples.md)
 

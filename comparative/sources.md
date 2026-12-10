@@ -48,7 +48,7 @@ One attributed report. An update to visible totals does not establish internal e
 
 **Published third-party observation.** A Switch community answer reports that assigning additional residents can increase available help and that daily needs interrupt time spent building.
 
-One attributed report. No exact eligibility list, timing, throughput or order is established.
+One attributed report. See lilisaur’s first paragraph under Accepted Answer. No exact eligibility list, timing, throughput or order is established.
 
 - **lilisaur.** Exact date unavailable. Site displays a relative age. Accessed 2026-12-10. Dragon Quest Builders 2. Switch Q&A. Exact game version unstated. Original answer remains with its author under the platform’s terms. Observation paraphrased. [Is there a way to have villagers build blueprints faster?](https://gamefaqs.gamespot.com/switch/215336-dragon-quest-builders-2/answers/558198-is-there-a-way-to-have-villagers-build-blueprints-faster)
 
@@ -56,7 +56,7 @@ One attributed report. No exact eligibility list, timing, throughput or order is
 
 **Published third-party observation.** The same Switch answer reports ordinary work pausing on departure and describes one special story stage completing on return.
 
-Do not generalize from these reports to off-island simulation, save/reload behavior or stage implementation.
+See the second paragraph of lilisaur’s accepted answer for the reported pause and named story exception. The report leaves off-island simulation, save/reload behavior and stage implementation open.
 
 - **lilisaur.** Exact date unavailable. Site displays a relative age. Accessed 2026-12-10. Dragon Quest Builders 2. Switch Q&A. Exact game version unstated. Original answer remains with its author under the platform’s terms. Observation paraphrased. [Is there a way to have villagers build blueprints faster?](https://gamefaqs.gamespot.com/switch/215336-dragon-quest-builders-2/answers/558198-is-there-a-way-to-have-villagers-build-blueprints-faster)
 
@@ -72,7 +72,7 @@ Separate activities. The review does not show generic production of missing blue
 
 **Published third-party observation.** At TGS 2018, removing a barrier from a water source made water fall over a cliff and spread over the lower terrain.
 
-Reporter’s description of the public demonstration. Source removal, exact water update sequence and cost remain open.
+See the paragraph under 滝を作れる (Creating a waterfall). Its description says the water spreads according to the terrain below. The finding comes from the reporter’s written description. Source removal, the exact update sequence and cost remain open.
 
 - **目白黒, GAME Watch.** 2018-09-23. Accessed 2026-12-10. Dragon Quest Builders 2. TGS 2018 pre-release gameplay demonstration covering PS4/Switch. Machine for the waterfall segment and exact build unstated. Rights retained by the publisher and contributors. Facts paraphrased. No text, imagery or footage reproduced. [「ドラゴンクエストビルダーズ2」、マルチが楽しくなる「トロッコ」などを公開](https://game.watch.impress.co.jp/docs/news/1144528.html)
 

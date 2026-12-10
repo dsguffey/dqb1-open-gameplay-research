@@ -4,6 +4,8 @@
 
 Build settlements where a room gives an autonomous resident something to do, a blueprint can advance a quest, and remodeling changes what the town can do while preserving earned progress. This independent handbook studies how Dragon Quest Builders 1 makes those systems work in an editable world. It is for game developers and teams using coding agents to design, implement or review comparable gameplay.
 
+**DQB1 — Current Functionality** traces systems through static analysis of Steam PC build 20265588. **DQB2 — Gameplay Evolution** draws on publisher documentation, attributed gameplay reports and public save-format research. **Potential Improvements** contains original designs and proposed verification scenarios. [Research method](human/current-functionality/research-method.md) · [DQB2 source notes](comparative/sources.md)
+
 - **Understand the design.** Follow a room from its first door to resident activity, production and progression. [Gameplay Design Insights](human/README.md)
 - **Implement with a coding agent.** Choose a service contract, give the agent the relevant dependencies, and verify an original implementation with acceptance scenarios. [AI-Ready Technical Specifications](ai/README.md) · [Copyable prompts](ai/prompt-examples.md)
 - **Explore a system.** See how world edits, rooms, residents, quests, persistence and presentation connect. [Architecture map](handbook/architecture.md) · [DQB2 — Gameplay Evolution](comparative/README.md)
@@ -23,6 +25,10 @@ Build settlements where a room gives an autonomous resident something to do, a b
 The AI handoffs specify state, ownership, update ordering, failure paths, and independent design choices. The room-recognition pilot supplies a versioned contract, original pseudocode, and synthetic inputs with expected results. [Room-recognition pilot](ai/potential-improvements/room-management/pilot/README.md) · [Coding-agent examples](ai/prompt-examples.md)
 
 An original headless workshop built from the public v0.8 handbook ran recognition, route replanning, partial production delivery, quest report-back, and reload checks against synthetic data. The case study records what ran and where its results apply. The DQB1 gameplay findings come from static investigation. [Executed implementation case study](handbook/workshop-implementation.md) · [Integration event trace](handbook/integration-event-trace.md)
+
+## v1.1 — Gameplay Evolution
+
+The new DQB2 section compares two engineering problems across the games. One concerns how residents take on a construction project. The other concerns how taller fluid features change the needs of world storage and gameplay. The separately labeled construction specification puts those lessons to work in an original design. [v1.1 release notes](human/current-functionality/gameplay-evolution-release.md) · [DQB2 — Gameplay Evolution](comparative/README.md) · [Construction logistics specification](ai/potential-improvements/blueprint-logistics/README.md)
 
 ## v1.0 and earlier releases
 
