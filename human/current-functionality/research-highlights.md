@@ -1,6 +1,10 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v0.7**
+**Illustrated research highlights · Updated in v0.8**
+
+The v0.8 toolkit makes the existing research easier to navigate and verify. Start with the Human guide for a case study, or use the AI guide and prompts to scope a service or review. The architecture map and glossary connect terms across systems, while the unresolved-question register identifies where a new implementation can make its own choices. [Human guide](../README.md) · [AI guide](../../ai/README.md) · [Architecture map](../../handbook/architecture.md) · [Glossary](../../handbook/glossary.md) · [Unresolved questions](../../handbook/unresolved-questions.md)
+
+The room-recognition pilot pairs original pseudocode with versioned inputs and expected outputs. It labels static derivations and proposed behavior separately. The schema and fixture consistency checks ran on original synthetic data. [Pilot and corner illustrations](../../ai/potential-improvements/room-management/pilot/README.md) · [Coding-agent prompts](../../ai/prompt-examples.md)
 
 A player moves a chair. The room may receive a different classification, an NPC may be on its way there, and the HUD may still show the previous result. Walk away from the workshop and the surrounding terrain can disappear from view while collision remains available. Reset the area and the terrain itself changes. Those three events ask different things of the settlement simulation. A finished blueprint adds another question. Which accomplishment should the game remember after the player takes the build apart?
 

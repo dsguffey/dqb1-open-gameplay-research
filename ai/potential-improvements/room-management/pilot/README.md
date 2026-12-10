@@ -74,6 +74,14 @@ For a reference-subset input, `?` is outside the supported domain and fails inpu
 
 Each JSON expectation carries its own evidence label. **Independently executed verification** is reserved for results that identify the implementation and check that actually ran. Syntax, schema and semantic fixture checks are separate from gameplay execution. None of these fixtures was run against the reference game.
 
+### What a diagonal corner changes
+
+| Eight-neighbor traversal from the recovered rule | Four-neighbor traversal in the proposed design |
+| --- | --- |
+| [![An arrow crosses the southeast corner from an interior cell to the outside cell. The orthogonal columns between them are walls.](figures/corner-eight-neighbors.svg)](figures/corner-eight-neighbors.svg) | [![A slash marks the blocked diagonal at the southeast corner. The two cardinal directions from the interior cell lead to walls.](figures/corner-four-neighbors.svg)](figures/corner-four-neighbors.svg) |
+
+*Original conceptual diagrams of the same corner. The door and other fixture inputs are omitted. Under the recovered rule, only the destination of the diagonal step is tested for wall qualification. Under the proposed four-neighbor rule, that step is outside the allowed neighbor set.*
+
 ## Minimum viable implementation
 
 | Level | Work to do |

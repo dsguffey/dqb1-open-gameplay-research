@@ -12,15 +12,15 @@ Build settlements where a room can give a resident a job, a blueprint can advanc
 
 *AI-generated conceptual scene of a fictional voxel settlement. It illustrates the setting for the case study.*
 
-## New in v0.7 · Gameplay Discovery and Sandbox Settlements
+## New in v0.8 · Developer and AI Implementation Toolkit
 
-A first pickup or crafted output can complete the historical ingredients that teach a recipe. The player can explore, experiment and learn several new patterns from one item. Saved knowledge persists while current materials and station access determine what can be made today.
+Use the architecture map to see which services exchange state, then use the reading guides to find the mechanism or contract you need. The glossary and unresolved-question register show where the reference evidence ends and an independent implementation choice begins.
 
-Terra Incognita, the sandbox mode, keeps functional rooms and autonomous work while disabling campaign town advancement. Residents can arrive after in-game days pass and a recruitment opportunity opens. Campaign clears expand the roster. A workshop can give residents useful work even when the ordinary room title stays hidden.
+The room-recognition pilot pairs a versioned JSON contract with original pseudocode and synthetic expected results. The coding-agent examples turn the handbook into bounded tasks for implementing or reviewing rooms, resident activities and construction-aware progression.
 
-[What's new in v0.7](human/current-functionality/gameplay-discovery-release.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
+[What's new in v0.8](human/current-functionality/toolkit-release.md) · [Room-recognition pilot](ai/potential-improvements/room-management/pilot/README.md) · [Illustrated research highlights](human/current-functionality/research-highlights.md) · [Research method](human/current-functionality/research-method.md)
 
-Earlier releases cover [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
+Earlier releases cover [gameplay discovery and sandbox settlements](human/current-functionality/gameplay-discovery-release.md), [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
 
 ## Human handbook
 
