@@ -7,18 +7,28 @@ Take out a low barrier beside an existing pool. At the moment of the edit, the g
 ```mermaid
 flowchart TD
     accTitle: How one flood candidate is processed
-    accDescr: A terrain edit or source queues a candidate. Each candidate is checked against current world state. An eligible cell is written and can queue neighbors. An ineligible cell is skipped.
+    accDescr: A terrain edit or source queues a candidate. The primary destination is written or skipped. Both paths test the other supported height separately. Each write can queue nearby candidates.
     edit["Terrain edit or source"] --> queue["Queue candidate"]
     queue --> check["Check current cell"]
     check -->|Eligible| fill["Write fluid"]
-    check -->|Blocked| discard["Skip cell"]
-    fill --> neighbors["Queue eligible neighbors"]
+    check -->|Ineligible| discard["Skip primary cell"]
+    fill --> firstNeighbors["Queue primary neighbors"]
+    firstNeighbors --> alternate["Check alternate height"]
+    discard --> alternate
+    alternate -->|Eligible| fillOther["Write and queue neighbors"]
+    alternate -->|Ineligible| keep["Leave alternate cell unchanged"]
 ```
 
-An edit or a source queues a cell. The simulator tests each destination, writes eligible fluid and schedules nearby candidates. It also probes the other supported height. Crop growth reads the resulting world state. Pending fluid work can also survive saving, alongside the fluid cells that were already written.
+After checking the primary destination, the simulator probes the other supported height whether it wrote the first cell or skipped it. Each write can queue neighbors. Crop growth reads the resulting world state. Pending fluid work can also survive saving, alongside the fluid cells that were already written.
+
+## How the same water can support different actions
+
+A crop reads water at its own cell on an eligible day. A collection action can read ordinary water and then check whether a filtration fixture covers the point where the player collected it. The fixture can change what goes into inventory while leaving the common pool unchanged. A room review uses terrain and placed objects through its own sampling rules.
+
+The live flood queue can hold 511 pending requests. If it fills, an incoming request can be lost. A queued duplicate can also take time even after its primary cell is filled. These choices bound the worker's load. A different game might preserve all promised updates by deduplicating pending cells and rescanning the affected area when pressure falls.
 
 **Inferred rationale.** Restricting the fill to the layers players can use for pools and crops concentrates the simulation cost where it has gameplay value. A player can change the world around a pool without making every surface stream an active simulation. The resulting tradeoff is that drainage, volume and steep waterfalls need separate rules if an original game promises them.
 
-**Unresolved.** The trace does not establish all source types, full draining behavior, navigation changes for each fluid, or a direct room recipe subscriber to every fluid update. [Technical handoff](../../../ai/current-functionality/dynamic-environment/README.md) · [Independent fluid design](../../../ai/potential-improvements/dynamic-environment/README.md)
+**Unresolved.** General drainage and exceptional source retirement remain open. The verified navigation hazard query and the room review have narrower contracts than a global fluid subscriber. [Technical handoff](../../../ai/current-functionality/dynamic-environment/README.md) · [Independent fluid design](../../../ai/potential-improvements/dynamic-environment/README.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)
