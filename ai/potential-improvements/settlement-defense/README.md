@@ -16,6 +16,8 @@ Run admission, preparation, active phases, result, then cleanup. During preparat
 
 Give enemies a primary gameplay target. Let ordinary collision and pathing handle walls and elevation. If an archetype is allowed to damage an obstruction, generate one damage intent for a relevant contact after a blocked interval. Deduplicate targets by placement ID and only repeat after a cooldown or revision change. Keep explicit target eligibility and protection policy. Treat a trap as an original contact fixture with an eligibility mask, per-target cooldown, and normal effect dispatch.
 
+Keep the encounter override distinct from the archetype. A spawned actor can retain its ordinary jump and detour rules while the encounter grants contact damage against breakable construction. Clear that temporary permission on cleanup or when restoring the actor in an ordinary role. Declare a deterministic priority between jump, detour and contact damage for each encounter profile. Define how long a sensed actor remains a valid target, and return to sensing after target loss. Use the shared bounded pathfinder only after local steering reports an obstacle or lack of progress.
+
 Publish durable results before resuming ordinary jobs. At cleanup, release encounter tasks and run ordinary resident selection again against current room and fixture data. For a bounded implementation, persist a pre-encounter checkpoint or support explicit restart after reload. Persisting an active encounter requires roster, timers, spawn progress and actor association to restore together.
 
 ## Acceptance scenarios
