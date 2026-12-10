@@ -42,3 +42,5 @@ A classified room can contribute to the settlement score and make certain fixtur
 **Unresolved.** Static evidence establishes the ordinary update and conversation sequence. It leaves player-visible delay, exceptional missing-region behavior and save interruption between quest completion and reward delivery unresolved. The authoring example and findings are scoped to the inspected PC build.
 
 [Recognition and quest handoff](../../../ai/current-functionality/construction-objectives/README.md) · [Independent design case study](../../potential-improvements/construction-objectives/README.md) · [Room engineering](../room-management/README.md) · [Research method](../research-method.md) · [Attribution](../../../ATTRIBUTION.md)
+
+[DQB2 — Gameplay Evolution](../../../comparative/blueprint-construction.md) · [Delegating construction in an original game](../../potential-improvements/construction-objectives/README.md#let-residents-build-the-plan)

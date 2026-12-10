@@ -4,9 +4,9 @@
 
 Build settlements where a room gives an autonomous resident something to do, a blueprint can advance a quest, and remodeling changes what the town can do while preserving earned progress. This independent handbook studies how Dragon Quest Builders 1 makes those systems work in an editable world. It is for game developers and teams using coding agents to design, implement or review comparable gameplay.
 
-- **Understand the design.** Follow a room from its first door to resident activity, production and progression. [Start the Human case studies](human/README.md)
-- **Implement with a coding agent.** Choose a service contract, give the agent the relevant dependencies, and verify an original implementation with acceptance scenarios. [Start the AI implementation guide](ai/README.md) · [Copyable prompts](ai/prompt-examples.md)
-- **Explore a system.** See how world edits, rooms, residents, quests, persistence and presentation connect. [Architecture map](handbook/architecture.md) · [Human chapter index](#human-handbook) · [AI chapter index](#ai-engineering-handoffs)
+- **Understand the design.** Follow a room from its first door to resident activity, production and progression. [Gameplay Design Insights](human/README.md)
+- **Implement with a coding agent.** Choose a service contract, give the agent the relevant dependencies, and verify an original implementation with acceptance scenarios. [AI-Ready Technical Specifications](ai/README.md) · [Copyable prompts](ai/prompt-examples.md)
+- **Explore a system.** See how world edits, rooms, residents, quests, persistence and presentation connect. [Architecture map](handbook/architecture.md) · [DQB2 — Gameplay Evolution](comparative/README.md)
 
 [![An imagined voxel workshop with walls, a door, workbench, chair, storage and two residents.](human/assets/illustrations/01-conceptual-voxel-workshop.png)](human/assets/illustrations/01-conceptual-voxel-workshop.png)
 
@@ -30,9 +30,14 @@ v1.0 completes the primary DQB1 research program. It restores implementation det
 
 Earlier releases cover [editable settlements and the workshop implementation](human/current-functionality/living-settlements-release.md), [the Developer and AI Implementation Toolkit](human/current-functionality/toolkit-release.md), [gameplay discovery and sandbox settlements](human/current-functionality/gameplay-discovery-release.md), [rooms, residents and settlement progression](human/current-functionality/settlement-progression-release.md), [blueprint recognition and construction-aware quests](human/current-functionality/construction-objectives-release.md), [area reconstruction and simulation restoration](human/current-functionality/area-transitions-release.md), [world residency and collision](human/current-functionality/world-residency-release.md), and [the expanded engineering handbook](human/current-functionality/handbook-expansion.md).
 
-## Human handbook
+<a name="human-handbook"></a>
 
-| System | Current Functionality | Potential Improvements |
+## Gameplay Design Insights
+
+- **DQB2 — Gameplay Evolution** · [When residents build the plan](comparative/blueprint-construction.md) · [Water at different heights](comparative/fluid-architecture.md)
+- **Potential Improvements** · [Delegating construction](human/potential-improvements/construction-objectives/README.md#let-residents-build-the-plan) · Additional original designs appear in the index below.
+
+| System | DQB1 — Current Functionality | Potential Improvements |
 | --- | --- | --- |
 | Construction objectives | [When a construction becomes a quest accomplishment](human/current-functionality/construction-objectives/README.md) | [Designing construction-aware quests](human/potential-improvements/construction-objectives/README.md) |
 | Room management | [Room recognition, updates and identity](human/current-functionality/room-management/README.md) | [Choosing a room architecture](human/potential-improvements/room-management/README.md) |
@@ -49,9 +54,14 @@ Earlier releases cover [editable settlements and the workshop implementation](hu
 | Sandbox settlement | [How a sandbox settlement grows without a town level](human/current-functionality/sandbox-settlement/README.md) | [Room and settlement policies](human/potential-improvements/room-management/README.md) |
 | World residency | [What remains when terrain leaves the screen](human/current-functionality/world-residency/README.md) | [Designing streamed worlds](human/potential-improvements/world-residency/README.md) |
 
-## AI engineering handoffs
+<a name="ai-engineering-handoffs"></a>
 
-| System | Current Functionality | Potential Improvements |
+## AI-Ready Technical Specifications
+
+- **DQB2 — Gameplay Evolution** · [Construction and logistics evidence](comparative/blueprint-evidence.md) · [Fluid representation evidence](comparative/fluid-evidence.md)
+- **Potential Improvements** · [Autonomous construction and material logistics](ai/potential-improvements/blueprint-logistics/README.md) · Additional original specifications appear in the index below.
+
+| System | DQB1 — Current Functionality | Potential Improvements |
 | --- | --- | --- |
 | Construction objectives | [Blueprint recognition and quest state](ai/current-functionality/construction-objectives/README.md) | [Spatial validation, quest conditions and durable rewards](ai/potential-improvements/construction-objectives/README.md) |
 | Room management | [Service overview](ai/current-functionality/room-management/README.md), [geometry](ai/current-functionality/room-management/geometry.md), [lifecycle](ai/current-functionality/room-management/lifecycle.md), [classification](ai/current-functionality/room-management/classification.md) | [Revision-safe room design](ai/potential-improvements/room-management/README.md) |
@@ -74,7 +84,7 @@ Earlier releases cover [editable settlements and the workshop implementation](hu
 
 ## Evidence and scope
 
-The reference is **Dragon Quest Builders 1, Steam PC, App ID 2436570, build 20265588**. Recovered functionality comes from static analysis of that build. Player-visible timing and several runtime outcomes remain unmeasured. Potential Improvements contain engine-independent designs and test scenarios. [Verification terminology](human/current-functionality/research-method.md)
+The reference is **Dragon Quest Builders 1, Steam PC, App ID 2436570, build 20265588**. Recovered functionality comes from static analysis of that build. Player-visible timing and several runtime outcomes remain unmeasured. DQB2 — Gameplay Evolution uses eligible public evidence with claim-level citations. Potential Improvements contain original designs and test scenarios. [Verification terminology](human/current-functionality/research-method.md) · [DQB2 source notes](comparative/sources.md)
 
 ## Authorship and reuse
 

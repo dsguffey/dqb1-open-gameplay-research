@@ -91,4 +91,4 @@ Each JSON expectation carries its own evidence label. **Independently executed v
 | Optional optimizations | Use compact masks, dirty-region indexing and a resumable budget when representative edits justify the cost. |
 | Reference choices to revisit | Eight-neighbor connectivity, a 32-cell span and insertion limits, four-to-100 interior columns and the fixed queue capacity serve the recovered implementation. Choose bounds and a connectivity rule that suit your world and use cases. |
 
-[Acceptance scenarios for integration](../../integration.md) · [AI implementation guide](../../../README.md) · [Evidence labels](../../../../human/current-functionality/research-method.md)
+[Acceptance scenarios for integration](../../integration.md) · [AI-Ready Technical Specifications](../../../README.md) · [Evidence labels](../../../../human/current-functionality/research-method.md)

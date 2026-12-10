@@ -1,6 +1,6 @@
 # Sandbox settlement simulation, recruitment and room use
 
-**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This handoff follows the ordinary sandbox recruitment path, a classified workshop's furniture reward, a contrasting room capability and a room-independent movement path. The owner observed resident arrivals over time. The exact order of visible effects and unusual transition outcomes have no runtime verification. [Research method](../../../human/current-functionality/research-method.md) · [Human case study](../../../human/current-functionality/sandbox-settlement/README.md)
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This handoff follows the ordinary sandbox recruitment path, a classified workshop's furniture reward, a contrasting room capability and a room-independent movement path. The owner observed resident arrivals over time. The exact order of visible effects and unusual transition outcomes have no runtime verification. [Research method](../../../human/current-functionality/research-method.md) · [Gameplay Design Insights](../../../human/current-functionality/sandbox-settlement/README.md)
 
 ## Mode policies and ownership
 

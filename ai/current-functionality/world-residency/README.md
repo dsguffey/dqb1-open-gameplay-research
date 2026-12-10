@@ -20,4 +20,4 @@
 
 The reference establishes these boundaries through static control flow. The traced reset suspends ordinary task progress and clock advancement and separately gates town updates on manager readiness. Some zero-delta actor work can still read the world. Exact timing and physical contact behavior remain unresolved. [Independent streamed-world design](../../potential-improvements/world-residency/README.md) supplies explicit defaults for implementations that also stream gameplay data.
 
-[Human case study](../../../human/current-functionality/world-residency/README.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)
+[Gameplay Design Insights](../../../human/current-functionality/world-residency/README.md) · [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)

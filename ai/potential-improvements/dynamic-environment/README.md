@@ -56,3 +56,5 @@ The diagram shows the variant that persists pending work with the committed medi
 [Reference fill behavior](../../current-functionality/dynamic-environment/README.md) · [World transition restoration](../world-residency/transition-restoration.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)
+
+[Comparative gameplay and storage evidence](../../../comparative/fluid-evidence.md)

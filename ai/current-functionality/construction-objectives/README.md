@@ -1,6 +1,6 @@
 # Blueprint recognition and construction-aware quest state
 
-**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** Scope is the ordinary campaign route for one early workshop blueprint objective and one contrasting first-room objective. The trace establishes control flow and saved-state use. No runtime timings or outcomes were measured. [Human case study](../../../human/current-functionality/construction-objectives/README.md) · [Independent implementation design](../../potential-improvements/construction-objectives/README.md)
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** Scope is the ordinary campaign route for one early workshop blueprint objective and one contrasting first-room objective. The trace establishes control flow and saved-state use. No runtime timings or outcomes were measured. [Gameplay Design Insights](../../../human/current-functionality/construction-objectives/README.md) · [Potential Improvements](../../potential-improvements/construction-objectives/README.md)
 
 ## Responsibilities and state
 
@@ -58,3 +58,5 @@ The quest phase and evidence slots are save-backed. Quest load reconstructs hand
 **Unresolved.** Availability and wake-up of a can-match plan in every unbacked-grid case, exceptional event arbitration, saving during reward presentation or loading an unfinished already-correct placement, wall-clock latency and largest-plan cost, and construction objectives in other modes were outside the verified ordinary path. Direct re-execution of the same reward routine has no proven durable receipt guard. The fixed active collection and argument widths describe this version's implementation. They do not establish all mode-specific design caps.
 
 [Research method](../../../human/current-functionality/research-method.md) · [Attribution](../../../ATTRIBUTION.md)
+
+[DQB2 — Gameplay Evolution](../../../comparative/blueprint-evidence.md) · [Original construction logistics specification](../../potential-improvements/blueprint-logistics/README.md)

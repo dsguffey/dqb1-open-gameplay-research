@@ -1,6 +1,6 @@
 # Construction-gated settlement progression
 
-**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** Scope is the first campaign chapter's dressing-room quest, its town-level successor and the linked flag-advancing defense encounter. The inspected path reaches resident eligibility without requiring combat or a roster survey. [Human case study](../../../human/current-functionality/settlement-progression/README.md) · [Live capability handoff](../room-capabilities/README.md) · [Independent implementation](../../potential-improvements/construction-objectives/README.md)
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** Scope is the first campaign chapter's dressing-room quest, its town-level successor and the linked flag-advancing defense encounter. The inspected path reaches resident eligibility without requiring combat or a roster survey. [Gameplay Design Insights](../../../human/current-functionality/settlement-progression/README.md) · [Live capability handoff](../room-capabilities/README.md) · [Independent implementation](../../potential-improvements/construction-objectives/README.md)
 
 ## State and authority
 

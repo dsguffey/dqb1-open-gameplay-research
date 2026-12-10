@@ -1,6 +1,8 @@
-# Read the gameplay engineering case studies
+# Gameplay Design Insights
 
 A workshop can be an enclosure, a workplace, a quest condition and a source of supplies. Each system answers a different question about the same construction. Start with the room chapter to see how a world edit becomes a committed result that those systems can use. [Start with room recognition](current-functionality/room-management/README.md)
+
+## DQB1 — Current Functionality
 
 | If your design question is | Read these case studies |
 | --- | --- |
@@ -11,6 +13,14 @@ A workshop can be an enclosure, a workplace, a quest condition and a source of s
 | How can exploration or free building create progression? | [Recipe discovery](current-functionality/recipe-discovery/README.md) and [sandbox settlements](current-functionality/sandbox-settlement/README.md). |
 | What happens when an editable world streams or resets? | [World residency and collision](current-functionality/world-residency/README.md) and [navigation](current-functionality/navigation/README.md). |
 
-The case studies explain observed mechanisms and their player consequences. Inferred rationale is labeled, and linked Potential Improvements discuss choices for an original game. For an implementation plan, use the corresponding AI handoff. [Architecture map](../handbook/architecture.md) · [Research method](current-functionality/research-method.md) · [All chapters](../README.md#human-handbook) · [AI start guide](../ai/README.md)
+The case studies explain observed mechanisms and their player consequences. Inferred rationale is labeled, and linked Potential Improvements discuss choices for an original game. For an implementation plan, use the corresponding AI handoff. [Architecture map](../handbook/architecture.md) · [Research method](current-functionality/research-method.md) · [Chapter index](../README.md#gameplay-design-insights) · [AI-Ready Technical Specifications](../ai/README.md)
 
 For an executed example, follow a headless workshop from construction to resident activity, report-back and reload. [Workshop implementation case study](../handbook/workshop-implementation.md)
+
+## DQB2 — Gameplay Evolution
+
+Follow a system from its DQB1 roots through publicly documented changes for players and the open engineering questions. [When residents build the plan](../comparative/blueprint-construction.md) · [Water at different heights](../comparative/fluid-architecture.md)
+
+## Potential Improvements
+
+Compare original options for [delegated construction](potential-improvements/construction-objectives/README.md#let-residents-build-the-plan), [functional rooms](potential-improvements/room-management/README.md) and [editable worlds](potential-improvements/world-residency/README.md). For fluid simulation, use the [original design choices](../ai/potential-improvements/dynamic-environment/README.md#choosing-the-storage-and-simulation-model).

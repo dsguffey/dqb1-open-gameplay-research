@@ -1,6 +1,6 @@
 # Coding-agent prompt examples
 
-Replace the specific constraints with your project's needs. Make the intended behavior and acceptance checks explicit in the prompt. [AI start guide](README.md)
+Replace the specific constraints with your project's needs. Make the intended behavior and acceptance checks explicit in the prompt. [AI-Ready Technical Specifications](README.md)
 
 ## Implement functional room recognition
 

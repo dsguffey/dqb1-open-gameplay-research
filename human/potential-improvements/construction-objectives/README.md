@@ -47,3 +47,9 @@ Suppose an original settlement asks for a signal station before it opens a messe
 Use the same separation for people. If a progression milestone authorizes a new resident, a roster entry can record that invitation while the actor waits for a safe place to arrive. Later tasks get their own facility checks. The original building gives the player a clear way to earn the opportunity and can eventually be replaced without undoing the story. [Reference progression case](../../current-functionality/settlement-progression/README.md)
 
 [Standalone implementation handoff and scenarios](../../../ai/potential-improvements/construction-objectives/README.md) · [Reference case study](../../current-functionality/construction-objectives/README.md) · [World replacement design](../world-residency/README.md) · [Attribution](../../../ATTRIBUTION.md)
+
+## Let residents build the plan
+
+Consider an original shed whose walls are ready but whose roof needs another tile. Workers can finish other placements while the roof waits. Delivering a tile or placing one directly wakes the relevant work. Removing it later reopens the live objective, while the first-completion reward remains earned.
+
+Allow a player to pause delegated work, protect deliberate edits and see when stock is missing or inaccessible. Give residents enough control to reserve stock and reach the site, then recheck the placement on arrival. A resident could find someone else already installed the tile and return their own piece. Delegating work feels natural when the player can still participate in the build. [DQB2 gameplay comparison](../../../comparative/blueprint-construction.md) · [Original construction logistics specification](../../../ai/potential-improvements/blueprint-logistics/README.md)

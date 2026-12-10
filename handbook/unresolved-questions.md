@@ -1,6 +1,6 @@
 # Unresolved questions and independent choices
 
-These questions concern the inspected Steam PC reference. They help separate a fidelity gap from a decision an original game can make now. Priority describes the value of resolving the reference detail if a later objective needs it. The checks are proposals for future evidence gathering. [Research method](../human/current-functionality/research-method.md) · [AI implementation guide](../ai/README.md)
+These questions concern the inspected Steam PC reference. They help separate a fidelity gap from a decision an original game can make now. Priority describes the value of resolving the reference detail if a later objective needs it. The checks are proposals for future evidence gathering. [Research method](../human/current-functionality/research-method.md) · [AI-Ready Technical Specifications](../ai/README.md)
 
 | Subsystem and priority | Established | Unresolved reference behavior | Independent implementation impact | Possible verification |
 | --- | --- | --- | --- | --- |

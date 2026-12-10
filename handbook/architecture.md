@@ -1,6 +1,6 @@
 # How the gameplay systems fit together
 
-A player can add a workbench and close off a room in one build session. A resident may use it later, while a quest reads a committed room result and the interface decides what to show. The same world changes can serve several systems with different update schedules and state ownership. [Human reading paths](../human/README.md) · [Implementation guide](../ai/README.md)
+A player can add a workbench and close off a room in one build session. A resident may use it later, while a quest reads a committed room result and the interface decides what to show. The same world changes can serve several systems with different update schedules and state ownership. [Gameplay Design Insights](../human/README.md) · [AI-Ready Technical Specifications](../ai/README.md)
 
 ## Recovered relationships
 

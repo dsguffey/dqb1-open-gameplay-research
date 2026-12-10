@@ -70,10 +70,12 @@ Changing terrain height support alone leaves the three-slice buffers, scans, top
 
 **Recovered constraint.** Layout, height guards, propagation pairing and rendering all encode the shallow domain. Adding a handful of supported elevations is feasible while retaining the stage map, overlay concept, world queries and scheduled cell processing. It requires coordinated data and behavior changes. Source ownership, general drainage and flowing waterfalls are additional gameplay features.
 
-**Documented context.** PlayStation Japan’s developer interview documents the original’s PS4, PS3 and PS Vita platforms. **Sal Romano’s Gematsu report** on a February 2018 Famitsu developer interview records requests for water to flow from higher places and the team’s desire to reduce hardware limitations in the sequel. The specific DQB1 memory, renderer and CPU tradeoffs remain unknown. [PlayStation developer interview](https://blog.ja.playstation.com/2015/09/19/20150919_tgs2015_dqh/) · [Gematsu’s Famitsu interview coverage](https://www.gematsu.com/2018/02/dragon-quest-builders-2-developers-discuss-multiplayer-production-status)
+**Documented context.** PlayStation Japan’s developer interview documents the original’s PS4, PS3 and PS Vita platforms. **Sal Romano’s Gematsu report** on a February 2018 Famitsu developer interview records requests for water to flow from higher places and the team’s desire to reduce hardware limitations in the sequel. The specific DQB1 memory, renderer and CPU tradeoffs remain unknown. [PlayStation developer interview](https://blog.ja.playstation.com/2015/09/19/20150919_tgs2015_dqh/) · [Gematsu’s Famitsu interview coverage · F03](../../../comparative/sources.md#f03)
 
 **Inferred rationale.** A 32-fold reduction in the overlay payload compared with a full-height dense field, fewer vertical mesh samples and a small local propagation neighborhood make resource conservation plausible. A four-layer overlay adds about 0.684 MiB to a single backing. That modest change on the recovered PC build would still leave save and rendering work to change. The evidence supports a resource consequence and an engineering tradeoff. The relative weight of memory, performance, gameplay scope and production constraints remains unknown.
 
 [Independent architecture choices](../../potential-improvements/dynamic-environment/README.md) · [Unresolved questions](../../../handbook/unresolved-questions.md)
 
 **David Guffey · Technical Design Consultant.** David directed the AI-assisted investigation and reviewed design priorities. [Attribution and reuse](../../../ATTRIBUTION.md)
+
+[DQB2 — Gameplay Evolution](../../../comparative/fluid-evidence.md)

@@ -1,8 +1,10 @@
-# Start an implementation with the handbook
+# AI-Ready Technical Specifications
 
 Use the handbook to design a comparable system for an original game. Start with the service that owns the state you need, then read the inputs it consumes and the outputs it publishes. The architecture map names those dependencies and the glossary defines shared terms. [Architecture map](../handbook/architecture.md) · [Glossary](../handbook/glossary.md) · [Evidence labels](../human/current-functionality/research-method.md)
 
-## Recommended reading order
+## DQB1 — Current Functionality
+
+### Recommended reading order
 
 | Goal | Read in this order | First check |
 | --- | --- | --- |
@@ -13,11 +15,19 @@ Use the handbook to design a comparable system for an original game. Start with 
 | Connect construction with progression | [Construction objectives](current-functionality/construction-objectives/README.md) → [settlement progression](current-functionality/settlement-progression/README.md) → [sandbox policy](current-functionality/sandbox-settlement/README.md) or [recipe discovery](current-functionality/recipe-discovery/README.md) as needed | Compare demolition before and after quest commitment. Check the live room, completed quest and reward separately. |
 | Stream or replace an active area | [World lifecycle](current-functionality/world-residency/world-lifecycle.md) → [gameplay integration](current-functionality/world-residency/gameplay-integration.md) → [area replacement](current-functionality/world-residency/area-replacement.md) | Evict a render handle and then replace the underlying area in separate tests. Verify the readiness contracts on each path. |
 
-## Implement one subsystem
+## DQB2 — Gameplay Evolution
 
-Choose a narrow outcome and list which service owns each input, result and save record. Read Current Functionality for the recovered rules and limits. Use the relevant Potential Improvements chapter to select an original design and document any reference behavior you intend to match. Keep configuration, error states and acceptance cases explicit. Start with the project's existing interfaces and tests. [Full technical index](../README.md#ai-engineering-handoffs)
+Use these evidence contracts to identify the documented player-visible behavior and where an independent implementation must make its own choices. [Construction and logistics evidence](../comparative/blueprint-evidence.md) · [Fluid representation evidence](../comparative/fluid-evidence.md)
 
-## Combine subsystems
+## Potential Improvements
+
+Build from the original [autonomous construction specification](potential-improvements/blueprint-logistics/README.md) or [fluid design alternatives](potential-improvements/dynamic-environment/README.md). These chapters give proposed ownership, update rules, failure handling and acceptance scenarios.
+
+### Implement one subsystem
+
+Choose a narrow outcome and list which service owns each input, result and save record. Read Current Functionality for the recovered rules and limits. Use the relevant Potential Improvements chapter to select an original design and document any reference behavior you intend to match. Keep configuration, error states and acceptance cases explicit. Start with the project's existing interfaces and tests. [Full technical index](../README.md#ai-ready-technical-specifications)
+
+### Combine subsystems
 
 Agree on stable identities, committed snapshots, invalidation, readiness and save ownership before connecting consumers. In an original game, a room result can publish a capability that a resident later claims, while a quest evaluates its own live or historical predicate. Test one end-to-end construction, one destructive edit during an attempt and one save and reload. [Integration and verification walkthrough](potential-improvements/integration.md) · [World and simulation contracts](potential-improvements/world-residency/simulation-contracts.md) · [Transition restoration](potential-improvements/world-residency/transition-restoration.md)
 

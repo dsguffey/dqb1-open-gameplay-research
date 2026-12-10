@@ -1,6 +1,6 @@
 # Live room capabilities and durable resident outcomes
 
-**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This handoff follows the campaign dressing-room capability, one matching wardrobe action and the room discovery branch. It describes control flow and saved records. Gameplay timing was not measured. [Human case study](../../../human/current-functionality/room-capabilities/README.md) · [Independent room and capability design](../../potential-improvements/room-management/README.md)
+**Statically verified · Dragon Quest Builders 1, Steam PC build 20265588.** This handoff follows the campaign dressing-room capability, one matching wardrobe action and the room discovery branch. It describes control flow and saved records. Gameplay timing was not measured. [Gameplay Design Insights](../../../human/current-functionality/room-capabilities/README.md) · [Independent room and capability design](../../potential-improvements/room-management/README.md)
 
 ## Ownership and representation
 
