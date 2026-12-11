@@ -1,6 +1,6 @@
 # How an editable world keeps a settlement working
 
-**Illustrated research highlights · Updated in v1.1**
+**Illustrated research highlights · Updated in v1.2**
 
 A room can give a resident something to do. A blueprint can fulfill an authored requirement. Later, a broken wall can change a route and withdraw a room's function while earned quest progress persists. The handbook follows those decisions through an editable world and explains the state each system owns. [Room management](room-management/README.md) · [Residents](npc-lifecycle/README.md) · [Construction-aware quests](construction-objectives/README.md) · [Defense](settlement-defense/README.md)
 
@@ -10,7 +10,7 @@ Use **Gameplay Design Insights** to understand what players experience and why t
 
 v1.1 adds **DQB2 — Gameplay Evolution**. Its two comparisons ask how a settlement can take on a blueprint as shared work and how water changes when a build extends across multiple elevations. The comparisons use public claim-level annotations. The original construction specification defines how to assign work, account for stock and respond to player edits. [Gameplay Evolution](../../DQB2%20Gameplay%20Evolution/README.md) · [DQB2 source notes](../../DQB2%20Gameplay%20Evolution/sources.md) · [Construction logistics design](../../AI-Ready%20Technical%20Specifications/potential-improvements/blueprint-logistics/README.md)
 
-The agriculture comparison shows where a simulation of growing plants becomes a system for resident work and stocked kitchens. It follows who prepares a site, how seeds and water enter the loop, and when harvest can turn into food. [Autonomous agriculture](../../DQB2%20Gameplay%20Evolution/agriculture.md) · [Agriculture evidence](../../DQB2%20Gameplay%20Evolution/agriculture-evidence.md)
+v1.2 follows three connected decisions. A player establishes a field that residents can work, supplies a place to turn suitable stock into goods, and chooses which residents live near the facilities they can use. A reported field-to-kitchen deposit illustrates a local handoff. Reported facility use at district borders clarifies why recognizing a room and granting access are separate questions. [Agriculture](../../DQB2%20Gameplay%20Evolution/agriculture.md) · [Production](../../DQB2%20Gameplay%20Evolution/autonomous-production.md) · [Settlement organization](../../DQB2%20Gameplay%20Evolution/settlement-organization.md) · [Delivery evidence](../../DQB2%20Gameplay%20Evolution/sources.md#p06) · [Register](../../DQB2%20Gameplay%20Evolution/sources.md#m01) · [Boundary observations](../../DQB2%20Gameplay%20Evolution/sources.md#m02) · [Release notes](autonomous-communities-release.md)
 
 The room-recognition pilot pairs original pseudocode with versioned inputs and expected outputs. It labels static derivations and proposed behavior separately. The schema and fixture consistency checks ran on original synthetic data. [Pilot and corner illustrations](../../AI-Ready%20Technical%20Specifications/potential-improvements/room-management/pilot/README.md) · [Coding-agent prompts](../../AI-Ready%20Technical%20Specifications/prompt-examples.md)
 

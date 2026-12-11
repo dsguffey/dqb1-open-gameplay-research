@@ -26,19 +26,17 @@ The AI handoffs specify state, ownership, update ordering, failure paths, and in
 
 An original headless workshop built from the public v0.8 handbook ran recognition, route replanning, partial production delivery, quest report-back, and reload checks against synthetic data. The case study records what ran and where its results apply. The DQB1 gameplay findings come from static investigation. [Executed implementation case study](Supporting%20Resources/workshop-implementation.md) · [Integration event trace](Supporting%20Resources/integration-event-trace.md)
 
-## Multiple settlement organization
+<a name="multiple-settlement-organization"></a>
+<a name="autonomous-production-and-resource-logistics"></a>
+<a name="autonomous-agriculture"></a>
 
-Follow the boundary between a resident's home, a room's footprint and the facilities or supplies a worker can use. The comparison also examines district construction goals and evidence for activity during travel. [How one island becomes several settlements](DQB2%20Gameplay%20Evolution/settlement-organization.md) · [Settlement organization and activity boundaries](DQB2%20Gameplay%20Evolution/settlement-evidence.md)
+## v1.2 — Autonomous Communities
 
-## Autonomous production and resource logistics
+The new DQB2 comparisons follow work from fields to kitchens and workshops, then examine how the player organizes residents and facilities across districts. The evidence and independent specifications distinguish work eligibility, access to stock and the scope of a settlement. [Release notes](Gameplay%20Design%20Insights/current-functionality/autonomous-communities-release.md) · [Find chapters after the directory move](Supporting%20Resources/navigation-migration.md)
 
-Follow what happens to a stocked kitchen, a timed workshop job, and a merchant’s goods. The comparison shows where local storage lets jobs feed each other and where a player-managed handoff still matters. [When residents turn supplies into meals and goods](DQB2%20Gameplay%20Evolution/autonomous-production.md) · [Production and resource logistics evidence](DQB2%20Gameplay%20Evolution/production-evidence.md)
-
-## Autonomous agriculture
-
-The agriculture comparison follows the route from field designation and seed supply to resident work, harvest and kitchen stock. The independent design extends the existing crop service with field jobs and material handoffs. [Gameplay Design Insights](DQB2%20Gameplay%20Evolution/agriculture.md) · [Agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Potential Improvements](AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
-
-[Find chapters after the directory move](Supporting%20Resources/navigation-migration.md)
+- **Autonomous agriculture** · [Gameplay case study](DQB2%20Gameplay%20Evolution/agriculture.md) · [Technical evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md)
+- **Production and resource logistics** · [Gameplay case study](DQB2%20Gameplay%20Evolution/autonomous-production.md) · [Technical evidence](DQB2%20Gameplay%20Evolution/production-evidence.md)
+- **Multiple settlement organization** · [Gameplay case study](DQB2%20Gameplay%20Evolution/settlement-organization.md) · [Technical evidence](DQB2%20Gameplay%20Evolution/settlement-evidence.md)
 
 ## v1.1 — Gameplay Evolution
 

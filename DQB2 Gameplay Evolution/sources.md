@@ -329,7 +329,7 @@ One contributor's observed contexts. Door position, membership thresholds, acces
 These accounts establish examples of different activity scopes. They do not establish a collision barrier, general pathfinding failure, or complete job-selection rules. The GameFAQs thread body and the cited replies were readable.
 
 - **lilisaur.** Comment published 2022-04-13. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community gameplay account. Capture platform and exact game build unstated. Author retains their rights. Observations paraphrased. [Is there a way to see boundaries on the Island of Awakening?](https://steamcommunity.com/app/1072420/discussions/0/3274688652641921438/)
-- **Lakhesis and lilisaur.** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. GameFAQs PS4 board. Commenters' individual platforms and builds unstated. Authors retain their rights. Observations paraphrased. [Need help with the 3 different areas on Isle of Awakening](https://gamefaqs.gamespot.com/boards/215335-dragon-quest-builders-2/77920681)
+- **Lakhesis and lilisaur.** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. GameFAQs PS4 board. Commenters' individual platforms and builds unstated. Authors retain their rights. Observations paraphrased. [On Isle of Awakening, can you build your own towns?](https://gamefaqs.gamespot.com/boards/215335-dragon-quest-builders-2/77920681)
 
 ### M04
 
@@ -340,7 +340,7 @@ The official record dates the corresponding PS4 and Switch patch. The district a
 - **GameWith’s Builders 2 guide team.** Page updated 2019-02-27. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [〖ビルダーズ2〗住人めいぼの入手方法と使い道〖ドラクエビルダーズ2〗](https://gamewith.jp/builders2/article/show/137506)
 - **Square Enix Support Center.** Published 2019-03-28. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese release announcement. PS4 1.11 and Nintendo Switch 1.5.0. Confirms update date and versions. Square Enix retains its rights. Facts paraphrased. [アップデート(更新データ)配信についてのお知らせ(3/28)](https://support.jp.square-enix.com/news.php?drt=1553700600&id=16641&la=0&n=2&tag=f282f4838234f41be630721f9c744670c62c2da1)
 - **ゲームの玉子様.** Published 2019-03-28. Accessed 2026-12-10. Dragon Quest Builders 2. Contemporary Japanese PS4 patch coverage. Update 1.11 and 1.10 grouped in the article. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [[DQB2] アップデート1.11 DLC第二弾、かいたく島住人移動など](https://ge-tama.jp/wordpress/archives/33943)
-- **Paula Moore, LadiesGamers.** Published 2019-09-08. Accessed 2026-12-10. Dragon Quest Builders 2. English gameplay guide. Capture platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [Mini Guide: Dragon Quest Builders 2 Rooms and Sets](https://ladiesgamers.com/mini-guide-dragon-quest-builders-2-rooms-and-sets/)
+- **Paula Moore, LadiesGamers.** Published 2019-09-08. Accessed 2026-12-10. Dragon Quest Builders 2. English gameplay guide. Capture platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [Mini Guide Dragon Quest Builders 2: Rooms and Sets](https://ladiesgamers.com/mini-guide-dragon-quest-builders-2-rooms-and-sets/)
 
 ### M05
 

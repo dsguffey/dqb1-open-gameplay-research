@@ -19,7 +19,7 @@ For an executed example, follow a headless workshop from construction to residen
 
 ## DQB2 — Gameplay Evolution
 
-Follow a system from its DQB1 roots through publicly documented changes for players and the open engineering questions. [When residents build the plan](../DQB2%20Gameplay%20Evolution/blueprint-construction.md) · [Water at different heights](../DQB2%20Gameplay%20Evolution/fluid-architecture.md) · [From a watered plot to a working farm](../DQB2%20Gameplay%20Evolution/agriculture.md) · [When residents turn supplies into meals and goods](../DQB2%20Gameplay%20Evolution/autonomous-production.md) · [How one island becomes several settlements](../DQB2%20Gameplay%20Evolution/settlement-organization.md)
+Follow a system from its DQB1 roots through DQB2's publicly documented changes. Start with the v1.2 agriculture, production and settlement chapters to see how functional construction shapes residents' work. [Autonomous Communities release notes](current-functionality/autonomous-communities-release.md) [When residents build the plan](../DQB2%20Gameplay%20Evolution/blueprint-construction.md) · [Water at different heights](../DQB2%20Gameplay%20Evolution/fluid-architecture.md) · [From a watered plot to a working farm](../DQB2%20Gameplay%20Evolution/agriculture.md) · [When residents turn supplies into meals and goods](../DQB2%20Gameplay%20Evolution/autonomous-production.md) · [How one island becomes several settlements](../DQB2%20Gameplay%20Evolution/settlement-organization.md)
 
 ## Potential Improvements
 

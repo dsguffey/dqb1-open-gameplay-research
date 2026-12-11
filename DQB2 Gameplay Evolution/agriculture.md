@@ -8,7 +8,7 @@ In the inspected DQB1 campaign path, an eligible placed plant joins a saved grow
 
 ## What DQB2 lets the player delegate
 
-The PS4 preview shows a scarecrow on healthy soil directing tilling, with the player planting and residents watering. The campaign guide distinguishes the worm helper reclaiming barren ground from farmers tilling suitable soil in the base. That division lets the player establish farmland and gives different residents visibly different responsibilities. Nintendo also describes villagers tending and harvesting while the player is elsewhere adventuring. [PlayStation and Nintendo · A01](sources.md#a01) · [cour89.com and 攻略大百科 · A02](sources.md#a02)
+The PS4 preview shows a scarecrow on healthy soil directing tilling, with the player planting and residents watering. The campaign guide distinguishes the worm helper reclaiming barren ground from farmers tilling suitable soil in the base. That division lets the player establish farmland and gives different residents visibly different responsibilities. Nintendo describes villagers tending and harvesting while the player is away adventuring, without specifying whether the player left the island. [PlayStation and Nintendo · A01](sources.md#a01) · [cour89.com and 攻略大百科 · A02](sources.md#a02)
 
 Early Furrowfield quests give the player starter seeds and send them to find seeds for another crop. The guides describe resident sowing becoming available with local progression. To delegate that step, choose the crop at the scarecrow and supply its seeds in a nearby chest. The player still decides what will grow and must prepare a suitable plot. A suitable chest full of the wrong seed can explain an idle planting job. [Seed acquisition, crop choice and sowing · A03](sources.md#a03)
 

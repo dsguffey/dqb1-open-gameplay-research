@@ -39,6 +39,8 @@ These credits describe contributions to the research method. The handbook's buil
 - **lilisaur** describes room recognition and facility access at borders. **Lakhesis** and **lilisaur** report home-area behavior and escorted exceptions. **EconomyProcedure9** and **Aura** describe activity or collection at specific travel scopes. [Border observations](../DQB2%20Gameplay%20Evolution/sources.md#m02) · [Movement](../DQB2%20Gameplay%20Evolution/sources.md#m03) · [Travel](../DQB2%20Gameplay%20Evolution/sources.md#m09)
 - **Game8’s DQB2 guide team** and **cour89.com’s DQB2 guide** record the Scarlet Sands assignment, island population objectives, the placed Bell and supplied construction in Moonbrooke. **Square Enix Support Center** documents resident deposits. [Gratitude](../DQB2%20Gameplay%20Evolution/sources.md#m06) · [Objectives](../DQB2%20Gameplay%20Evolution/sources.md#m07) · [Supply and deposits](../DQB2%20Gameplay%20Evolution/sources.md#m08)
 
+These contributors supplied the observations, guides and official documentation for the v1.2 comparisons. Their specific findings and limits are recorded in the source notes. [Autonomous Communities release notes](../Gameplay%20Design%20Insights/current-functionality/autonomous-communities-release.md) · [Source notes](../DQB2%20Gameplay%20Evolution/sources.md)
+
 ## Reuse
 
 CC BY 4.0 applies to original material within this project's rights. Third-party tools, datasets, code, reporting, and game materials retain their own rights and licenses. Attribution and links do not extend this project's license to those materials. [Full license and attribution policy](../ATTRIBUTION.md)

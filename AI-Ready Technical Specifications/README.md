@@ -17,7 +17,7 @@ Use the handbook to design a comparable system for an original game. Start with 
 
 ## DQB2 — Gameplay Evolution
 
-Use these evidence contracts to identify the documented player-visible behavior and where an independent implementation must make its own choices. [Construction and logistics evidence](../DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](../DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](../DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Production and resource logistics evidence](../DQB2%20Gameplay%20Evolution/production-evidence.md) · [Settlement organization and activity boundaries](../DQB2%20Gameplay%20Evolution/settlement-evidence.md)
+Read agriculture, production and settlement organization together when designing resident work. Use the evidence to separate stock, work authorization and travel scope. [Independent integration walkthrough](potential-improvements/integration.md#organize-several-settlements) · [Autonomous Communities release notes](../Gameplay%20Design%20Insights/current-functionality/autonomous-communities-release.md) [Construction and logistics evidence](../DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](../DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](../DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Production and resource logistics evidence](../DQB2%20Gameplay%20Evolution/production-evidence.md) · [Settlement organization and activity boundaries](../DQB2%20Gameplay%20Evolution/settlement-evidence.md)
 
 ## Potential Improvements
 
