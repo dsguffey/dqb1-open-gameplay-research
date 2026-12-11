@@ -26,9 +26,13 @@ The AI handoffs specify state, ownership, update ordering, failure paths, and in
 
 An original headless workshop built from the public v0.8 handbook ran recognition, route replanning, partial production delivery, quest report-back, and reload checks against synthetic data. The case study records what ran and where its results apply. The DQB1 gameplay findings come from static investigation. [Executed implementation case study](Supporting%20Resources/workshop-implementation.md) · [Integration event trace](Supporting%20Resources/integration-event-trace.md)
 
+## Autonomous production and resource logistics
+
+Follow what happens to a stocked kitchen, a timed workshop job, and a merchant’s goods. The comparison shows where local storage lets jobs feed each other and where a player-managed handoff still matters. [When residents turn supplies into meals and goods](DQB2%20Gameplay%20Evolution/autonomous-production.md) · [Production and resource logistics evidence](DQB2%20Gameplay%20Evolution/production-evidence.md)
+
 ## Autonomous agriculture
 
-The newest comparison follows the route from field designation and seed supply to resident work, harvest and kitchen stock. The independent design extends the existing crop service with field jobs and material handoffs. [Gameplay Design Insights](DQB2%20Gameplay%20Evolution/agriculture.md) · [Agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Potential Improvements](AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
+The agriculture comparison follows the route from field designation and seed supply to resident work, harvest and kitchen stock. The independent design extends the existing crop service with field jobs and material handoffs. [Gameplay Design Insights](DQB2%20Gameplay%20Evolution/agriculture.md) · [Agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Potential Improvements](AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
 
 [Find chapters after the directory move](Supporting%20Resources/navigation-migration.md)
 
@@ -46,7 +50,7 @@ Earlier releases cover [editable settlements and the workshop implementation](Ga
 
 ## Gameplay Design Insights
 
-- **DQB2 — Gameplay Evolution** · [When residents build the plan](DQB2%20Gameplay%20Evolution/blueprint-construction.md) · [Water at different heights](DQB2%20Gameplay%20Evolution/fluid-architecture.md) · [From a watered plot to a working farm](DQB2%20Gameplay%20Evolution/agriculture.md)
+- **DQB2 — Gameplay Evolution** · [When residents build the plan](DQB2%20Gameplay%20Evolution/blueprint-construction.md) · [Water at different heights](DQB2%20Gameplay%20Evolution/fluid-architecture.md) · [From a watered plot to a working farm](DQB2%20Gameplay%20Evolution/agriculture.md) · [When residents turn supplies into meals and goods](DQB2%20Gameplay%20Evolution/autonomous-production.md)
 - **Potential Improvements** · [Delegating construction](Gameplay%20Design%20Insights/potential-improvements/construction-objectives/README.md#let-residents-build-the-plan) · Additional original designs appear in the index below.
 
 | System | DQB1 — Current Functionality | Potential Improvements |
@@ -70,7 +74,7 @@ Earlier releases cover [editable settlements and the workshop implementation](Ga
 
 ## AI-Ready Technical Specifications
 
-- **DQB2 — Gameplay Evolution** · [Construction and logistics evidence](DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md)
+- **DQB2 — Gameplay Evolution** · [Construction and logistics evidence](DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Production and resource logistics evidence](DQB2%20Gameplay%20Evolution/production-evidence.md)
 - **Potential Improvements** · [Autonomous construction and material logistics](AI-Ready%20Technical%20Specifications/potential-improvements/blueprint-logistics/README.md) · Additional original specifications appear in the index below.
 
 | System | DQB1 — Current Functionality | Potential Improvements |

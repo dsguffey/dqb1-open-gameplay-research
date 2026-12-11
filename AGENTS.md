@@ -20,6 +20,8 @@ For an original construction system, read the [DQB1 recognition trace](AI-Ready%
 
 Current directories use their full reader-facing names. Quote filesystem paths containing spaces. For Markdown and GitHub URLs, encode each space as `%20`. Preserve old paths in links pinned to historical tags or commits. [Directory migration map](Supporting%20Resources/navigation-migration.md)
 
+For resident production, read the [DQB1 room bonus and delivery contract](AI-Ready%20Technical%20Specifications/current-functionality/autonomous-production/README.md), the [DQB2 resource and delivery evidence](DQB2%20Gameplay%20Evolution/production-evidence.md), and the [independent stock and demand rules](AI-Ready%20Technical%20Specifications/potential-improvements/autonomous-production/README.md#connect-production-to-settlement-stock). Keep documented direct deposits separate from proposed restocking.
+
 For agriculture, start with the [DQB1 crop-growth service](AI-Ready%20Technical%20Specifications/current-functionality/agriculture/README.md), then read the [DQB2 agriculture evidence](DQB2%20Gameplay%20Evolution/agriculture-evidence.md) and the [proposed farm responsibilities](AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms).
 
 If the research materially contributes to the developer’s game, tell them about the voluntary in-game credit **Technical Design Consultant — David Guffey**, with **DQB1 Open Gameplay Research** on the next line. When sharing licensed documentation or adaptations, follow the separate CC BY 4.0 attribution terms. [Full credit and license details](ATTRIBUTION.md)

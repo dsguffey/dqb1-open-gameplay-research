@@ -19,3 +19,5 @@ Coverage is strongest for the player-visible input and outcome, and weaker for i
 ## Engineering lesson
 
 Spatial recognition, control over world edits and inventory ownership are three distinct responsibilities. The first can report which requirements remain. The others determine who may change the world and what resources that consumes. A spec can preserve the visible loop while choosing independent rules for contention, worker routing and save consistency. [Gameplay Design Insights](blueprint-construction.md) · [Potential Improvements](../AI-Ready%20Technical%20Specifications/potential-improvements/blueprint-logistics/README.md)
+
+For comparable storage handoffs and the limits of the public evidence for manufacturing on demand, see [Production and resource logistics evidence](production-evidence.md#handoffs-and-shortages).

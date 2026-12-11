@@ -7,15 +7,18 @@ These comparisons start with a system recovered from DQB1, then examine what pub
 - [When residents build the plan](blueprint-construction.md) follows a blueprint from player intent through materials, resident work and visible progress.
 - [Water at different heights](fluid-architecture.md) compares a shallow inland channel with a waterfall that players can interact with.
 - [From a watered plot to a working farm](agriculture.md) follows field preparation, resident work and delivery from plot to kitchen.
+- [When residents turn supplies into meals and goods](autonomous-production.md) follows stock through cooking, workshops, equipment and trade.
 
 ## AI-Ready Technical Specifications
 
 - [Construction and logistics evidence](blueprint-evidence.md) specifies the observed inputs and outcomes, the applicable cases and the unresolved authority boundaries.
 - [Fluid representation evidence](fluid-evidence.md) separates committed saved terrain, visible liquid behavior and unresolved live simulation state.
 - [Autonomous agriculture evidence](agriculture-evidence.md) identifies documented work, environmental gates, progression, seeds and storage.
+- [Production and resource logistics evidence](production-evidence.md) describes the distinct stock, work and delivery boundaries.
 
 ## Continue to Potential Improvements
 
 - [Design autonomous construction and material logistics](../AI-Ready%20Technical%20Specifications/potential-improvements/blueprint-logistics/README.md)
 - [Choose a fluid storage and propagation design](../AI-Ready%20Technical%20Specifications/potential-improvements/dynamic-environment/README.md#choosing-the-storage-and-simulation-model)
 - [Extend crop growth into a working farm](../AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
+- [Connect production to settlement stock](../AI-Ready%20Technical%20Specifications/potential-improvements/autonomous-production/README.md#connect-production-to-settlement-stock)

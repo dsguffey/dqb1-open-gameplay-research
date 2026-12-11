@@ -209,3 +209,95 @@ Cooking has its own facility and input contract. Field output elsewhere is not e
 Manually reviewed the public discussion. This is evidence of reported routing outcomes, not a guaranteed nearest-chest rule, a measured delivery percentage or a general chest-to-chest transport mechanism.
 
 - **EricDent1 and lilisaur, GameFAQs.** Exact posting dates unavailable in the reviewed page, which displays relative ages. Accessed 2026-12-10. Dragon Quest Builders 2. Nintendo Switch board. Individual client and game build unstated. Contributors retain rights under the platform terms. Observation paraphrased. [Do I have to refill a chest?](https://gamefaqs.gamespot.com/boards/215336-dragon-quest-builders-2/80255569)
+
+## Autonomous production and resource logistics
+
+### P01
+
+**Published third-party observation.** Eligible residents cook at a compatible station using ingredients supplied in a recognized cooking room’s chest. The campaign and production guides limit ordinary resident cooking to dishes the player has made. Listed cooks include red villagers and members of the Chimaera family.
+
+Stock and station compatibility constrain the eligible dishes. The sources do not specify ordering, reservations, multi-ingredient preference, or exactly when a material is debited.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [住人のアイテム作成](https://cour89.com/dqb2/tips/making.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese Furrowfield campaign guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [料理部屋を作ってください！](https://cour89.com/dqb2/chart/01/211.php)
+- **Yvonne van Geloven with ChamZen, LadiesGamers.** Published 2019-08-20. Accessed 2026-12-10. Dragon Quest Builders 2. Nintendo Switch review. Exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [Review Dragon Quest Builders 2 (Switch)](https://ladiesgamers.com/review-dragon-quest-builders-2-switch/)
+- **ビルダーズ2攻略班 (GameWith’s Builders 2 guide team).** Last updated 2018-12-21, Japan time. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese launch-era guide. Specific console and exact build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [〖ビルダーズ2〗拠点で効率よく生産する方法と自動化〖ドラクエビルダーズ2〗](https://gamewith.jp/builders2/article/show/135503)
+
+### P02
+
+**Published third-party observation.** The anvil-based weapon workshop and Builder’s Workshop can convert supplied chest stock with eligible residents, including the Muddy Hand family. The community wiki reports an ingot-to-sword example limited to single-material swords in its documented case.
+
+The examples establish withdrawals and conversion. They do not establish that residents can execute every player recipe or that recipe limits are identical across platforms.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [かじ屋](https://cour89.com/dqb2/recipes/063.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ビルダールーム](https://cour89.com/dqb2/recipes/066.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [マドハンド系（仲間モンスター）](https://cour89.com/dqb2/jobs/20.php)
+- **ドラゴンクエスト大辞典を作ろうぜ！！第三版 Wiki contributors (dqdic3rd).** Publication date of the DQB2 contribution unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese collaborative wiki, Builders 2 section. Platform and exact game build unstated. Contributor material retains its own rights. Findings paraphrased. No wiki prose or tables reused. [〖鍛冶屋〗](https://wikiwiki.jp/dqdic3rd/%E3%80%90%E9%8D%9B%E5%86%B6%E5%B1%8B%E3%80%91#l9735be0)
+
+### P03
+
+**Published third-party observation.** The furnace-equipped metal workshop guide describes two behaviors. Eligible residents make items from room supplies, and they can accelerate jobs already started at the furnace. The examples of resident-made goods include walls, flooring and weapons.
+
+The acceleration case does not establish automatic ore-to-ingot initiation or a second independent batch. The case does not establish timing or progress persistence.
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [金属工房](https://cour89.com/dqb2/recipes/062.php)
+
+### P04
+
+**Published third-party observation.** Ordinary finished goods go into resident-accessible storage, where the player can collect them. The production guide reports that a different chest along the route can receive goods. Residents can take food from storage to a dining table and eat it. Furniture descriptions distinguish accessible chests from otherwise functional player-only storage such as cabinets.
+
+An empty kitchen chest is not conclusive evidence that nothing was cooked. No global storage ranking, reliable fallback order, remote access rule, or guaranteed delivery to every table is established.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [住人のアイテム作成](https://cour89.com/dqb2/tips/making.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [食事テーブル](https://cour89.com/dqb2/bundles/02.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [せいかつ家具](https://cour89.com/dqb2/items/furnitures/)
+
+### P05
+
+**Published third-party observation.** The Mushroom Kitchen guide describes residents finding mushrooms when the room’s mushroom object is reachable and preparing a fixed cooked dish without stocked ingredients. It distinguishes that branch from cooking other dishes with ingredients and a suitable station. The Barn guide separately describes finding items and depositing them into a chest.
+
+These are documented alternatives to drawing recipe inputs from chest stock. They do not establish a DQB1-style clock payout, probability table, cooldown, or hidden inventory rules.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [キノコキッチン](https://cour89.com/dqb2/recipes/028.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [農家の倉庫](https://cour89.com/dqb2/recipes/060.php)
+
+### P06
+
+**Published third-party observation.** Players report harvest being deposited directly into a kitchen chest in some layouts. dmetzcher describes crops normally going to a closer farm chest in their setup and reports occasional alternative drops. SapherionGillis reports that produce reaches other facilities in their setup.
+
+These reports establish possible local handoffs and variation with layout. Neither follows an identified stack from a committed farm chest to a different chest after deposit, so the mechanism remains unresolved. See also the earlier A10 interruption reports.
+
+- **dmetzcher and SapherionGillis, r/DragonQuestBuilders2.** Exact posting dates unavailable in the reviewed public rendering, which displays relative ages. Accessed 2026-12-10. Dragon Quest Builders 2. Community observations. Platform and exact build unstated. Contributors retain rights subject to platform terms. Observations paraphrased. No posts or images reproduced. [Will villagers move raw food items from a chest near a farm to a chest inside a kitchen?](https://www.reddit.com/r/DragonQuestBuilders2/comments/cvsedt/will_villagers_move_raw_food_items_from_a_chest/)
+
+### P07
+**Published third-party observation.** The player stocks a Price Tag and a merchant sells from it to resident buyers. Purchases yield Gratitude. The guide describes sales outside a recognized shop when the tag is placed in the settlement. A Scarlet Sands objective counts sales Gratitude.
+
+The shop is a campaign and presentation context. The supplied stock, merchant, and buyer matter to the sale. The source establishes no automatic restocking, universal demand schedule, or eventual disposition of every purchased item.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ねふだ](https://cour89.com/dqb2/items/furnitures/69.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [道具屋](https://cour89.com/dqb2/recipes/067.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese Isle of Awakening guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [こだわり・商売で稼ごう](https://cour89.com/dqb2/tasks/32.php)
+
+### P08
+
+**Published third-party observation.** The Moonbrooke Armoury guide describes combat-capable residents equipping weapons placed in its chest. The supplied weapon is already finished.
+
+Equipping is a stock handoff. The source does not establish that a weapon workshop automatically supplies the Armoury or how old equipment is handled in every case.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [武器庫](https://cour89.com/dqb2/recipes/061.php)
+
+### P09
+
+**Published third-party observation.** The Furrowfield story task calls for building a kitchen, after which ordinary supplied cooking is described. The Khrumbul-Dun walkthrough separately describes a player-initiated cask job and hand-in, player-made forge ingots shown to a quest giver, and an objective to place chests at marked positions.
+
+Story setup, hand-in and recipe grants belong to these examples. A marked chest, quest reward, or required player action does not establish the same rule for ordinary resident production.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese Furrowfield campaign guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [料理部屋を作ってください！](https://cour89.com/dqb2/chart/01/211.php)
+- **Johnny Hurricane, Gamers Heroes.** Published 2019-07-14. Accessed 2026-12-10. Dragon Quest Builders 2. Campaign walkthrough tagged Nintendo Switch and PS4. The capture platform and exact build are unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [Dragon Quest Builders 2 Khrumbul Dun Quest Guide](https://www.gamersheroes.com/game-guides/dragon-quest-builders-2-khrumbul-dun-quest-guide/)
+
+### P10
+
+**Published third-party observation.** The troubleshooting guide distinguishes unavailable or unsuitable room stock, missing prior player cooking, and missing or occupied eligible labor. It also distinguishes finished food being eaten or left in another chest from cooking never starting.
+
+This guide synthesizes sources. It does not establish task priority, timer-based polling, ownership while interrupted, recovery after storage destruction, or what happens across saves.
+- **プレノカ (Prenoca).** Publication date unstated. Page records evidence review on 2026-10-28. Accessed 2026-12-10. Dragon Quest Builders 2. PS4 and Nintendo Switch main game. Exact build unstated. The publisher identifies this guide as a source comparison without hardware verification. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ビルダーズ2 住人が料理しないとき｜シンプルキッチンと収納箱の食材補給](https://prenoca.com/games/dragon-quest-builders-2/guides/dqb2-simple-kitchen-cooking-stops/)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [住人のアイテム作成](https://cour89.com/dqb2/tips/making.php)

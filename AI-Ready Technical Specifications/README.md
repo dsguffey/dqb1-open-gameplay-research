@@ -17,7 +17,7 @@ Use the handbook to design a comparable system for an original game. Start with 
 
 ## DQB2 — Gameplay Evolution
 
-Use these evidence contracts to identify the documented player-visible behavior and where an independent implementation must make its own choices. [Construction and logistics evidence](../DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](../DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](../DQB2%20Gameplay%20Evolution/agriculture-evidence.md)
+Use these evidence contracts to identify the documented player-visible behavior and where an independent implementation must make its own choices. [Construction and logistics evidence](../DQB2%20Gameplay%20Evolution/blueprint-evidence.md) · [Fluid representation evidence](../DQB2%20Gameplay%20Evolution/fluid-evidence.md) · [Autonomous agriculture evidence](../DQB2%20Gameplay%20Evolution/agriculture-evidence.md) · [Production and resource logistics evidence](../DQB2%20Gameplay%20Evolution/production-evidence.md)
 
 ## Potential Improvements
 
