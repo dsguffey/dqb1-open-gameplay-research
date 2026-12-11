@@ -9,6 +9,8 @@ These comparisons start with a system recovered from DQB1, then examine what pub
 - [From a watered plot to a working farm](agriculture.md) follows field preparation, resident work and delivery from plot to kitchen.
 - [When residents turn supplies into meals and goods](autonomous-production.md) follows stock through cooking, workshops, equipment and trade.
 
+- [How one island becomes several settlements](settlement-organization.md) follows resident homes, the facilities they can use, and objectives scoped to a district or the island.
+
 ## AI-Ready Technical Specifications
 
 - [Construction and logistics evidence](blueprint-evidence.md) specifies the observed inputs and outcomes, the applicable cases and the unresolved authority boundaries.
@@ -16,9 +18,13 @@ These comparisons start with a system recovered from DQB1, then examine what pub
 - [Autonomous agriculture evidence](agriculture-evidence.md) identifies documented work, environmental gates, progression, seeds and storage.
 - [Production and resource logistics evidence](production-evidence.md) describes the distinct stock, work and delivery boundaries.
 
+- [Settlement organization and activity boundaries](settlement-evidence.md) separates room recognition, cross-boundary work, stock access and island travel.
+
 ## Continue to Potential Improvements
 
 - [Design autonomous construction and material logistics](../AI-Ready%20Technical%20Specifications/potential-improvements/blueprint-logistics/README.md)
 - [Choose a fluid storage and propagation design](../AI-Ready%20Technical%20Specifications/potential-improvements/dynamic-environment/README.md#choosing-the-storage-and-simulation-model)
 - [Extend crop growth into a working farm](../AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
 - [Connect production to settlement stock](../AI-Ready%20Technical%20Specifications/potential-improvements/autonomous-production/README.md#connect-production-to-settlement-stock)
+
+- [Organize several settlements](../AI-Ready%20Technical%20Specifications/potential-improvements/integration.md#organize-several-settlements)

@@ -22,3 +22,5 @@ A farm can deliver a crop directly to the chest a nearby kitchen uses, in the la
 The reusable blueprint case demonstrates another supply boundary. A player can stock a chest for a plan, and campaign examples can provide materials as part of the construction setup. Those examples do not show workers placing a manufacturing order to fill a blueprint shortage. Putting a field, kitchen and building site close together can give a player a believable settlement without requiring each activity to request work from the next. The useful design question is which handoffs players should arrange by building and which ones the game should schedule. [Supplied plans · C04](sources.md#c04) · [Construction availability · C06](sources.md#c06) · [Autonomous agriculture](agriculture.md) · [Resident-led construction](blueprint-construction.md)
 
 [AI-Ready Technical Specifications](production-evidence.md) · [Potential Improvements](../AI-Ready%20Technical%20Specifications/potential-improvements/autonomous-production/README.md#connect-production-to-settlement-stock)
+
+[How one island becomes several settlements](settlement-organization.md)

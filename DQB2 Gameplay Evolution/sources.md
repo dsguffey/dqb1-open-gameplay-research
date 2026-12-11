@@ -301,3 +301,90 @@ Story setup, hand-in and recipe grants belong to these examples. A marked chest,
 This guide synthesizes sources. It does not establish task priority, timer-based polling, ownership while interrupted, recovery after storage destruction, or what happens across saves.
 - **プレノカ (Prenoca).** Publication date unstated. Page records evidence review on 2026-10-28. Accessed 2026-12-10. Dragon Quest Builders 2. PS4 and Nintendo Switch main game. Exact build unstated. The publisher identifies this guide as a source comparison without hardware verification. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ビルダーズ2 住人が料理しないとき｜シンプルキッチンと収納箱の食材補給](https://prenoca.com/games/dragon-quest-builders-2/guides/dqb2-simple-kitchen-cooking-stops/)
 - **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [住人のアイテム作成](https://cour89.com/dqb2/tips/making.php)
+
+## Settlement organization
+
+### M01
+
+**Published third-party observation.** Gameplay guides describe three named development areas on the Isle of Awakening, a Residents' Register showing occupation and current home, movement between eligible districts and additional postgame destinations. The Register distinguishes permanent moves, party membership and eligible dismissals.
+
+Availability depends on story progress and eligibility. The guides do not establish simulation instances, an internal identity for each district or how transfers are implemented.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [住人めいぼ](https://cour89.com/dqb2/items/furnitures/72.php)
+- **Dragon Quest Wiki contributors.** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. English community wiki. Platform and exact game build unstated. Page and contribution terms belong to the wiki and contributors. Facts paraphrased. No wiki text or images reproduced. [Residents' register](https://www.dragonquest-wiki.com/Residents%27_register)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [クリア後のしろじい探し](https://cour89.com/dqb2/chart/05/901.php)
+
+### M02
+
+**Published third-party observation.** lilisaur describes story-town limits, HUD and daytime music cues at town boundaries, and three inhabited Isle of Awakening areas. Rooms extending into uninhabited land can show a recipe while failing resident-use or quest checks. The contributor describes possible use by both districts when a room spans two inhabited areas.
+
+One contributor's observed contexts. Door position, membership thresholds, accessibility conditions and generality across platforms remain unverified. The same contributor's Reddit repost was not counted as separate evidence.
+
+- **lilisaur.** Comment published 2024-08-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community gameplay account. Capture platform and exact game build unstated. Author retains their rights. Observations paraphrased. [question](https://steamcommunity.com/app/1072420/discussions/0/4513254889538862068/)
+
+### M03
+
+**Published third-party observation.** Community discussions describe ordinary home-area behavior and player-directed exceptions. The GameFAQs discussion describes escorted travel followed by return to the home area.
+
+These accounts establish examples of different activity scopes. They do not establish a collision barrier, general pathfinding failure, or complete job-selection rules. The GameFAQs thread body and the cited replies were readable.
+
+- **lilisaur.** Comment published 2022-04-13. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community gameplay account. Capture platform and exact game build unstated. Author retains their rights. Observations paraphrased. [Is there a way to see boundaries on the Island of Awakening?](https://steamcommunity.com/app/1072420/discussions/0/3274688652641921438/)
+- **Lakhesis and lilisaur.** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. GameFAQs PS4 board. Commenters' individual platforms and builds unstated. Authors retain their rights. Observations paraphrased. [Need help with the 3 different areas on Isle of Awakening](https://gamefaqs.gamespot.com/boards/215335-dragon-quest-builders-2/77920681)
+
+### M04
+
+**Officially documented gameplay for patch metadata. Published third-party observation for population rules.** An early guide lists 20 occupants per development area and 60 across the Isle of Awakening. Contemporary March update coverage reports a per-district cap of 60 and transfer of up to 60 residents to Buildertopia. A later guide gives an overall Isle of Awakening limit of 60 including animals and monsters.
+
+The official record dates the corresponding PS4 and Switch patch. The district and Buildertopia figures come from contemporary coverage. The total across the island and the district limit describe different scopes. A full patch history, progression exceptions and the underlying slot allocation remain open.
+
+- **GameWith’s Builders 2 guide team.** Page updated 2019-02-27. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [〖ビルダーズ2〗住人めいぼの入手方法と使い道〖ドラクエビルダーズ2〗](https://gamewith.jp/builders2/article/show/137506)
+- **Square Enix Support Center.** Published 2019-03-28. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese release announcement. PS4 1.11 and Nintendo Switch 1.5.0. Confirms update date and versions. Square Enix retains its rights. Facts paraphrased. [アップデート(更新データ)配信についてのお知らせ(3/28)](https://support.jp.square-enix.com/news.php?drt=1553700600&id=16641&la=0&n=2&tag=f282f4838234f41be630721f9c744670c62c2da1)
+- **ゲームの玉子様.** Published 2019-03-28. Accessed 2026-12-10. Dragon Quest Builders 2. Contemporary Japanese PS4 patch coverage. Update 1.11 and 1.10 grouped in the article. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [[DQB2] アップデート1.11 DLC第二弾、かいたく島住人移動など](https://ge-tama.jp/wordpress/archives/33943)
+- **Paula Moore, LadiesGamers.** Published 2019-09-08. Accessed 2026-12-10. Dragon Quest Builders 2. English gameplay guide. Capture platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [Mini Guide: Dragon Quest Builders 2 Rooms and Sets](https://ladiesgamers.com/mini-guide-dragon-quest-builders-2-rooms-and-sets/)
+
+### M05
+
+**Officially documented gameplay and published third-party observation.** Square Enix's August update expands the maximum number of saved Buildertopias to three. The postgame guide describes resident transfers. lilisaur reports whole-island settlement coverage on the tested Buildertopia.
+
+Saved destination count and usability do not establish concurrent background simulation. The coverage observation does not establish boundary rules for every map or version.
+
+- **Square Enix Support Center.** Published 2019-08-20. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese release announcement. PS4 1.15 and Nintendo Switch 1.7.0. Square Enix retains its rights. Facts paraphrased. [アップデート(更新データ)配信についてのお知らせ(8/20)](https://support.jp.square-enix.com/news.php?drt=1566228000&id=16641&la=0&n=2&tag=04c81c3686460044670b8666ee45c8083478b662)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [クリア後のしろじい探し](https://cour89.com/dqb2/chart/05/901.php)
+- **lilisaur.** Comment published 2024-08-03. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community gameplay account. Capture platform and exact game build unstated. Author retains their rights. Observations paraphrased. [question](https://steamcommunity.com/app/1072420/discussions/0/4513254889538862068/)
+
+### M06
+
+**Published third-party observation.** The guide documents resident activities generating Gratitude, the placed Bell collecting dropped Gratitude in the current Isle of Awakening development area, and Furrowfield's Builder's Bell advancing Build Level with Gratitude. The guide also covers item exchange and access to Explorer's Shores.
+
+Collection scope, generation and progression spend describe separate player-facing operations. The internal balance model and the scope of other collection methods remain unverified.
+
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ベル](https://cour89.com/dqb2/items/decorations/036.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [ビルダーハートを稼ぐ方法](https://cour89.com/dqb2/tips/hearts.php)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [かねを鳴らしてください！](https://cour89.com/dqb2/chart/01/005.php)
+
+### M07
+
+**Published third-party observation.** The Isle of Awakening walkthrough describes the named resident moves requested for the Scarlet Sands oasis, staged pyramid construction and the blue area's castle and snowfield objectives. A separate tablet guide documents an island-wide population target presented under the development areas.
+
+The move is a player instruction in an authored objective. It does not establish spontaneous reassignment, general commuting or how all tablet conditions identify their area.
+
+- **Game8’s DQB2 guide team.** Page updated 2025-11-20. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese campaign guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [〖ドラクエビルダーズ2〗からっぽ島のマップやアイテム｜開拓レシピの攻略〖DQB2〗](https://game8.jp/dqb2/211525)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [こだわり・島の住人を増やそう](https://cour89.com/dqb2/tasks/12.php)
+
+### M08
+
+**Officially documented gameplay and published third-party observation.** Square Enix describes residents storing items they pick up and placing food they prepare on a table. The Moonbrooke gate walkthrough describes a nearby construction supply chest and interruption on missing materials.
+
+These examples provide no evidence of withdrawal from a different district, harvesting as automatic stock transfer between settlements, ordinary blueprint work by a neighboring roster, or access across islands. The plan's location east of the base does not establish its administrative boundary.
+
+- **Square Enix Support Center.** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese official DQB2 help. Platform and exact game build unstated. Square Enix retains its rights. Facts paraphrased. [収納箱に入れた覚えのないアイテムがある。](https://support.jp.square-enix.com/faqarticle.php?c=6&id=16641&kid=78040&la=0&page=1&pv=10&ret=faq&sc=0&so=0)
+- **ドラゴンクエストビルダーズ2完全攻略 (cour89.com).** Publication date unstated. Accessed 2026-12-10. Dragon Quest Builders 2. Japanese gameplay guide. Platform and exact game build unstated. Publisher and contributors retain their rights. Facts paraphrased. No guide prose, imagery or tables reproduced. [設計図を完成させるのだ](https://cour89.com/dqb2/chart/04/117.php)
+
+### M09
+
+**Published third-party observation.** EconomyProcedure9 reports resident activity with the player elsewhere on the same island and lost activity when off-island. Aura reports that Buildertopia Gratitude cannot be collected from the Isle of Awakening.
+
+These are specific community accounts. The Gratitude remark concerns collection. The accounts do not establish a scheduler, which services tick off-island or whether any system reconciles time on return. The construction pause and story exception are separately annotated in C07.
+
+- **EconomyProcedure9.** Exact comment date not displayed in the accessible thread. Accessed 2026-12-10. Dragon Quest Builders 2. Reddit gameplay account. Platform and exact game build unstated. Author retains their rights. Observations paraphrased. [DQB2 Isle of Awakening hints and tips needed](https://www.reddit.com/r/DQBuilders/comments/10faj91/dqb2_isle_of_awakening_hints_and_tips_needed/)
+- **Aura.** Comment published 2024-08-10. Accessed 2026-12-10. Dragon Quest Builders 2. Steam community gameplay account. Capture platform and exact game build unstated. Author retains their rights. Observations paraphrased. [gratitude](https://steamcommunity.com/app/1072420/discussions/0/4513255384648043694/)

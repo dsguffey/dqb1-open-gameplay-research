@@ -32,3 +32,5 @@ These observations describe input and output boundaries. They do not specify rec
 - Is occupation priority local to an actor, a facility or an island? Can a demand shortage create a new hauling or production job across rooms, including a blueprint site or a stocked retail fixture?
 
 An independent implementation needs explicit ownership for stock, reservations and output. Keep those choices in the original production design and reuse the existing field and construction logistics contracts. The visible chains here establish useful compatibility goals without specifying DQB2 internals. [Gameplay Design Insights](autonomous-production.md) · [Potential Improvements](../AI-Ready%20Technical%20Specifications/potential-improvements/autonomous-production/README.md#connect-production-to-settlement-stock)
+
+[Settlement organization and activity boundaries](settlement-evidence.md)

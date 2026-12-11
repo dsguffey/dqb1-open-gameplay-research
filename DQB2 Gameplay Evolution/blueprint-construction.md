@@ -37,3 +37,5 @@ A limited demonstration or a same-build recording that steps through one failed 
 Recognizing a plan creates a useful objective. Delegating a plan adds coordination between spatial matching, a resident’s time, and stock the settlement can actually reach. Those responsibilities come together at one placement, and the player needs to see which one is holding it up. [AI-Ready Technical Specifications](blueprint-evidence.md) · [Potential Improvements](../Gameplay%20Design%20Insights/potential-improvements/construction-objectives/README.md#let-residents-build-the-plan)
 
 For the difference between supplying a blueprint and asking a workshop to manufacture its missing items, see [Autonomous production and resource logistics](autonomous-production.md#the-chest-is-where-the-jobs-meet).
+
+[How one island becomes several settlements](settlement-organization.md)

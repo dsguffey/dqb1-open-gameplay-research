@@ -29,3 +29,5 @@ Crop simulation, residents choosing jobs, and food flowing through storage are s
 The public evidence leaves field reach, eligibility across modes and builds, stock reservation, hauling priorities, interrupted delivery, off-island activity and save behavior open. It describes player-visible features with enough detail to compare designs, while leaving the internal algorithms unresolved. [AI-Ready Technical Specifications](agriculture-evidence.md) · [Potential Improvements](../AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
 
 For cooking, dining, and the cases where field deliveries can stock a kitchen, see [When residents turn supplies into meals and goods](autonomous-production.md).
+
+[How one island becomes several settlements](settlement-organization.md)

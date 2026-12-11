@@ -22,3 +22,5 @@ A useful diagnosis distinguishes unsuitable terrain, an unready capability, lack
 The same growing plant can serve manual play and delegated work. A player can establish field intent and supply resources. An actor can execute tasks against the current conditions and deliver physical items. A kitchen can react to the resulting inventory using ordinary room and production rules. Keep facility readiness, resource balances and permanent progression independently observable. [Gameplay Design Insights](agriculture.md) · [Potential Improvements](../AI-Ready%20Technical%20Specifications/potential-improvements/agriculture/README.md#extend-growth-into-working-farms)
 
 For evidence on cooking, consumption and where the shared-storage chain ends, see [Production and resource logistics evidence](production-evidence.md#handoffs-and-shortages).
+
+[Settlement organization and activity boundaries](settlement-evidence.md)
